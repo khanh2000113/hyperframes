@@ -1,0 +1,405 @@
+{
+  "brief": "AI có thay thế con người? Talking head 60–75s, người nói là trung tâm. Phân biệt tốc độ xử lý và trải nghiệm con người; reflective, nghiêm túc, có khoảng lặng. Có footage người nói và ảnh ký ức, native Premiere + AE, giữ toàn voice. Không UI dữ liệu giả hay chữ cho mọi câu.",
+  "candidates": [
+    {
+      "id": "motion-halftone",
+      "eligible": true,
+      "ratings": {
+        "content": 4.5,
+        "emotion": 4.5,
+        "clarity": 4.5,
+        "compatibility": 4,
+        "assets": 4,
+        "feasibility": 4
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-halftone; rating 4.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Paper `#f4ecd6`, spot inks red `#d7192a`, blue `#1f4fbf` and ink `#141414`. đối chiếu tone được nêu trong brief; 4.5/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 4.5/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 4/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 4/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-glassmorphism",
+      "eligible": true,
+      "ratings": {
+        "content": 4,
+        "emotion": 3.5,
+        "clarity": 4,
+        "compatibility": 4,
+        "assets": 4,
+        "feasibility": 3.5
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-glassmorphism; rating 4/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Deep indigo `#1a1035` with large soft blobs of pink `#ff4fa3`, violet `#7b5cff`, mint `#2ee6a6` and amber. đối chiếu tone được nêu trong brief; 3.5/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 4/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 4/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3.5/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-kinetic-type",
+      "eligible": true,
+      "ratings": {
+        "content": 3.5,
+        "emotion": 2.5,
+        "clarity": 4,
+        "compatibility": 3.5,
+        "assets": 5,
+        "feasibility": 4.5
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-kinetic-type; rating 3.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Black `#0b0b0b` for the beats; bone `#f2f0ea` for the final card. đối chiếu tone được nêu trong brief; 2.5/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 4/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 3.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 5/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 4.5/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-neo-brutalism",
+      "eligible": true,
+      "ratings": {
+        "content": 2.5,
+        "emotion": 2,
+        "clarity": 3.5,
+        "compatibility": 2.5,
+        "assets": 4,
+        "feasibility": 4
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-neo-brutalism; rating 2.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Loud flat yellow `#ffe14d` with a faint grid; cards in white, pink `#ff5fa2`, sky blue `#6ad1ff` and orange `#ff7a2f`; lime badge. đối chiếu tone được nêu trong brief; 2/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3.5/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 2.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 4/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-wireframe-3d",
+      "eligible": true,
+      "ratings": {
+        "content": 3.5,
+        "emotion": 3,
+        "clarity": 3.5,
+        "compatibility": 3.5,
+        "assets": 3.5,
+        "feasibility": 3
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-wireframe-3d; rating 3.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Near-white background `#f7f7fb` with a faint perspective floor grid. đối chiếu tone được nêu trong brief; 3/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3.5/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 3.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 3.5/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-ascii-art",
+      "eligible": true,
+      "ratings": {
+        "content": 2.5,
+        "emotion": 2,
+        "clarity": 2.5,
+        "compatibility": 2,
+        "assets": 4,
+        "feasibility": 3
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-ascii-art; rating 2.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Black-green `#020a04` background, phosphor green `#39ff6a`, dim green `#0f8f35` for dark tones and mint `#c8ffd6` for highlights. đối chiếu tone được nêu trong brief; 2/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 2.5/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 2/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-holographic",
+      "eligible": true,
+      "ratings": {
+        "content": 2,
+        "emotion": 2,
+        "clarity": 3,
+        "compatibility": 2,
+        "assets": 3,
+        "feasibility": 2.5
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-holographic; rating 2/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Pastel lavender background `#f3eefa` with a faint diagonal holo wash. đối chiếu tone được nêu trong brief; 2/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 2/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 3/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 2.5/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-pixel-art",
+      "eligible": true,
+      "ratings": {
+        "content": 1,
+        "emotion": 1,
+        "clarity": 2.5,
+        "compatibility": 1,
+        "assets": 4,
+        "feasibility": 3
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-pixel-art; rating 1/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Low-res buffer (about 90 px on the short side) scaled up with nearest-neighbour, no smoothing. đối chiếu tone được nêu trong brief; 1/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 2.5/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 1/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-comic-book",
+      "eligible": true,
+      "ratings": {
+        "content": 2,
+        "emotion": 1.5,
+        "clarity": 3,
+        "compatibility": 2,
+        "assets": 4,
+        "feasibility": 4
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-comic-book; rating 2/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Paper `#fff7e0`, ink `#141414` with 12 px panel borders. đối chiếu tone được nêu trong brief; 1.5/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 2/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 4/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-neon-glow",
+      "eligible": true,
+      "ratings": {
+        "content": 1.5,
+        "emotion": 1.5,
+        "clarity": 3,
+        "compatibility": 1.5,
+        "assets": 4,
+        "feasibility": 3
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-neon-glow; rating 1.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Near-black wall `#0a0610`. đối chiếu tone được nêu trong brief; 1.5/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 1.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-retro-vhs",
+      "eligible": true,
+      "ratings": {
+        "content": 2.5,
+        "emotion": 3,
+        "clarity": 3,
+        "compatibility": 2.5,
+        "assets": 4,
+        "feasibility": 3
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-retro-vhs; rating 2.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Sky from deep purple `#12021f` through plum to pink. Sun gradient from orange `#ffb347` to magenta `#ff2bd1` with horizontal cut stripes. đối chiếu tone được nêu trong brief; 3/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 2.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-blueprint",
+      "eligible": true,
+      "ratings": {
+        "content": 3,
+        "emotion": 2.5,
+        "clarity": 4,
+        "compatibility": 3,
+        "assets": 4,
+        "feasibility": 4
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-blueprint; rating 3/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Blueprint blue `#1453a8` with a two-weight white grid. đối chiếu tone được nêu trong brief; 2.5/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 4/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 3/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 4/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-isometric",
+      "eligible": true,
+      "ratings": {
+        "content": 3,
+        "emotion": 3,
+        "clarity": 4,
+        "compatibility": 3.5,
+        "assets": 4,
+        "feasibility": 3.5
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-isometric; rating 3/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Lavender-to-pink gradient background (`c3` to `bg`). đối chiếu tone được nêu trong brief; 3/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 4/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 3.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3.5/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-clay-3d",
+      "eligible": true,
+      "ratings": {
+        "content": 2.5,
+        "emotion": 3,
+        "clarity": 4,
+        "compatibility": 3,
+        "assets": 3,
+        "feasibility": 2.5
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-clay-3d; rating 2.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Warm cream background `#f6efe6` with a lighter centre. đối chiếu tone được nêu trong brief; 3/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 4/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 3/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 3/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 2.5/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-art-deco",
+      "eligible": true,
+      "ratings": {
+        "content": 1.5,
+        "emotion": 2,
+        "clarity": 3,
+        "compatibility": 1.5,
+        "assets": 3,
+        "feasibility": 3.5
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-art-deco; rating 1.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Black `#0b0a08`; gold gradient from deep `#8a6a2a` through `#d9b25f` to pale `#f6e3a8`, with the sheen moving across. đối chiếu tone được nêu trong brief; 2/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 1.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 3/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3.5/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-particles",
+      "eligible": true,
+      "ratings": {
+        "content": 2,
+        "emotion": 2.5,
+        "clarity": 3,
+        "compatibility": 2.5,
+        "assets": 4,
+        "feasibility": 3
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-particles; rating 2/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Background near-black violet `#07040f` with a soft radial glow of the main colour. đối chiếu tone được nêu trong brief; 2.5/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 2.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-liquid-morph",
+      "eligible": true,
+      "ratings": {
+        "content": 2,
+        "emotion": 2.5,
+        "clarity": 2.5,
+        "compatibility": 2,
+        "assets": 3,
+        "feasibility": 2.5
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-liquid-morph; rating 2/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Background soft grey-lilac `#e9e8ef`. đối chiếu tone được nêu trong brief; 2.5/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 2.5/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 2/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 3/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 2.5/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-bauhaus",
+      "eligible": true,
+      "ratings": {
+        "content": 2,
+        "emotion": 2,
+        "clarity": 3.5,
+        "compatibility": 2.5,
+        "assets": 4,
+        "feasibility": 4
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-bauhaus; rating 2/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Cream `#f2ead8`, red `#e3241b`, yellow `#f5b700`, blue `#1d4fb8`, black `#141414`. đối chiếu tone được nêu trong brief; 2/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3.5/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 2.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 4/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-gradient-mesh",
+      "eligible": true,
+      "ratings": {
+        "content": 2.5,
+        "emotion": 4,
+        "clarity": 3.5,
+        "compatibility": 3.5,
+        "assets": 5,
+        "feasibility": 4
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-gradient-mesh; rating 2.5/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Six moving colour points (pink `#ff4f9a`, cyan `#3ad6ff`, violet `#8a5cff`, yellow `#ffd84d`) blended by inverse distance and domain-warped, so the edges swirl. đối chiếu tone được nêu trong brief; 4/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3.5/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 3.5/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 5/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 4/5, không phải render benchmark."
+      }
+    },
+    {
+      "id": "motion-split-flap",
+      "eligible": true,
+      "ratings": {
+        "content": 2,
+        "emotion": 2,
+        "clarity": 3.5,
+        "compatibility": 2,
+        "assets": 4,
+        "feasibility": 3.5
+      },
+      "evidence": {
+        "content": "Đối chiếu beat trong brief với chức năng motion-split-flap; rating 2/5. Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+        "emotion": "Material/motion contract - Board black `#0d0d0f`, flaps `#1d1d21` (top half slightly lighter), cream characters `#f5f1e6`, amber `#ffb000` header and status light. đối chiếu tone được nêu trong brief; 2/5.",
+        "clarity": "Footage/subject vẫn ưu tiên; cần giảm mật độ và review glyphs. Khả năng hierarchy/legibility của style: 3.5/5.",
+        "compatibility": "Đánh giá primary fit với footage, palette và nhịp trong brief: 2/5; chưa phải pairing score.",
+        "assets": "Đánh giá tài nguyên nêu trong brief và nhu cầu thêm model/font: 4/5; không giả định stock mới đã có quyền.",
+        "feasibility": "Template gốc Canvas chỉ dùng làm style reference vì native Adobe constraint; mức công port ước tính 3.5/5, không phải render benchmark."
+      }
+    }
+  ]
+}

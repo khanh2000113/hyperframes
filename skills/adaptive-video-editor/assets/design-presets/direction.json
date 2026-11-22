@@ -1,0 +1,21 @@
+{
+  "palette": {},
+  "typography": {
+    "families": [],
+    "hierarchy": {},
+    "vietnamese_glyph_check": "NOT_TESTED"
+  },
+  "safe_area": {
+    "units": "normalized",
+    "top": null,
+    "right": null,
+    "bottom": null,
+    "left": null
+  },
+  "motion": {
+    "easing": [],
+    "verbs": [],
+    "camera_motivation": null
+  },
+  "note": "Choose values from brief and actual platform. This is a design-token schema, not a universal visual preset."
+}

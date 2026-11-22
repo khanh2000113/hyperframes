@@ -1,0 +1,6 @@
+interface:
+  display_name: "Adaptive Video Editor"
+  short_description: "Chọn style và dựng video theo câu chuyện"
+  default_prompt: "Dùng $adaptive-video-editor phân tích nội dung, tự chọn style phù hợp và dựng video bằng công cụ tôi yêu cầu, giữ project chỉnh sửa được."
+policy:
+  allow_implicit_invocation: true

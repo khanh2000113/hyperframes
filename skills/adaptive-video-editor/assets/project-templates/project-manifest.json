@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "project_id": "new-project",
+  "fps": "30",
+  "width": 1080,
+  "height": 1920,
+  "duration_frames": 0,
+  "commercial": false,
+  "audio_required": true,
+  "asset_library": "E:/ASSET_LIBRARY",
+  "sources": [],
+  "scenes": [],
+  "assets": [],
+  "required_project_kinds": [
+    "premiere",
+    "after-effects"
+  ],
+  "deliverables": [],
+  "final_video": null,
+  "offline_assets": null,
+  "missing_fonts": null,
+  "reviews": {
+    "storytelling": {
+      "status": "NOT_TESTED",
+      "evidence": ""
+    },
+    "visual": {
+      "status": "NOT_TESTED",
+      "evidence": ""
+    },
+    "motion": {
+      "status": "NOT_TESTED",
+      "evidence": ""
+    },
+    "typography": {
+      "status": "NOT_TESTED",
+      "evidence": ""
+    },
+    "audio": {
+      "status": "NOT_TESTED",
+      "evidence": ""
+    },
+    "native_projects": {
+      "status": "NOT_TESTED",
+      "evidence": ""
+    }
+  }
+}

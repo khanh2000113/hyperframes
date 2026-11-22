@@ -1,0 +1,344 @@
+{
+  "cases": [
+    {
+      "id": "ai-talking-head",
+      "top3": [
+        [
+          "motion-halftone",
+          87.0
+        ],
+        [
+          "motion-glassmorphism",
+          77.5
+        ],
+        [
+          "motion-kinetic-type",
+          72.0
+        ]
+      ],
+      "fallback_after_exclusion": "motion-glassmorphism",
+      "story_check": "Primary nên hỗ trợ người nói và trải nghiệm con người; tool tech chỉ vào beat về khả năng AI. Ảnh ký ức phải giữ đọc/cảm xúc, không chạy UI lên mặt.",
+      "plan": [
+        {
+          "beat": "hook/question",
+          "visual": "người nói + câu hỏi ngắn, mô tả tác vụ AI bằng object có hành động",
+          "density": "moderate"
+        },
+        {
+          "beat": "human experience",
+          "visual": "ảnh ký ức và khoảng lặng; không giải thích cảm xúc bằng dashboard",
+          "density": "low"
+        },
+        {
+          "beat": "payoff",
+          "visual": "con người chọn mục tiêu và chủ động sắp kết quả",
+          "density": "moderate"
+        }
+      ],
+      "limitation": "Offline editor-supplied rating exercise. No full video generated, no independent model behavioral evaluation."
+    },
+    {
+      "id": "gaming-mouse-review",
+      "top3": [
+        [
+          "motion-neo-brutalism",
+          87.0
+        ],
+        [
+          "motion-kinetic-type",
+          82.5
+        ],
+        [
+          "motion-isometric",
+          80.5
+        ]
+      ],
+      "fallback_after_exclusion": "motion-kinetic-type",
+      "story_check": "Primary giữ hero footage và feature callouts. Blueprint có lý do cho cấu tạo thật; Pixel không tự thắng chỉ vì chữ gaming. Điểm asset thấp của wireframe phản ánh chưa có model chuột đúng.",
+      "plan": [
+        {
+          "beat": "product hero",
+          "visual": "ảnh/footage chuột thật + đường silhouette, một feature có bằng chứng",
+          "density": "moderate"
+        },
+        {
+          "beat": "grip/click",
+          "visual": "tay và nút bấm thật, callout tracking theo sản phẩm",
+          "density": "moderate"
+        },
+        {
+          "beat": "verdict",
+          "visual": "so sánh điểm mạnh/yếu đã nói, một câu kết có hold",
+          "density": "low"
+        }
+      ],
+      "limitation": "Offline editor-supplied rating exercise. No full video generated, no independent model behavioral evaluation."
+    },
+    {
+      "id": "vietnamese-culture-documentary",
+      "top3": [
+        [
+          "motion-halftone",
+          89.5
+        ],
+        [
+          "motion-gradient-mesh",
+          65.0
+        ],
+        [
+          "motion-kinetic-type",
+          62.5
+        ]
+      ],
+      "fallback_after_exclusion": "motion-gradient-mesh",
+      "story_check": "Ảnh/thợ thật dẫn chuyện, paper treatment nhẹ có thể hợp ký ức nhưng không biến thành collage giật. Retro VHS synthwave không đúng archive Việt Nam chỉ vì nostalgia. Gốc halftone chỉ có sphere/torus, cần native adaptation riêng.",
+      "plan": [
+        {
+          "beat": "place/person",
+          "visual": "footage thợ và không gian có xuất xứ, caption địa điểm đã kiểm",
+          "density": "low"
+        },
+        {
+          "beat": "process",
+          "visual": "cận tay và nguyên liệu, sơ đồ chỉ khi giải thích cần thiết",
+          "density": "low"
+        },
+        {
+          "beat": "passing knowledge",
+          "visual": "tương tác giữa thế hệ, giữ âm môi trường và khoảng nghỉ",
+          "density": "low"
+        }
+      ],
+      "limitation": "Offline editor-supplied rating exercise. No full video generated, no independent model behavioral evaluation."
+    }
+  ],
+  "checks": [
+    {
+      "test": "ai-talking-head weighted arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "ai-talking-head all20 judged",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "ai-talking-head feasibility exclusion",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "ai-talking-head emotion sensitivity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "gaming-mouse-review weighted arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "gaming-mouse-review all20 judged",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "gaming-mouse-review feasibility exclusion",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "gaming-mouse-review emotion sensitivity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "vietnamese-culture-documentary weighted arithmetic",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "vietnamese-culture-documentary all20 judged",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "vietnamese-culture-documentary feasibility exclusion",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "vietnamese-culture-documentary emotion sensitivity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "different content produces different rank order",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject nonfinite rating",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject missing evidence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "detect duplicate by checksum",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "flag missing asset metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "verified metadata schema",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "verified license without evidence rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "cached inventory stable",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "playwright template render workflow",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "render_preview extracts stills and sample clip",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "real video probe and full decode",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "technical pass does not imply human QC",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject scene tail gap",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject trimmed source ending",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject retimed voice",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "block unverified commercial asset",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "reject omitted editable project",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "completion blocks unreviewed final",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "manifest template intentionally incomplete",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "existing Adobe V03 export probe and decode",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "all20 complete source entries",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "no source skill changed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "all markdown local references resolve",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "matrix20x20 symmetric",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "scan_skills CLI help",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "select_styles CLI help",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "asset_inventory CLI help",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "render_preview CLI help",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "validate_project CLI help",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "register CLI creates metadata",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "register refuses overwrite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "scan CLI flags stale fingerprint",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "inventory invalidates changed asset",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "passed": 45,
+  "failed": 0
+}
