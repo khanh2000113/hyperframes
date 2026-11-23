@@ -1,0 +1,244 @@
+{
+  "schema": "remotion-editorial-timeline/v1",
+  "composition": "CompoundTrap",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationInFrames": 780,
+  "endpoints": "exclusive",
+  "note": "Generic timing manifest, not a claimed native video-shotcraft project. Null sources are intentional silent placeholders.",
+  "tracks": [
+    {
+      "name": "Visuals",
+      "kind": "visual",
+      "clips": [
+        {
+          "id": "visuals-1",
+          "name": "01 · Mặt tối",
+          "from": 0,
+          "durationInFrames": 120
+        },
+        {
+          "id": "visuals-2",
+          "name": "02 · Bốn cạm bẫy",
+          "from": 120,
+          "durationInFrames": 240
+        },
+        {
+          "id": "visuals-3",
+          "name": "03 · Nợ phình to",
+          "from": 360,
+          "durationInFrames": 240
+        },
+        {
+          "id": "visuals-4",
+          "name": "04 · Lưu lại",
+          "from": 600,
+          "durationInFrames": 180
+        }
+      ]
+    },
+    {
+      "name": "Captions",
+      "kind": "caption",
+      "clips": [
+        {
+          "id": "captions-1",
+          "name": "01 · Mặt tối",
+          "from": 0,
+          "durationInFrames": 120
+        },
+        {
+          "id": "captions-2",
+          "name": "02 · Bốn cạm bẫy",
+          "from": 120,
+          "durationInFrames": 240
+        },
+        {
+          "id": "captions-3",
+          "name": "03 · Nợ phình to",
+          "from": 360,
+          "durationInFrames": 240
+        },
+        {
+          "id": "captions-4",
+          "name": "04 · Lưu lại",
+          "from": 600,
+          "durationInFrames": 180
+        }
+      ]
+    },
+    {
+      "name": "Voice-over",
+      "kind": "voiceover",
+      "clips": [
+        {
+          "id": "vo-01",
+          "name": "Mọi người tung hô lãi kép… nhưng giấu bạn mặt tối này.",
+          "from": 0,
+          "durationInFrames": 120,
+          "source": null,
+          "gain": 1
+        },
+        {
+          "id": "vo-02",
+          "name": "Bốn cạm bẫy biến lãi kép thành kẻ thù.",
+          "from": 120,
+          "durationInFrames": 120,
+          "source": null,
+          "gain": 1
+        },
+        {
+          "id": "vo-03",
+          "name": "Thẻ tín dụng, phí ẩn, nợ quá hạn, và vay chồng vay.",
+          "from": 240,
+          "durationInFrames": 120,
+          "source": null,
+          "gain": 1
+        },
+        {
+          "id": "vo-04",
+          "name": "Nợ mười triệu. Chỉ trả tối thiểu?",
+          "from": 360,
+          "durationInFrames": 120,
+          "source": null,
+          "gain": 1
+        },
+        {
+          "id": "vo-05",
+          "name": "Khoản nợ có thể phình lên ba mươi triệu!",
+          "from": 480,
+          "durationInFrames": 120,
+          "source": null,
+          "gain": 1
+        },
+        {
+          "id": "vo-06",
+          "name": "Lưu lại video này ngay! Luôn kiểm tra lãi suất, phí và kế hoạch trả nợ.",
+          "from": 600,
+          "durationInFrames": 180,
+          "source": null,
+          "gain": 1
+        }
+      ]
+    },
+    {
+      "name": "SFX",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "sfx-growth",
+          "name": "Riser nhẹ khi biểu đồ xanh tăng",
+          "from": 15,
+          "durationInFrames": 33,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-bill",
+          "name": "Whoosh hóa đơn rơi",
+          "from": 63,
+          "durationInFrames": 16,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-drop",
+          "name": "Gậy rơi / clack",
+          "from": 86,
+          "durationInFrames": 13,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-title",
+          "name": "Typography hit",
+          "from": 120,
+          "durationInFrames": 15,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-puzzle-1",
+          "name": "Khối 1 va chạm",
+          "from": 156,
+          "durationInFrames": 9,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-puzzle-2",
+          "name": "Khối 2 va chạm",
+          "from": 183,
+          "durationInFrames": 9,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-puzzle-3",
+          "name": "Khối 3 va chạm",
+          "from": 210,
+          "durationInFrames": 9,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-puzzle-4",
+          "name": "Khối 4 va chạm",
+          "from": 237,
+          "durationInFrames": 12,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-rumble",
+          "name": "Rumble nhỏ",
+          "from": 249,
+          "durationInFrames": 99,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-tick",
+          "name": "Đếm nợ tăng tốc",
+          "from": 381,
+          "durationInFrames": 120,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-crush",
+          "name": "Bass hit / đè bẹp",
+          "from": 504,
+          "durationInFrames": 21,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-recover",
+          "name": "Pop đứng dậy",
+          "from": 603,
+          "durationInFrames": 18,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-bookmark",
+          "name": "Bookmark ding",
+          "from": 636,
+          "durationInFrames": 24,
+          "source": null,
+          "gain": 0.45
+        },
+        {
+          "id": "sfx-end",
+          "name": "Chime kết",
+          "from": 732,
+          "durationInFrames": 33,
+          "source": null,
+          "gain": 0.45
+        }
+      ]
+    }
+  ]
+}

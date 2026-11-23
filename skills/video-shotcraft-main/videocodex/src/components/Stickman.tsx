@@ -1,0 +1,6 @@
+import React from 'react';
+export type Pose = 'point'|'shock'|'speak'|'fear'|'push'|'flat'|'bookmark';
+export const Stickman: React.FC<{pose:Pose; color?:string; style?:React.CSSProperties}> = ({pose,color='#F6F2E9',style}) => {
+ const arms:Record<Pose,string>={point:'M100 110 L58 145 L28 116 M100 110 L146 95 L194 70',shock:'M100 110 L55 72 L38 20 M100 110 L146 65 L162 18',speak:'M100 110 L55 94 L25 49 M100 110 L143 123 L180 85',fear:'M100 110 L52 85 L67 40 M100 110 L148 85 L133 40',push:'M100 110 L60 85 L53 14 M100 110 L142 85 L150 14',flat:'M100 110 L60 80 L25 94 M100 110 L150 80 L186 92',bookmark:'M100 110 L59 150 L26 140 M100 110 L145 84 L195 32'};
+ return <svg viewBox="0 0 210 300" style={{width:300,height:430,overflow:'visible',...style}} aria-label={'Stickman '+pose}><g stroke={color} strokeWidth="11" fill="none" strokeLinecap="round" strokeLinejoin="round"><circle cx="100" cy="53" r="34" fill="#11161F"/><path d="M100 89 L100 195 M100 195 L57 271 M100 195 L149 271"/><path d={arms[pose]}/></g><g fill={color}><circle cx="88" cy="49" r="3.5"/><circle cx="111" cy="49" r="3.5"/></g>{['shock','fear'].includes(pose)?<ellipse cx="100" cy="68" rx="7" ry="9" fill={color}/>:<path d="M87 65 Q100 76 113 65" stroke={color} strokeWidth="4" fill="none"/>}</svg>;
+};
