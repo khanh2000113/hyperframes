@@ -1,0 +1,138 @@
+[
+  {
+    "frame": 1,
+    "kind": "sweep",
+    "durationSeconds": 0.47,
+    "gain": 0.12,
+    "pan": -0.58,
+    "cue": "Conveyor opening pass"
+  },
+  {
+    "frame": 25,
+    "kind": "thud",
+    "durationSeconds": 0.25,
+    "gain": 0.24,
+    "pan": -0.1,
+    "cue": "Pullback brakes into readable STOP"
+  },
+  {
+    "frame": 40,
+    "kind": "tick",
+    "durationSeconds": 0.09,
+    "gain": 0.17,
+    "pan": 0.2,
+    "cue": "Baseline takes over"
+  },
+  {
+    "frame": 49,
+    "kind": "sweep",
+    "durationSeconds": 0.62,
+    "gain": 0.13,
+    "pan": 0.6,
+    "cue": "TRANSLATING arcs left"
+  },
+  {
+    "frame": 70,
+    "kind": "tick",
+    "durationSeconds": 0.115,
+    "gain": 0.22,
+    "pan": -0.27,
+    "cue": "Rotating display settles"
+  },
+  {
+    "frame": 78,
+    "kind": "thud",
+    "durationSeconds": 0.22,
+    "gain": 0.18,
+    "pan": 0.1,
+    "cue": "Rule snaps upward and field expands"
+  },
+  {
+    "frame": 89,
+    "kind": "tick",
+    "durationSeconds": 0.1,
+    "gain": 0.18,
+    "pan": -0.32,
+    "cue": "First WORD enters"
+  },
+  {
+    "frame": 96,
+    "kind": "tick",
+    "durationSeconds": 0.08,
+    "gain": 0.14,
+    "pan": 0.24,
+    "cue": "BY enters"
+  },
+  {
+    "frame": 103,
+    "kind": "tick",
+    "durationSeconds": 0.12,
+    "gain": 0.2,
+    "pan": 0.51,
+    "cue": "Second WORD enters"
+  },
+  {
+    "frame": 135,
+    "kind": "suction",
+    "durationSeconds": 1.1,
+    "gain": 0.13,
+    "pan": -0.24,
+    "cue": "Split and glyph aperture draw inward"
+  },
+  {
+    "frame": 171,
+    "kind": "thud",
+    "durationSeconds": 0.24,
+    "gain": 0.24,
+    "pan": 0.05,
+    "cue": "Aperture clears into the card"
+  },
+  {
+    "frame": 184,
+    "kind": "tick",
+    "durationSeconds": 0.11,
+    "gain": 0.18,
+    "pan": -0.17,
+    "cue": "First grouped line arrives"
+  },
+  {
+    "frame": 192,
+    "kind": "tick",
+    "durationSeconds": 0.13,
+    "gain": 0.19,
+    "pan": 0.22,
+    "cue": "Second card row arrives"
+  },
+  {
+    "frame": 205,
+    "kind": "sweep",
+    "durationSeconds": 0.46,
+    "gain": 0.13,
+    "pan": 0.44,
+    "cue": "Card becomes the outgoing moving plane"
+  },
+  {
+    "frame": 214,
+    "kind": "thud",
+    "durationSeconds": 0.26,
+    "gain": 0.25,
+    "pan": 0.0,
+    "cue": "Final lockup emerges"
+  },
+  {
+    "frame": 248,
+    "kind": "suction",
+    "durationSeconds": 0.27,
+    "gain": 0.1,
+    "pan": -0.18,
+    "cue": "Final scale accelerates"
+  },
+  {
+    "frame": 256,
+    "kind": "tick",
+    "durationSeconds": 0.18,
+    "gain": 0.21,
+    "pan": 0.15,
+    "cue": "Overshoot reverses into close"
+  }
+]

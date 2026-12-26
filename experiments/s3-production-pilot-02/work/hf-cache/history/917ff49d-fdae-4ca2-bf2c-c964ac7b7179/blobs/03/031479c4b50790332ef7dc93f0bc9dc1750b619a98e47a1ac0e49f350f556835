@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đừng dịch từng từ · Series 3 Candidate</title>
+<style>
+@font-face{font-family:Lesson;src:url("assets/fonts/be-vietnam-pro-600.ttf") format("truetype");font-weight:600;font-display:block}
+html,body{margin:0;width:1080px;height:1920px;background:#F7F6F2;overflow:hidden}
+#s3-pilot-02,#world{position:absolute;inset:0;overflow:hidden}
+#world svg{display:block;font-family:Lesson,sans-serif;font-weight:600}
+</style>
+</head>
+<body>
+<main id="s3-pilot-02" data-composition-id="s3-pilot-02" data-width="1080" data-height="1920" data-start="0" data-duration="28" data-fps="30">
+<div id="world" aria-label="Bài tập gọi cà phê bằng cụm câu tiếng Anh" data-layout-allow-overflow></div>
+<audio id="foley" class="clip" src="work/sfx.wav" data-start="0" data-duration="28" data-volume="1" data-track-index="1"></audio>
+</main>
+<script>
+window.__timelines=window.__timelines||{};
+let playhead=0;
+window.__timelines["s3-pilot-02"]={
+  duration:()=>28,totalDuration:()=>28,
+  seek(value){playhead=value;return this;},
+  time(value){return value===undefined?playhead:this.seek(value);},
+  totalTime(value){return this.time(value);},
+  pause(){return this;}
+};
+</script>
+<script src="composition.js"></script>
+</body>
+</html>

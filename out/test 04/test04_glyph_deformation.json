@@ -1,0 +1,61 @@
+{
+  "glyph": "S",
+  "source": "Test 03 normalized Be Vietnam Pro 900 outlines from the local production font",
+  "method": "Subdivide font outline segments to at most five world units, apply a compact fourth-order horizontal warp around normalized y=0.61, then use the same forward outline both for SVG and the wrist intersection.",
+  "timeline": {
+    "contact": 30,
+    "peak": 38,
+    "release": 46,
+    "settledBy": 54
+  },
+  "sampleFrames": [
+    {
+      "frame": 30,
+      "strokeOffset": 0
+    },
+    {
+      "frame": 33,
+      "strokeOffset": 15.46212242387077
+    },
+    {
+      "frame": 36,
+      "strokeOffset": 50.36763232686047
+    },
+    {
+      "frame": 38,
+      "strokeOffset": 56.18350272625831
+    },
+    {
+      "frame": 40,
+      "strokeOffset": 55.53554991830929
+    },
+    {
+      "frame": 44,
+      "strokeOffset": 22.287293059321488
+    },
+    {
+      "frame": 47,
+      "strokeOffset": 0.6479528079490594
+    },
+    {
+      "frame": 50,
+      "strokeOffset": 5.915418737233331
+    },
+    {
+      "frame": 54,
+      "strokeOffset": 0.3259791614554176
+    }
+  ],
+  "estimatedPeakLocalDisplacement": {
+    "frame": 38,
+    "error": 56.18350272625831
+  },
+  "baselinePeakLocalDisplacement": {
+    "frame": 33,
+    "error": 25.220640986013425
+  },
+  "displacementUnits": "World design units, camera excluded. Left outline sampled at 49 shared normalized y coordinates.",
+  "minimumLocalDerivative": 0.8280998164686829,
+  "properNonadjacentSegmentCrossings": 0,
+  "validation": "Positive horizontal derivative at every sampled frame, unchanged y coordinates, and no detected self-crossings preserve contour topology."
+}

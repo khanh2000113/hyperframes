@@ -1,0 +1,36 @@
+# Test 06.1 implementation report
+
+## Rendering approach
+
+The benchmark uses a native WebGL 2 composition registered with HyperFrames. Chrome renders the geometric scene and a separate Canvas 2D editorial layer. Puppeteer captures lossless PNGs and FFmpeg encodes H.264 and muxes the seeded audio as 48 kHz stereo AAC. Remotion and its type checker were present. Three.js, React Three Fiber and a dedicated terrain renderer were absent from the checked dependency trees. Standard WebGL meshes were sufficient for this film.
+
+The planet is a triangulated sphere. The regional patch uses registered longitudes and latitudes in curved and tangent-plane XYZ, with actual Mapzen-derived elevation and 4.6× vertical exaggeration. The camera descends continuously through the opening atlas and then to the vessel. An altitude-dependent coordinate blend converts the surface to a tangent plane while retaining vertex identities. The same geography is used for the ending. Land masks independently preserve the Natural Earth coastline. The width gauge is a projection of two world-space guide points onto the editorial layer. Its computed length is 39.01 km, and the diagram illustrates the IEA’s approximate width.
+
+The tanker has a lofted hull, painted hull bands, a stepped bridge, deck piping, equipment, and shallow geometric wake strips. A fine water patch replaces the smooth atlas shading as the camera comes down to the sea. Animated multi-frequency normals, sky tint, Schlick Fresnel, and a specular lobe provide water response. The hull darkens into the macro-level cut. Macro geometry has its own coordinate scale and separate camera. Two variable-thickness tube surfaces stretch and bend into numeric outlines with fixed connectivity. The two shapes narrow into trails, matching geographic arc centerlines at the network cut by backprojecting points from the geographic lens into the macro camera. The camera then pulls back on the same globe used in the opening.
+
+## Test 06 baseline and skill contribution
+
+The baseline review included the actual MP4, its decoded cube and portal, the source and audio generator, the camera and transition traces, and both reports. Test 06’s consistent X/Y register gave continuity to its transformations, but its repeated centered framing and persistent progress furniture made the six beats feel more similar than their geometry. This film changes the camera's relationship to the subject repeatedly, from a distant orbit through a low approach beside the vessel. The set uses new documentary typography and an editorial narrative. Daniel Haida’s reference contributed the one-dominant-action principle, object-driven transition and material cues, stagger, the move from cue to cue, and the decoded QA loop. It supplied no film assets or implementation.
+
+| Capability | Test 06 | Test 06.1 |
+|---|---|---|
+| M01–M02 · Morph and shared geometry | One inventory of 48 strips across the whole shot | Registered cartographic grid, continuous oil surfaces, and two path centerlines matched at the atlas reveal |
+| M03, M13 · Camera | One studio-space spline and a fixed lens | Flyover and near-water world path, geographically matched return, and separate macro lens with an editorial cut |
+| M04–M05 · Geometry and layering | Beveled studio objects, floor, screen-space headings | Planet, displaced coordinates, vessel and oil geometry, foreground passes, georeferenced labels and screen-space editorial title |
+| M06–M07, M15 · Materials and lights | Analytic studio chrome, matte, and glass-like bands | Separate atmosphere, rock, sea, hull paint and oil shaders. Horizon and Fresnel respond to the changing camera |
+| M08 · Weight and rhythm | Staggered independent strip movements | Slow orbit and title hold, brief descent, measured vessel pass and stretched oil shapes |
+| M09–M10, M16 · Procedural geometry and type | Waves and swept year digits | Geodetic terrain processing, lofted ship, geometric wake and swept oil numerals |
+| M11 · Audio | Local seeded effects and sample cue timings | Same sample clock and related synthesis methods, with an atmospheric bed and maritime layers |
+| M12 · Visual QA | Drafts and final decoded frame strips | Added atlas alignment, cut-point projection checks, encoded temporal measurements, and targeted corrections |
+| M14, M17 · Geography and documentary | Outside Test 06’s scope | Sourced coastline and relief, active geographic scale changes, historical data and explicit illustration labels |
+
+Test 06 contributed the frame-source adapter pattern, native Chrome capture script, TypeScript static checking, video and audio verification, vector operations, quintic interpolation, and a seeded audio cue structure. No existing composition or library was edited. New reusable primitives include the geodetic transform, registered globe/terrain, monotone logarithmic camera interpolation, indexed hull and wake, numerical surface deformation, screen-matched path transfer and environmental shaders.
+
+## Verification and limitations
+
+The first draft hid the hull behind a raised chart water surface. It also cropped too much of the opening globe and concealed most of the network. The next pass corrected the depth ordering, widened the orbit, and softened the terrain normals. A transition check identified the rectangular terrain edge and a regular repetitive wave field. The subsequent pass added tapered patch arrival, removed depth fighting at orbital ranges, and broke up the marine normal field. The reviews inspected both the short handoffs and the finished H.264. The transition sheet includes 88 frame slots. Some windows overlap. The verified master has 1,200 frames and exactly 20.000 seconds. A 144 × 256 luma comparison found changes at every adjacent frame. The largest mean differences were caused by the approach into the hull and the changes in scene at 10.00 and 13.50 seconds. FFmpeg decoded the full master without errors. Decoded stereo audio aligned at zero samples and measured −24.5 LUFS integrated and −8.2 dBFS true peak. Audio QA was numerical. Strict JavaScript type checking and HyperFrames lint passed. HyperFrames check exited successfully with a dead-stretch warning on the moving canvas, so the final visual assessment used decoded media.
+
+The atmosphere is an analytic rim and horizon model. Water and oil use simulated reflectivity, and the fluid shape is deterministic surface deformation without a solver. Terrain lighting uses vertex slopes and shader color response without cast terrain shadows. The regional shoreline is generalized. The width is an illustrative scale, ships and trade connections are fictional visualizations, and exact political boundaries are omitted. The 10.00-second match cut crosses two distinct coordinate systems. The 13.50-second path transfer shares projected centerlines, then returns to Earth coordinates. The lens motion on each rig was verified independently.
+
+The highest-priority reuse candidates are the coordinate basis, regional mesh, logarithmic camera tracks, and route handoff. Further refinement areas are far-water aliasing, hull fittings and soft contact reflection, and an atmospheric model that resolves shadows at a finer scale. See the source README for complete render commands and the acceptance report for measured values.
+

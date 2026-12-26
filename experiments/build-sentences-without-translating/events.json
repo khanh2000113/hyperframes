@@ -1,0 +1,227 @@
+{
+  "gear-tick": {
+    "frame": 10,
+    "sfx": [
+      "click.wav",
+      0.12,
+      0.16,
+      0.17
+    ]
+  },
+  "gear-accelerate": {
+    "frame": 32,
+    "sfx": [
+      "tension",
+      0.38,
+      0.105,
+      0.22
+    ]
+  },
+  "gear-fast": {
+    "frame": 38,
+    "sfx": [
+      "click.wav",
+      0.11,
+      0.12,
+      0.27
+    ]
+  },
+  "gear-jam": {
+    "frame": 55,
+    "sfx": [
+      "record_scratch.wav",
+      0.32,
+      0.2,
+      0.24
+    ]
+  },
+  "lever-grip": {
+    "frame": 75,
+    "sfx": [
+      "click.wav",
+      0.11,
+      0.105,
+      -0.31
+    ]
+  },
+  "lever-off": {
+    "frame": 90,
+    "sfx": [
+      "snap.wav",
+      0.2,
+      0.19,
+      -0.25
+    ]
+  },
+  "cafe-cup-land": {
+    "frame": 147,
+    "sfx": [
+      "pop.wav",
+      0.18,
+      0.14,
+      0.24
+    ]
+  },
+  "coffee-grip": {
+    "frame": 168,
+    "sfx": [
+      "click.wav",
+      0.1,
+      0.1,
+      0.15
+    ]
+  },
+  "coffee-dock": {
+    "frame": 198,
+    "sfx": [
+      "pop.wav",
+      0.19,
+      0.19,
+      0.1
+    ]
+  },
+  "coffee-read": {
+    "frame": 218,
+    "sfx": [
+      "chime.wav",
+      0.4,
+      0.1,
+      0.09
+    ]
+  },
+  "coffee-return": {
+    "frame": 303,
+    "sfx": [
+      "pop.wav",
+      0.16,
+      0.11,
+      0.09
+    ]
+  },
+  "station-grip": {
+    "frame": 382,
+    "sfx": [
+      "click.wav",
+      0.11,
+      0.1,
+      0.13
+    ]
+  },
+  "station-dock": {
+    "frame": 408,
+    "sfx": [
+      "snap.wav",
+      0.18,
+      0.17,
+      0.12
+    ]
+  },
+  "station-read": {
+    "frame": 427,
+    "sfx": [
+      "chime.wav",
+      0.28,
+      0.085,
+      0.1
+    ]
+  },
+  "sign-return": {
+    "frame": 510,
+    "sfx": [
+      "snap.wav",
+      0.19,
+      0.13,
+      0.15
+    ]
+  },
+  "sign-travel": {
+    "frame": 519,
+    "sfx": [
+      "whoosh_soft.wav",
+      0.34,
+      0.1,
+      0.3
+    ]
+  },
+  "help-grip": {
+    "frame": 570,
+    "sfx": [
+      "click.wav",
+      0.13,
+      0.1,
+      -0.16
+    ]
+  },
+  "help-stretch": {
+    "frame": 577,
+    "sfx": [
+      "rubber",
+      0.46,
+      0.12,
+      -0.12
+    ]
+  },
+  "help-release": {
+    "frame": 599,
+    "sfx": [
+      "pop.wav",
+      0.19,
+      0.17,
+      -0.08
+    ]
+  },
+  "point": {
+    "frame": 652,
+    "sfx": [
+      "chime.wav",
+      0.34,
+      0.11,
+      0.32
+    ]
+  },
+  "see": {
+    "frame": 751,
+    "sfx": [
+      "click.wav",
+      0.1,
+      0.1,
+      -0.18
+    ]
+  },
+  "choose": {
+    "frame": 766,
+    "sfx": [
+      "click.wav",
+      0.1,
+      0.11,
+      0
+    ]
+  },
+  "say": {
+    "frame": 781,
+    "sfx": [
+      "pop.wav",
+      0.16,
+      0.13,
+      0.18
+    ]
+  },
+  "bookmark": {
+    "frame": 823,
+    "sfx": [
+      "snap.wav",
+      0.18,
+      0.18,
+      0.15
+    ]
+  },
+  "loop-plates": {
+    "frame": 869,
+    "sfx": [
+      "whoosh_soft.wav",
+      0.45,
+      0.11,
+      0.23
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "armRatio": 0.88,
+  "armRatioError": 9.769962616701378e-15,
+  "footLockMax": 0,
+  "helperPointMax": 0,
+  "contacts": {
+    "lever": {
+      "frames": 16,
+      "max": 0
+    },
+    "cup": {
+      "frames": 31,
+      "max": 0
+    },
+    "station-token": {
+      "frames": 27,
+      "max": 0
+    },
+    "sentence-tab": {
+      "frames": 30,
+      "max": 0
+    },
+    "bookmark": {
+      "frames": 17,
+      "max": 0
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "chunk": "I'd like...",
+    "prefix": "I'd like",
+    "tail": "a coffee, please.",
+    "full": "I'd like a coffee, please."
+  },
+  {
+    "chunk": "I'm looking for...",
+    "prefix": "I'm looking for",
+    "tail": "the station.",
+    "full": "I'm looking for the station."
+  },
+  {
+    "chunk": "Could you help me...?",
+    "prefix": "Could you help me",
+    "tail": "find it?",
+    "full": "Could you help me find it?"
+  }
+]

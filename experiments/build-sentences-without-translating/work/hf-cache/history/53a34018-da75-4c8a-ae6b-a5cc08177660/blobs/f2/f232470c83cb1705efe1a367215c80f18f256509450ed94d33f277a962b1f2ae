@@ -1,0 +1,349 @@
+[
+  {
+    "id": "start",
+    "frame": 0,
+    "kind": "entry"
+  },
+  {
+    "id": "gear-tick",
+    "frame": 10,
+    "kind": "mechanical-tick",
+    "sfx": [
+      "click.wav",
+      0.12,
+      0.16,
+      0.17
+    ]
+  },
+  {
+    "id": "gear-accelerate",
+    "frame": 32,
+    "kind": "acceleration",
+    "sfx": [
+      "tension",
+      0.38,
+      0.105,
+      0.22
+    ]
+  },
+  {
+    "id": "gear-fast",
+    "frame": 38,
+    "kind": "mechanical-tick",
+    "sfx": [
+      "click.wav",
+      0.11,
+      0.12,
+      0.27
+    ]
+  },
+  {
+    "id": "gear-jam",
+    "frame": 55,
+    "kind": "impact",
+    "sfx": [
+      "record_scratch.wav",
+      0.32,
+      0.2,
+      0.24
+    ]
+  },
+  {
+    "id": "lever-grip",
+    "frame": 75,
+    "kind": "hand-contact",
+    "sfx": [
+      "click.wav",
+      0.11,
+      0.105,
+      -0.31
+    ]
+  },
+  {
+    "id": "lever-off",
+    "frame": 90,
+    "kind": "release",
+    "sfx": [
+      "snap.wav",
+      0.2,
+      0.19,
+      -0.25
+    ],
+    "after": [
+      "lever-grip"
+    ]
+  },
+  {
+    "id": "cafe-cup-land",
+    "frame": 147,
+    "kind": "placement",
+    "sfx": [
+      "pop.wav",
+      0.18,
+      0.14,
+      0.24
+    ],
+    "after": [
+      "lever-off"
+    ]
+  },
+  {
+    "id": "coffee-grip",
+    "frame": 168,
+    "kind": "hand-contact",
+    "sfx": [
+      "click.wav",
+      0.1,
+      0.1,
+      0.15
+    ],
+    "after": [
+      "cafe-cup-land"
+    ]
+  },
+  {
+    "id": "coffee-dock",
+    "frame": 198,
+    "kind": "hand-release",
+    "sfx": [
+      "pop.wav",
+      0.19,
+      0.19,
+      0.1
+    ],
+    "after": [
+      "coffee-grip"
+    ]
+  },
+  {
+    "id": "coffee-read",
+    "frame": 218,
+    "kind": "text-lock",
+    "sfx": [
+      "chime.wav",
+      0.4,
+      0.1,
+      0.09
+    ],
+    "after": [
+      "coffee-dock"
+    ]
+  },
+  {
+    "id": "coffee-return",
+    "frame": 303,
+    "kind": "shape-lock",
+    "sfx": [
+      "pop.wav",
+      0.16,
+      0.11,
+      0.09
+    ],
+    "after": [
+      "coffee-read"
+    ]
+  },
+  {
+    "id": "station-spot",
+    "frame": 339,
+    "kind": "spot"
+  },
+  {
+    "id": "station-grip",
+    "frame": 382,
+    "kind": "hand-contact",
+    "sfx": [
+      "click.wav",
+      0.11,
+      0.1,
+      0.13
+    ],
+    "after": [
+      "station-spot"
+    ]
+  },
+  {
+    "id": "station-dock",
+    "frame": 408,
+    "kind": "hand-release",
+    "sfx": [
+      "snap.wav",
+      0.18,
+      0.17,
+      0.12
+    ],
+    "after": [
+      "station-grip"
+    ]
+  },
+  {
+    "id": "station-read",
+    "frame": 427,
+    "kind": "text-lock",
+    "sfx": [
+      "chime.wav",
+      0.28,
+      0.085,
+      0.1
+    ],
+    "after": [
+      "station-dock"
+    ]
+  },
+  {
+    "id": "sign-return",
+    "frame": 510,
+    "kind": "shape-lock",
+    "sfx": [
+      "snap.wav",
+      0.19,
+      0.13,
+      0.15
+    ],
+    "after": [
+      "station-read"
+    ]
+  },
+  {
+    "id": "sign-travel",
+    "frame": 519,
+    "kind": "directional-pass",
+    "sfx": [
+      "whoosh_soft.wav",
+      0.34,
+      0.1,
+      0.3
+    ],
+    "after": [
+      "sign-return"
+    ]
+  },
+  {
+    "id": "help-grip",
+    "frame": 570,
+    "kind": "hand-contact",
+    "sfx": [
+      "click.wav",
+      0.13,
+      0.1,
+      -0.16
+    ]
+  },
+  {
+    "id": "help-stretch",
+    "frame": 577,
+    "kind": "elastic-load",
+    "sfx": [
+      "rubber",
+      0.46,
+      0.12,
+      -0.12
+    ],
+    "after": [
+      "help-grip"
+    ]
+  },
+  {
+    "id": "help-release",
+    "frame": 599,
+    "kind": "elastic-release",
+    "sfx": [
+      "pop.wav",
+      0.19,
+      0.17,
+      -0.08
+    ],
+    "after": [
+      "help-stretch"
+    ]
+  },
+  {
+    "id": "help-read",
+    "frame": 618,
+    "kind": "text-lock",
+    "after": [
+      "help-release"
+    ]
+  },
+  {
+    "id": "point",
+    "frame": 652,
+    "kind": "helper-points",
+    "sfx": [
+      "chime.wav",
+      0.34,
+      0.11,
+      0.32
+    ],
+    "after": [
+      "help-read"
+    ]
+  },
+  {
+    "id": "see",
+    "frame": 751,
+    "kind": "recap-step",
+    "sfx": [
+      "click.wav",
+      0.1,
+      0.1,
+      -0.18
+    ]
+  },
+  {
+    "id": "choose",
+    "frame": 766,
+    "kind": "recap-step",
+    "sfx": [
+      "click.wav",
+      0.1,
+      0.11,
+      0
+    ],
+    "after": [
+      "see"
+    ]
+  },
+  {
+    "id": "say",
+    "frame": 781,
+    "kind": "recap-step",
+    "sfx": [
+      "pop.wav",
+      0.16,
+      0.13,
+      0.18
+    ],
+    "after": [
+      "choose"
+    ]
+  },
+  {
+    "id": "bookmark",
+    "frame": 823,
+    "kind": "bookmark-lock",
+    "sfx": [
+      "snap.wav",
+      0.18,
+      0.18,
+      0.15
+    ],
+    "after": [
+      "say"
+    ]
+  },
+  {
+    "id": "loop-plates",
+    "frame": 869,
+    "kind": "machine-fold",
+    "sfx": [
+      "whoosh_soft.wav",
+      0.45,
+      0.11,
+      0.23
+    ],
+    "after": [
+      "bookmark"
+    ]
+  }
+]

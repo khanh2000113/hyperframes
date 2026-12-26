@@ -1,0 +1,25 @@
+import {FPS,FRAMES} from "./motion";
+import {renderFrame} from "./scene";
+
+interface NativeSource {
+  element: Element;
+  sourceRange: {start:number;duration:number;fps:number};
+  render(time:number):void;
+}
+const host: Window & {__hyperframes?: {registerFrameSource(source:NativeSource):void}} = window;
+const root = document.getElementById("s3-pilot-02");
+const world = document.getElementById("world");
+if (!root || !world || !host.__hyperframes?.registerFrameSource) {
+  throw new Error("Native HyperFrames frame source unavailable");
+}
+function render(time:number) {
+  const frame = Math.max(0,Math.min(FRAMES-1,Math.round(time*FPS)));
+  if (world.dataset.frame === String(frame)) return;
+  world.innerHTML = renderFrame(frame);
+  world.dataset.frame = String(frame);
+}
+host.__hyperframes.registerFrameSource({
+  element:root,sourceRange:{start:0,duration:FRAMES/FPS,fps:FPS},render
+});
+render(0);
+

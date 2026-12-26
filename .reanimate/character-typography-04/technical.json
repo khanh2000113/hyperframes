@@ -1,0 +1,141 @@
+{
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 330,
+    "seconds": 11,
+    "codec": "H.264",
+    "pixelFormat": "yuv420p",
+    "encoderOptions": "rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpste",
+    "audioCodec": "AAC",
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "bytes": 1950271
+  },
+  "fullDecode": "passed",
+  "blankFrameIndices": [],
+  "portalUnmaskMean8BitLumaDelta": 5.466,
+  "audio": {
+    "integratedLufs": -29.9,
+    "truePeakDbtp": -13.4,
+    "clippedSamples": 0,
+    "checks": [
+      {
+        "frame": 6,
+        "kind": "shoe",
+        "decodedPeakDbfs": -18.94
+      },
+      {
+        "frame": 13,
+        "kind": "shoe",
+        "decodedPeakDbfs": -20.54
+      },
+      {
+        "frame": 19,
+        "kind": "shoe",
+        "decodedPeakDbfs": -20.2
+      },
+      {
+        "frame": 26,
+        "kind": "scrape",
+        "decodedPeakDbfs": -20.16
+      },
+      {
+        "frame": 30,
+        "kind": "thud",
+        "decodedPeakDbfs": -14.0
+      },
+      {
+        "frame": 34,
+        "kind": "rubber",
+        "decodedPeakDbfs": -17.84
+      },
+      {
+        "frame": 46,
+        "kind": "chit",
+        "decodedPeakDbfs": -19.02
+      },
+      {
+        "frame": 85,
+        "kind": "shoe",
+        "decodedPeakDbfs": -15.44
+      },
+      {
+        "frame": 109,
+        "kind": "scrape",
+        "decodedPeakDbfs": -18.94
+      },
+      {
+        "frame": 119,
+        "kind": "shoe",
+        "decodedPeakDbfs": -19.58
+      },
+      {
+        "frame": 128,
+        "kind": "rubber",
+        "decodedPeakDbfs": -20.98
+      },
+      {
+        "frame": 135,
+        "kind": "sweep",
+        "decodedPeakDbfs": -15.8
+      },
+      {
+        "frame": 192,
+        "kind": "thud",
+        "decodedPeakDbfs": -14.69
+      },
+      {
+        "frame": 204,
+        "kind": "shoe",
+        "decodedPeakDbfs": -22.53
+      },
+      {
+        "frame": 215,
+        "kind": "chit",
+        "decodedPeakDbfs": -20.27
+      },
+      {
+        "frame": 221,
+        "kind": "tension",
+        "decodedPeakDbfs": -17.13
+      },
+      {
+        "frame": 229,
+        "kind": "scrape",
+        "decodedPeakDbfs": -17.54
+      },
+      {
+        "frame": 246,
+        "kind": "snap",
+        "decodedPeakDbfs": -13.66
+      },
+      {
+        "frame": 254,
+        "kind": "chit",
+        "decodedPeakDbfs": -18.68
+      },
+      {
+        "frame": 263,
+        "kind": "chit",
+        "decodedPeakDbfs": -18.63
+      },
+      {
+        "frame": 288,
+        "kind": "shoe",
+        "decodedPeakDbfs": -14.83
+      },
+      {
+        "frame": 304,
+        "kind": "scrape",
+        "decodedPeakDbfs": -21.8
+      },
+      {
+        "frame": 309,
+        "kind": "resolve",
+        "decodedPeakDbfs": -15.6
+      }
+    ]
+  }
+}

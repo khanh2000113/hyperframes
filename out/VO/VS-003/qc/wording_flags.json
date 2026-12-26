@@ -1,0 +1,79 @@
+[
+  {
+    "id": "VO_01",
+    "confirmedByMachine": true,
+    "rawText": "Make không chỉ có nghĩa là làm",
+    "retryText": "",
+    "focusedText": ""
+  },
+  {
+    "id": "VO_02",
+    "confirmedByMachine": false,
+    "rawText": "I can't make up my mind.",
+    "retryText": "Chọn quà mở phân vân, I can't make up my mind.",
+    "focusedText": "Chọn qua mà phân vấn ai kia"
+  },
+  {
+    "id": "VO_03",
+    "confirmedByMachine": true,
+    "rawText": "I can't make up my mind.",
+    "retryText": "Chọn quà mở phân vân, I can't make up my mind.",
+    "focusedText": "Chọn qua mà phân vấn ai kia"
+  },
+  {
+    "id": "VO_04",
+    "confirmedByMachine": true,
+    "rawText": "Nhắc bạn mang bánh. Make sure you bring the cake.",
+    "retryText": "",
+    "focusedText": ""
+  },
+  {
+    "id": "VO_05",
+    "confirmedByMachine": true,
+    "rawText": "Nhắc bạn mang bánh. Make sure you bring the cake.",
+    "retryText": "",
+    "focusedText": ""
+  },
+  {
+    "id": "VO_06",
+    "confirmedByMachine": true,
+    "rawText": "Đến vừa kịp lúc, I made it just in time.",
+    "retryText": "Đến vừa kịp lúc, I made it just in time.",
+    "focusedText": ""
+  },
+  {
+    "id": "VO_07",
+    "confirmedByMachine": true,
+    "rawText": "Đến vừa kịp lúc, I made it just in time.",
+    "retryText": "Đến vừa kịp lúc, I made it just in time.",
+    "focusedText": ""
+  },
+  {
+    "id": "VO_08",
+    "confirmedByMachine": true,
+    "rawText": "Người nhận quà vui mừng. You made my day.",
+    "retryText": "Người nhận quà vui mừng. You made my day.",
+    "focusedText": ""
+  },
+  {
+    "id": "VO_09",
+    "confirmedByMachine": true,
+    "rawText": "Người nhận quà vui mừng. You made my day.",
+    "retryText": "Người nhận quà vui mừng. You made my day.",
+    "focusedText": ""
+  },
+  {
+    "id": "VO_10",
+    "confirmedByMachine": false,
+    "rawText": "Bốn cụ mếch, một câu chuyện.",
+    "retryText": "",
+    "focusedText": "Một câu chuyện"
+  },
+  {
+    "id": "VO_11",
+    "confirmedByMachine": false,
+    "rawText": "Lưu lại nha",
+    "retryText": "",
+    "focusedText": ""
+  }
+]

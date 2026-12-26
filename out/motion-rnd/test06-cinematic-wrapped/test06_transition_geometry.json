@@ -1,0 +1,75 @@
+{
+  "persistentStrips": 48,
+  "bevelSides": 8,
+  "longitudinalSegments": 6,
+  "trianglesPerStrip": 112,
+  "verticesPerFrame": 16128,
+  "cameraCrossingFrame": 711,
+  "maxStripCenterStepWorldUnits": 0.6109631615061848,
+  "frameValidation": "900 frames generated with fixed vertex count and finite vertex attributes. Endpoint spot checks use strip center displacement.",
+  "checks": [
+    {
+      "from": "2026",
+      "to": "disc",
+      "start": 1.65,
+      "end": 2.65,
+      "frame": 108,
+      "maxCenterDisplacementAcrossTwoMicroseconds": 1.7061798085120705e-7,
+      "method": "Zero remains the same outer stroke inventory as its radius expands into a disc. Other digits draw inward into the interior grooves."
+    },
+    {
+      "from": "disc",
+      "to": "waveform",
+      "start": 2.91,
+      "end": 3.81,
+      "frame": 212,
+      "maxCenterDisplacementAcrossTwoMicroseconds": 0.000001933477987329527,
+      "method": "The closed segmented grooves unroll into four sampled waveform lanes. Strip identity and mesh connectivity persist."
+    },
+    {
+      "from": "waveform",
+      "to": "columns",
+      "start": 4.26,
+      "end": 5.35,
+      "frame": 264,
+      "maxCenterDisplacementAcrossTwoMicroseconds": 0.0000025898709234807116,
+      "method": "Corresponding waveform strips reshape into four material strata in each of twelve depth-staggered columns."
+    },
+    {
+      "from": "columns",
+      "to": "panels",
+      "start": 7.03,
+      "end": 7.94,
+      "frame": 432,
+      "maxCenterDisplacementAcrossTwoMicroseconds": 2.2395640897343583e-11,
+      "method": "Each material strip moves into one of eight tiles on one of six thin faces; the print comes from UV-indexed shader graphics."
+    },
+    {
+      "from": "panels",
+      "to": "cube",
+      "start": 8.03,
+      "end": 9.22,
+      "frame": 531,
+      "maxCenterDisplacementAcrossTwoMicroseconds": 0.0000011558123040682767,
+      "method": "The six faces rotate about fixed edge axes. Eight tiles in a face share one hinge transform before the corner seams seat."
+    },
+    {
+      "from": "cube",
+      "to": "portal",
+      "start": 9.9,
+      "end": 10.96,
+      "frame": 600,
+      "maxCenterDisplacementAcrossTwoMicroseconds": 0.000026924292436084627,
+      "method": "The hinges reverse, spreading the faces. The strip mesh then redistributes onto four edges of a through-aperture."
+    },
+    {
+      "from": "portal",
+      "to": "2027",
+      "start": 11.98,
+      "end": 13.65,
+      "frame": 744,
+      "maxCenterDisplacementAcrossTwoMicroseconds": 5.186735296877711e-7,
+      "method": "The same aperture strips move forward in world space and reshape into a new arrangement of the four numeral paths."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "direct_reuse": [
+    {
+      "path": "experiments/character-system/v1/index.ts",
+      "use": "Canonical head, face and pose rendering, events, default scale, foot tracks, reach-envelope IK, arm swing and expression/blink tracks."
+    },
+    {
+      "path": "experiments/semantic-motion-system/v1/index.ts",
+      "use": "Typesetting, contour splitting and interpolation, component assembly, reverse interpolation and grip binding."
+    },
+    {
+      "path": "experiments/continuous-motion-composer/v1/composer.ts",
+      "use": "Deterministic state evaluation, persistent object IDs, action handoffs and camera spline."
+    },
+    {
+      "path": "experiments/character-typography-03/geometry.ts",
+      "use": "Original radial O counter function that TEST 04/04.1 reexports. TEST 08 uses it directly with new dimensions."
+    },
+    {
+      "path": "experiments/typography-object-morphing-05-1/sound.py",
+      "use": "Existing offline Sound Design V2+ material selection, PCM mixing, panning and cue manifest. The original file is loaded read-only."
+    },
+    {
+      "path": "C:/Github/MOTION_GRAPHIC_V3/pilot-01/assets/sfx",
+      "use": "Existing click, ding, reverse whoosh, snap, chime and soft whoosh files used by the established Foley mixer. Individual cue origins are listed in sfx_cue_sheet.json."
+    },
+    {
+      "path": "experiments/typography-transfer-02/public/be-vietnam-pro-600.ttf",
+      "use": "Local appearance and Vietnamese glyph coverage."
+    }
+  ],
+  "adapted_reuse": [
+    {
+      "path": "experiments/continuous-motion-composer/test-07-1/hyperframes.ts",
+      "use": "Frame-source registration template for the pinned native HyperFrames 0.9.15 CLI."
+    },
+    {
+      "path": "experiments/typography-object-morphing-05/extract-glyphs.ps1",
+      "use": "Windows outline extraction adapted for supplemental digit 4 from the existing Be Vietnam Pro Black TTF."
+    },
+    {
+      "path": "experiments/continuous-motion-composer/test-07-1/verify.py",
+      "use": "Encoded audio correlation, decoded blank detection and compact QC sheet generation adapted for 840 frames."
+    },
+    {
+      "path": "skills/adaptive-video-editor/SKILL.md",
+      "use": "Existing staging, educational hierarchy, asset provenance and QC workflow."
+    },
+    {
+      "path": "skills/video-shotcraft-main/SKILL.md",
+      "use": "Existing beat and camera planning and action-based SFX guidance."
+    }
+  ],
+  "new_mappings": [
+    "4 to mattress and bed frame",
+    "JACKET to body, sleeves, collar, zipper and pocket",
+    "HOME to wall, window, roof and threshold",
+    "Detached wall and roof to lower and upper 4 respectively"
+  ],
+  "new_choreography": [
+    "Recline and hook tap",
+    "Stretch and rise",
+    "Jacket grip, transfer and overlay",
+    "O portal dimensions and traversal",
+    "Brake, turn and reverse along same floor",
+    "Home approach",
+    "Rest and loop"
+  ],
+  "new_project_assets": [
+    "Project-specific vector alarm and street rooflines",
+    "Worn jacket overlay",
+    "Supplemental font outline for numeral 4"
+  ],
+  "partial_or_unverified": [
+    {
+      "path": "C:/Github/REANIMATE/effect_library/registry.json",
+      "detail": "No standalone Kinetic Typography effect has individual approved status in the local registry. The pilot uses the verified Semantic Motion contour APIs for its kinetic type."
+    },
+    {
+      "detail": "The dressing and recline are one-off choreography with flat 2D occlusion and bound contacts. They supply no general garment physics or depth collisions."
+    },
+    {
+      "detail": "This pilot renders through native HyperFrames. The earlier Remotion compatibility evidence was audited, but the pilot has no Remotion entry point."
+    }
+  ]
+}

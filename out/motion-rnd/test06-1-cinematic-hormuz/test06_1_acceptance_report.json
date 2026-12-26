@@ -1,0 +1,224 @@
+{
+  "composition": "CinematicHormuzTest061",
+  "title": "39 KM. A Passage the World Depends On.",
+  "score": 86,
+  "maximum_score": 100,
+  "subjective_grading_basis": "Frame sequences decoded from the final master, checked against geography, camera, path and sound measurements. Points are evaluator judgments.",
+  "baseline": {
+    "composition": "CinematicWrappedTest06",
+    "published_score": 85,
+    "comparison": "The scorecards use different weights. Camera scale, environmental materials, editorial composition and transition mechanisms are compared in the implementation report."
+  },
+  "scorecard": [
+    {
+      "category": "Camera choreography and spatial continuity",
+      "points": 17,
+      "maximum": 20,
+      "evidence": "The camera orbits, descends, tracks low by the hull and returns to orbit. Lens continuity is checked within each rig. The hull-to-macro handoff is a deliberate separate-space cut."
+    },
+    {
+      "category": "Object transformation and shared geometry",
+      "points": 13,
+      "maximum": 15,
+      "evidence": "The spherical patch flattens from registered samples. Oil surfaces form 20 and two centerlines match the geographic arcs at the cut. The tanker hull supplies a material cue."
+    },
+    {
+      "category": "True 3D and dimensional quality",
+      "points": 13,
+      "maximum": 15,
+      "evidence": "Depth-tested relief, hull silhouette, bridge, wake and dimensional digits are visible in the decoded frames. Hull details remain stylized at close range."
+    },
+    {
+      "category": "Materials and lighting",
+      "points": 12,
+      "maximum": 15,
+      "evidence": "Twilight rim, relief normals and paired amber/blue highlights on the macro surface are legible. Far-water patterns, rocky detail and hull reflections remain approximations."
+    },
+    {
+      "category": "Motion weight and rhythm",
+      "points": 8,
+      "maximum": 10,
+      "evidence": "The slow orbit, logarithmic plunge, sea-level pass and stretched oil contrast clearly. The approach spends a few frames crossing open water before the vessel reads."
+    },
+    {
+      "category": "Composition and typography",
+      "points": 9,
+      "maximum": 10,
+      "evidence": "The serif title, geographic labels, oil number and source are legible in the decoded plate. The framing varies by subject and scale."
+    },
+    {
+      "category": "Factual and geographic accuracy",
+      "points": 5,
+      "maximum": 5,
+      "evidence": "The coastline and elevations are sourced. The 39 km gauge, 2025 context, and illustrative vessel and route captions distinguish evidence from staging."
+    },
+    {
+      "category": "Sound-motion synchronization",
+      "points": 4,
+      "maximum": 5,
+      "evidence": "Cue timing and encoded AAC alignment were measured from the final media. Subjective real-time listening was not graded."
+    },
+    {
+      "category": "Technical integrity and reproducibility",
+      "points": 5,
+      "maximum": 5,
+      "evidence": "The master matches frame count, duration, codec and pixel format. Source, geographic assets, exact commands, repeat-seek hashes and machine-readable audits are provided."
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "M01",
+      "capability": "Genuine object morphing",
+      "status": "PASS",
+      "evidence": "Same sampled oil tube topology deforms into the 20 on screen."
+    },
+    {
+      "id": "M02",
+      "capability": "Shared geometry transitions",
+      "status": "PASS",
+      "evidence": "Coordinate-registered map and matched screen-space path positions across the network cut. Two centerlines project to the same coordinates."
+    },
+    {
+      "id": "M03",
+      "capability": "Continuous camera choreography",
+      "status": "PASS",
+      "evidence": "Each rig is temporally coherent. The atlas, terrain and tanker use one camera, with explicit separate macro and network entry points."
+    },
+    {
+      "id": "M04",
+      "capability": "True 3D geometry and occlusion",
+      "status": "PASS",
+      "evidence": "Globe, displaced Earth, lofted vessel, wake and oil use indexed spatial triangle meshes with depth testing."
+    },
+    {
+      "id": "M05",
+      "capability": "2.5D layering and parallax",
+      "status": "PASS",
+      "evidence": "The terrain and hull move behind screen-space type. Country labels and the gauge project from world anchors."
+    },
+    {
+      "id": "M06",
+      "capability": "Distinct material treatments",
+      "status": "PASS",
+      "evidence": "Ocean, rock, hull paint, bridge fittings and oil render with visibly distinct roughness, color and specular behavior."
+    },
+    {
+      "id": "M07",
+      "capability": "Dynamic lighting and specular response",
+      "status": "PASS",
+      "evidence": "Fresnel rim, moving water highlights and glancing oil bands change with view, time and normals."
+    },
+    {
+      "id": "M08",
+      "capability": "Anticipation, weight and settling",
+      "status": "PASS",
+      "evidence": "The tanker establishes scale before the lens approaches. The oil changes thickness as it stretches, and the final camera slows toward its hold."
+    },
+    {
+      "id": "M09",
+      "capability": "Procedural geometry and waveforms",
+      "status": "PASS",
+      "evidence": "Parameterized wave fields, geometric foam, a lofted ship and deforming tubular meshes are inspected in their scene context."
+    },
+    {
+      "id": "M10",
+      "capability": "Kinetic typography as physical geometry",
+      "status": "PASS",
+      "evidence": "The metallic 20 is built from swept moving surfaces. Other editorial letterforms remain screen-space."
+    },
+    {
+      "id": "M11",
+      "capability": "Procedural audio synthesis",
+      "status": "PASS",
+      "evidence": "A seeded sample clock generates the entire track, from ambient drones to the final tone."
+    },
+    {
+      "id": "M12",
+      "capability": "Render-based visual QA",
+      "status": "PASS",
+      "evidence": "The first draft, transition trials and delivered H.264 were visually checked and used to revise the work."
+    },
+    {
+      "id": "M13",
+      "capability": "Multi-scale camera choreography",
+      "status": "PASS",
+      "evidence": "The opening world rig goes from 27,400 km camera-to-target distance to a 63 m close approach, plus macro scale, orbital pullback and regional return."
+    },
+    {
+      "id": "M14",
+      "capability": "Geographic projection and terrain continuity",
+      "status": "PASS",
+      "evidence": "Natural Earth and Mapzen assets share one coordinate system; the matching coastline becomes dimensional across the recorded descent."
+    },
+    {
+      "id": "M15",
+      "capability": "Environmental material rendering",
+      "status": "PARTIAL",
+      "evidence": "Terrain and real geometric ocean surfaces respond to directional and analytic light. Cast terrain shadows, ray-traced reflections and volumetric scattering are absent."
+    },
+    {
+      "id": "M16",
+      "capability": "Surface deformation",
+      "status": "PASS",
+      "evidence": "Physically motivated taper, stretch and curvature change are implemented as deterministic geometry, then verified from the final timeline."
+    },
+    {
+      "id": "M17",
+      "capability": "Spatial documentary storytelling",
+      "status": "PASS",
+      "evidence": "Planet, regional width, illustrative commerce, dated volume and wider connections remain readable with audio muted."
+    }
+  ],
+  "verification_notes": [
+    "Visual QA used sampled frames and dense transition sequences, plus downsampled adjacent-frame luma measurements. No real-time playback was used for grading.",
+    "The HyperFrames craft heuristic reported a static canvas stretch despite the measured encoded frame motion. Visual and encoded signal checks cover the animated content.",
+    "The tanker's path and global connections are illustrative. The gauge is schematic and the map is generalized. The simulation uses no live shipping data."
+  ],
+  "visual_evidence": {
+    "hero_sheet": "test06_1_contact_sheet.png",
+    "transition_sheet": "test06_1_transition_contact_sheet.png",
+    "poster_frame": 76,
+    "frame_windows_centered_at": [
+      180,
+      388,
+      422,
+      600,
+      708,
+      810,
+      1020,
+      1090
+    ],
+    "ffprobe_receipt": "qa/ffprobe.json"
+  },
+  "verified_technical_evidence": {
+    "duration_seconds": 20,
+    "decoded_frame_count": 1200,
+    "display_resolution": [
+      1080,
+      1920
+    ],
+    "frame_rate": 60,
+    "video_codec": "H.264",
+    "pixel_format": "yuv420p",
+    "x264_crf": 18,
+    "audio_codec": "AAC",
+    "sample_rate_hz": 48000,
+    "audio_channels": 2,
+    "audio_integrated_lufs": -24.5,
+    "audio_true_peak_dbfs": -8.2,
+    "audio_alignment_samples": 0,
+    "audio_source_decoded_correlation": [
+      0.999993,
+      0.999994
+    ],
+    "datum_width_gauge_km": 39.010276,
+    "macro_arc_projection_error_px": 9.60711850196813e-13,
+    "macro_arc_centerline_step_frame_809_to_810_px": 0.8009000899665794,
+    "mean_luma_delta_median": 1.6385362413194444,
+    "unchanged_steps_at_144x256": 0,
+    "preview_repeat_seek_sha256": "17228e08951c919cacc666614a8eb8d7060ccb716aa27cf1f75bad102b5c73f3",
+    "strict_js_typecheck": "pass",
+    "hyperframes_lint": "pass",
+    "hyperframes_check": "exit 0 with one canvas craft warning; DOM contrast disabled"
+  }
+}

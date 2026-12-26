@@ -1,0 +1,113 @@
+{
+  "version": "1.0.0",
+  "world": "540 × 960 world units with authored camera and 2× base raster projection",
+  "objectId": "parcel",
+  "sources": {
+    "atlas": "Semantic Motion V1 typeset, using TEST 05 Be Vietnam Pro 900 outlines",
+    "mapping": "experiments/continuous-motion-composer/v1/objects.ts"
+  },
+  "phases": [
+    {
+      "id": "box",
+      "frames": [
+        44,
+        64
+      ],
+      "parts": [
+        {
+          "source": "B complete outline",
+          "destination": "Box body",
+          "method": "Perimeter contour interpolation with counters collapsing into an authored interior point"
+        },
+        {
+          "source": "O complete outline and counter",
+          "destination": "Lid rim",
+          "method": "Outer and inner contours interpolate to flattened horizontal lid band"
+        },
+        {
+          "source": "X complete outline",
+          "destination": "Latch",
+          "method": "Contour reshapes into a thickened short polyline"
+        }
+      ],
+      "supplements": [
+        "Thin fold line on the right of the assembled parcel",
+        "Flat ground ellipse that attenuates with elevation"
+      ],
+      "anchors": "Two stationary box-local grip offsets, translated with the same live world origin as the contours."
+    },
+    {
+      "id": "reverse",
+      "frames": [
+        236,
+        254
+      ],
+      "parts": [
+        {
+          "source": "Left portion of grounded box body",
+          "destination": "C"
+        },
+        {
+          "source": "Right portion of grounded box body",
+          "destination": "H"
+        },
+        {
+          "source": "Left portion of grounded lid",
+          "destination": "A"
+        },
+        {
+          "source": "Right portion of grounded lid",
+          "destination": "I"
+        },
+        {
+          "source": "Grounded latch contour",
+          "destination": "R"
+        }
+      ],
+      "method": "The same landed parcel is cut at two vertical seams. Its five contour groups independently interpolate into positioned CHAIR glyphs through prepareReverseMorph. The glyphs remain assembled until F270.",
+      "anchors": "The box must be on the ground and both hands free before transforming."
+    },
+    {
+      "id": "chair",
+      "frames": [
+        270,
+        294
+      ],
+      "parts": [
+        {
+          "source": "C",
+          "destination": "Back spine and rear post"
+        },
+        {
+          "source": "H",
+          "destination": "Second rear support"
+        },
+        {
+          "source": "A",
+          "destination": "Seat pan"
+        },
+        {
+          "source": "I",
+          "destination": "Front leg"
+        },
+        {
+          "source": "R",
+          "destination": "Broad backrest"
+        }
+      ],
+      "method": "Vertex interpolation from the resolved glyph contours to five authored chair components.",
+      "anchors": {
+        "seatWorld": [
+          594,
+          654
+        ],
+        "pelvisAtContact": [
+          594,
+          651
+        ],
+        "firstSeatedFrame": 338
+      }
+    }
+  ],
+  "typography": "The phrases use separate staged display glyphs. Only the annotated BOX and CHAIR components constitute prop morphs."
+}

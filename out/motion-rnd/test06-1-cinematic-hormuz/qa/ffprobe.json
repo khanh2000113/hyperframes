@@ -1,0 +1,205 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "mime_codec_string": "avc1.64002a",
+      "width": 1080,
+      "height": 1920,
+      "coded_width": 1088,
+      "coded_height": 1920,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 42,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 4,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 307200,
+      "duration": "20.000000",
+      "bit_rate": "5608390",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "1200",
+      "nb_read_frames": "1200",
+      "extradata_size": 50,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "encoder": "Lavc63.1.102 libx264"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "mime_codec_string": "mp4a.40.2",
+      "sample_fmt": "fltp",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 1024,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 960000,
+      "duration": "20.000000",
+      "bit_rate": "248955",
+      "nb_frames": "939",
+      "nb_read_frames": "938",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "SoundHandler"
+      }
+    }
+  ],
+  "format": {
+    "filename": "C:\\Github\\hyperframes\\out\\motion-rnd\\test06-1-cinematic-hormuz\\test06_1_cinematic_hormuz.mp4",
+    "nb_streams": 2,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long_name": "QuickTime / MOV",
+    "start_time": "0.000000",
+    "duration": "20.000000",
+    "size": "14676200",
+    "bit_rate": "5870480",
+    "probe_score": 100,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "encoder": "Lavf63.1.102"
+    }
+  },
+  "audio_match": {
+    "best_lag_samples": 0,
+    "source_decoded_stereo_correlation": [
+      0.999993,
+      0.999994
+    ]
+  },
+  "luma_motion_check": {
+    "frame_size": [
+      144,
+      256
+    ],
+    "median_step": 1.6385362413194444,
+    "unchanged_steps_at_this_scale": 0,
+    "largest_mean_differences": [
+      {
+        "to_frame": 590,
+        "luma": 12.9265
+      },
+      {
+        "to_frame": 592,
+        "luma": 12.7284
+      },
+      {
+        "to_frame": 591,
+        "luma": 11.8967
+      },
+      {
+        "to_frame": 593,
+        "luma": 11.7926
+      },
+      {
+        "to_frame": 589,
+        "luma": 11.3559
+      },
+      {
+        "to_frame": 588,
+        "luma": 10.0679
+      },
+      {
+        "to_frame": 600,
+        "luma": 10.0525
+      },
+      {
+        "to_frame": 595,
+        "luma": 9.696
+      },
+      {
+        "to_frame": 594,
+        "luma": 9.6389
+      },
+      {
+        "to_frame": 810,
+        "luma": 9.4005
+      },
+      {
+        "to_frame": 587,
+        "luma": 8.7865
+      },
+      {
+        "to_frame": 586,
+        "luma": 8.7166
+      }
+    ]
+  },
+  "audio_loudness": "Summary:\n\n  Integrated loudness:\n    I:         -24.5 LUFS\n    Threshold: -34.7 LUFS\n\n  Loudness range:\n    LRA:         6.7 LU\n    Threshold: -44.8 LUFS\n    LRA low:   -29.0 LUFS\n    LRA high:  -22.3 LUFS\n\n  True peak:\n    Peak:       -8.2 dBFS\n[out#0/null @ 000001c9554dc500] video:0KiB audio:3750KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:20.00 bitrate=N/A speed= 224x elapsed=0:00:00.08"
+}

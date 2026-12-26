@@ -1,0 +1,241 @@
+{
+  "baseline": "C:/Github/hyperframes/out/test 04.1/reanimate_character_typography_test_04_1.mp4",
+  "scope": "TEST 04.1 faceless character master candidate. Approval of that full-body identity remains pending user acceptance.",
+  "genealogy": "C:\\Github\\hyperframes\\examples\\core-verb-get\\src\\Art.tsx",
+  "baselineGeometry": {
+    "headShape": "circle",
+    "headCenter": [
+      0,
+      13
+    ],
+    "headDiameter": 124,
+    "headFill": "#FFFFFF",
+    "headToNeutralDesignHeight": "124:367, excluding outline",
+    "strokeWidth": 8,
+    "mainOutline": "#141416",
+    "caps": "round",
+    "joins": "round",
+    "collarStrokeWidth": 5,
+    "torsoFill": "#E8DDF9",
+    "shoulders": [
+      [
+        -48,
+        115
+      ],
+      [
+        43,
+        115
+      ]
+    ],
+    "hips": [
+      [
+        -11,
+        210
+      ],
+      [
+        14,
+        210
+      ]
+    ],
+    "neutralAnkles": [
+      [
+        -70,
+        318
+      ],
+      [
+        67,
+        318
+      ]
+    ],
+    "armSegments": [
+      [
+        44.4501,
+        49.2576
+      ],
+      [
+        50.6372,
+        49.1032
+      ]
+    ],
+    "legSegments": [
+      [
+        64.8845,
+        58.5235
+      ],
+      [
+        69.0797,
+        51.6236
+      ]
+    ]
+  },
+  "rig": {
+    "path": "experiments/character-typography-04/rig.ts",
+    "sha256": "f75585a75e56a30cc5dde68a5359f15198190fc181f4e23226e3c8897721d2b3",
+    "design": {
+      "head": [
+        0,
+        13
+      ],
+      "radius": 62,
+      "stroke": 8,
+      "headFill": "#FFFFFF",
+      "ink": "#141416",
+      "torso": "M-38 87 Q0 71 39 87 Q63 98 57 131 L48 193 Q43 212 23 214 H-25 Q-46 212 -50 190 L-57 130 Q-61 101 -38 87Z",
+      "collar": "M-20 86 Q0 101 20 86",
+      "torsoFill": "#E8DDF9",
+      "originalShirt": "#FFE4DE",
+      "shoulders": [
+        [
+          -48,
+          115
+        ],
+        [
+          43,
+          115
+        ]
+      ],
+      "hips": [
+        [
+          -11,
+          210
+        ],
+        [
+          14,
+          210
+        ]
+      ],
+      "armControls": [
+        [
+          -80,
+          145
+        ],
+        [
+          82,
+          150
+        ]
+      ],
+      "neutralHands": [
+        [
+          -91,
+          197
+        ],
+        [
+          100,
+          196
+        ]
+      ],
+      "knees": [
+        [
+          -38,
+          269
+        ],
+        [
+          40,
+          274
+        ]
+      ],
+      "ankles": [
+        [
+          -70,
+          318
+        ],
+        [
+          67,
+          318
+        ]
+      ],
+      "toeLengths": [
+        27,
+        20
+      ],
+      "pelvisY": 210
+    },
+    "lengths": {
+      "arms": [
+        [
+          44.45011248579693,
+          49.257613624697655
+        ],
+        [
+          50.63718989043527,
+          49.10320763453239
+        ]
+      ],
+      "legs": [
+        [
+          64.88451279003334,
+          58.52349955359813
+        ],
+        [
+          69.07966415668217,
+          51.62363799656123
+        ]
+      ]
+    },
+    "compositionScale": 0.59,
+    "geometryError": {
+      "frame": 299,
+      "value": 3.268496584496461e-13
+    }
+  },
+  "sourceReuse": [
+    {
+      "classification": "direct reuse",
+      "category": "CUSTOM_REMOTION",
+      "path": "experiments/character-typography-04/rig.ts",
+      "evidence": "Same solve() and graphic() imports as TEST 04.1. The source remains in place."
+    },
+    {
+      "classification": "direct reuse",
+      "category": "CUSTOM_REMOTION",
+      "path": "experiments/character-typography-03/geometry.ts",
+      "evidence": "Imports Hermite flow, interpolation, horizontal-edge sampling and SVG path serialization."
+    },
+    {
+      "classification": "adapted reuse",
+      "category": "CUSTOM_REMOTION",
+      "path": "experiments/character-typography-04/world.ts; experiments/character-typography-04-1/world.ts",
+      "evidence": "Phase-based stance/swing gait, local support anchors, grip and release, Hermite/log-scale camera, continuous aperture handoff. The STOP-specific pose tracks, X warp and O portal meshes were reviewed as source evidence."
+    },
+    {
+      "classification": "adapted reuse",
+      "category": "CUSTOM_REMOTION",
+      "path": "experiments/character-typography-04-1/events.json; experiments/character-typography-04-1/sound.py",
+      "evidence": "Shared frame clock with explicit predecessor events, zero-offset foley and cue-source peak sample logging."
+    },
+    {
+      "classification": "direct reuse",
+      "category": "CUSTOM_REMOTION",
+      "path": "experiments/character-typography-04/sound.py; experiments/character-typography-03/sound.py",
+      "evidence": "Offline foley synth via the same import chain as TEST 04.1. Local pilot click and snap samples supplement the synth."
+    },
+    {
+      "classification": "direct reuse",
+      "category": "HYPERFRAMES_REUSED",
+      "path": ".agents/remotion-app",
+      "evidence": "Same installed Remotion companion, Chromium SVG capture and FFmpeg encoding workflow. Native HyperFrames runtime compatibility is unverified."
+    },
+    {
+      "classification": "new implementation",
+      "category": "CUSTOM_REMOTION",
+      "path": "experiments/typography-object-morphing-05",
+      "evidence": "Contour splitting and pairing, hinged leaf projection, stair tread assembly, bike linkages, rolling wheels and reverse wheel-to-O morph."
+    }
+  ],
+  "registryReview": {
+    "reanimate": "C:/Github/REANIMATE/effect_library/registry.json",
+    "hyperframes": "C:/Github/hyperframes/registry/registry.json",
+    "inspected": [
+      "lock-halo-morph",
+      "families/typography/v1/layout.mjs",
+      "pan-stations",
+      "outline-draw"
+    ],
+    "selection": "The surveyed effects expose graphic reveal, layout and stylization behaviors. These do not supply the articulated target geometry required here."
+  },
+  "unusedCategories": [
+    "REANIMATE_RECONSTRUCTED",
+    "REANIMATE_REUSED",
+    "FALLBACK"
+  ]
+}

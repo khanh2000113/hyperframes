@@ -1,0 +1,181 @@
+{
+  "fps": 30,
+  "coordinates": "720 × 1280 portrait design space, projected through one world camera.",
+  "events": [
+    {
+      "frame": 30,
+      "seconds": 1,
+      "id": "RUN_STOP_CONTACT",
+      "characterPose": "Low brace after braking, with both arms extended.",
+      "contactPoint": "S outer left at y714 and y733.",
+      "worldContact": [
+        291.40355761742745,
+        714
+      ],
+      "glyphResponse": "S bows from its actual vector outline. T, O and P recoil independently with three-frame offsets.",
+      "cameraResponse": "Horizontal impulse and brief scale recoil.",
+      "sfx": [
+        26,
+        30,
+        32,
+        38
+      ],
+      "followThroughFrames": 25
+    },
+    {
+      "frame": 85,
+      "seconds": 2.8333333333333335,
+      "id": "GLYPH_LAND",
+      "characterPose": "First foot lands on W while the rear arm counterbalances.",
+      "contactPoint": "W transformed upper ink at local (.087,.002).",
+      "worldContact": [
+        277.11620037701175,
+        822.5363374379757
+      ],
+      "glyphResponse": "W absorbs the landing and rebounds. The planted foot follows its transformed top exactly.",
+      "cameraResponse": "Camera pulls back to show the staggered rows.",
+      "sfx": [
+        85
+      ],
+      "followThroughFrames": 22
+    },
+    {
+      "frame": 108,
+      "seconds": 3.6,
+      "id": "GLYPH_BALANCE_LOST",
+      "characterPose": "Weight slides off the tilting W and catches the short ground ledge.",
+      "contactPoint": "Same W contact at release, ledge near world y864.",
+      "worldContact": [
+        276.9285178549577,
+        823.5429435565075
+      ],
+      "glyphResponse": "W rotates clockwise. The O separates from the same word and its counter expands.",
+      "cameraResponse": "Camera rolls with the instability and then looks ahead.",
+      "sfx": [
+        108,
+        127
+      ],
+      "followThroughFrames": 22
+    },
+    {
+      "frame": 130,
+      "seconds": 4.333333333333333,
+      "id": "PORTAL_JUMP",
+      "characterPose": "Launches from the ledge and compresses in scale through the opening.",
+      "contactPoint": "Ledge takeoff, O counter at F151, destination floor at F192.",
+      "worldContact": [
+        320.9285178549577,
+        860
+      ],
+      "glyphResponse": "Two O contours deform from the typographic outline. The inner contour clips the live far world.",
+      "cameraResponse": "Camera pushes to cover all viewport corners with the counter before the clip removal at F177.",
+      "sfx": [
+        127,
+        136,
+        174,
+        192
+      ],
+      "followThroughFrames": 62
+    },
+    {
+      "frame": 215,
+      "seconds": 7.166666666666667,
+      "id": "WORD_PULL",
+      "characterPose": "One hand grips C, the rear hand shares the pull while feet step backwards.",
+      "contactPoint": "C outer left at y788 and y809.",
+      "worldContact": [
+        1088.2866163682702,
+        788
+      ],
+      "glyphResponse": "C eases left from F221. Neighboring glyphs catch on offsets through the lockup.",
+      "cameraResponse": "Camera drifts back with the character and reacts to the F246 snap.",
+      "sfx": [
+        215,
+        221,
+        246,
+        253,
+        261
+      ],
+      "followThroughFrames": 34
+    },
+    {
+      "frame": 246,
+      "seconds": 8.2,
+      "id": "REASSEMBLY_COMPLETE",
+      "characterPose": "Pull reaches registration. The character releases and loads for a small vault.",
+      "contactPoint": "C edge at first catch. Subsequent rows complete their locks through F279.",
+      "worldContact": [
+        964.2866163682703,
+        788
+      ],
+      "glyphResponse": "The bottom row locks in a chain, then the upper letters and IN settle.",
+      "cameraResponse": "Brief camera recoil before the closing pullback.",
+      "sfx": [
+        246,
+        253,
+        261,
+        277
+      ],
+      "followThroughFrames": 33
+    },
+    {
+      "frame": 288,
+      "seconds": 9.6,
+      "id": "FINAL_GLYPH_PLANT",
+      "characterPose": "Lands on the I, settles weight and gives a small side-lean.",
+      "contactPoint": "I cap center at y-4; both feet remain on its transformed top.",
+      "worldContact": [
+        806.2984615384615,
+        755.206
+      ],
+      "glyphResponse": "The I cap receives a damped landing impulse. The final lockup moves in a short stagger at F310.",
+      "cameraResponse": "Pulls back continuously with a subtle final response.",
+      "sfx": [
+        288,
+        310
+      ],
+      "followThroughFrames": 41
+    }
+  ],
+  "contactVerification": {
+    "units": "World design pixels. Delivered scale is 1.5 times camera magnification.",
+    "contourCheck": "128 unique ray intersections per boundary. Radius ordering is validated at module evaluation.",
+    "lastMaskedFrame": 176,
+    "screenCornersInsideCounter": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "errors": {
+      "push": {
+        "frame": 44,
+        "delta": 0.003939543120722247
+      },
+      "pushRear": {
+        "frame": 43,
+        "delta": 0.8703142013174471
+      },
+      "pull": {
+        "frame": 225,
+        "delta": 0.004100675361355913
+      },
+      "pullRear": {
+        "frame": 241,
+        "delta": 0.4854104218520675
+      },
+      "runningStance": {
+        "frame": 7,
+        "delta": 0.0037999999999982492
+      },
+      "wPlant": {
+        "frame": 107,
+        "delta": 0.003756068860752748
+      },
+      "finalPlant": {
+        "frame": 296,
+        "delta": 0.0037100244783232483
+      }
+    }
+  }
+}

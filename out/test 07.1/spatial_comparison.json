@@ -1,0 +1,115 @@
+{
+  "protocol": "Matched decoded frames at 180 \u00d7 320. Foreground luma <150. Vertical span is the 5th-to-95th percentile of foreground pixel rows.",
+  "before": [
+    {
+      "frame": 12,
+      "foregroundAreaPercent": 4.762152777777778,
+      "foregroundVerticalSpanPercent": 19.375
+    },
+    {
+      "frame": 53,
+      "foregroundAreaPercent": 4.623263888888888,
+      "foregroundVerticalSpanPercent": 20.9375
+    },
+    {
+      "frame": 96,
+      "foregroundAreaPercent": 4.03125,
+      "foregroundVerticalSpanPercent": 29.6875
+    },
+    {
+      "frame": 120,
+      "foregroundAreaPercent": 3.7760416666666665,
+      "foregroundVerticalSpanPercent": 26.5625
+    },
+    {
+      "frame": 186,
+      "foregroundAreaPercent": 4.001736111111111,
+      "foregroundVerticalSpanPercent": 26.5625
+    },
+    {
+      "frame": 221,
+      "foregroundAreaPercent": 4.173611111111112,
+      "foregroundVerticalSpanPercent": 27.187499999999996
+    },
+    {
+      "frame": 258,
+      "foregroundAreaPercent": 2.5503472222222223,
+      "foregroundVerticalSpanPercent": 22.1875
+    },
+    {
+      "frame": 280,
+      "foregroundAreaPercent": 2.2118055555555554,
+      "foregroundVerticalSpanPercent": 22.5
+    },
+    {
+      "frame": 324,
+      "foregroundAreaPercent": 5.09375,
+      "foregroundVerticalSpanPercent": 33.4375
+    },
+    {
+      "frame": 353,
+      "foregroundAreaPercent": 5.163194444444445,
+      "foregroundVerticalSpanPercent": 32.1875
+    }
+  ],
+  "after": [
+    {
+      "frame": 12,
+      "foregroundAreaPercent": 13.5625,
+      "foregroundVerticalSpanPercent": 39.375
+    },
+    {
+      "frame": 53,
+      "foregroundAreaPercent": 15.789930555555557,
+      "foregroundVerticalSpanPercent": 45.9375
+    },
+    {
+      "frame": 96,
+      "foregroundAreaPercent": 16.100694444444443,
+      "foregroundVerticalSpanPercent": 53.75
+    },
+    {
+      "frame": 120,
+      "foregroundAreaPercent": 13.84375,
+      "foregroundVerticalSpanPercent": 50.31250000000001
+    },
+    {
+      "frame": 186,
+      "foregroundAreaPercent": 9.335069444444443,
+      "foregroundVerticalSpanPercent": 45.0
+    },
+    {
+      "frame": 221,
+      "foregroundAreaPercent": 12.32986111111111,
+      "foregroundVerticalSpanPercent": 53.43750000000001
+    },
+    {
+      "frame": 258,
+      "foregroundAreaPercent": 6.019097222222222,
+      "foregroundVerticalSpanPercent": 30.312499999999996
+    },
+    {
+      "frame": 280,
+      "foregroundAreaPercent": 5.46875,
+      "foregroundVerticalSpanPercent": 30.9375
+    },
+    {
+      "frame": 324,
+      "foregroundAreaPercent": 15.454861111111112,
+      "foregroundVerticalSpanPercent": 70.9375
+    },
+    {
+      "frame": 353,
+      "foregroundAreaPercent": 14.65798611111111,
+      "foregroundVerticalSpanPercent": 68.4375
+    }
+  ],
+  "meanForegroundAreaPercent": {
+    "baseline": 4.0387152777777775,
+    "revision": 12.25625
+  },
+  "meanForegroundVerticalSpanPercent": {
+    "baseline": 26.0625,
+    "revision": 48.84375
+  }
+}

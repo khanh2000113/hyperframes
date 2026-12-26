@@ -1,0 +1,22 @@
+{
+  "title": "Build Sentences Without Translating",
+  "fps": 30,
+  "timebase": "Zero-based frame indexes. End frames are exclusive.",
+  "status": "Provisional, editable external narration guide",
+  "fitAssessment": "The script appears feasible within 30 seconds at conversational pacing using these allocated windows. This estimate is based on the copy and allocated time. A recorded delivery is required to verify comfortable pacing and synchronization.",
+  "assessment": "Voiceover not assessed",
+  "lines": [
+    {"id":"hook","startFrame":7,"endFrame":88,"language":"vi","text":"Muốn nói tiếng Anh mà cứ phải dịch từng chữ?"},
+    {"id":"try","startFrame":94,"endFrame":121,"language":"vi","text":"Thử cách này!"},
+    {"id":"coffee-context","startFrame":128,"endFrame":178,"language":"vi","text":"Muốn gọi cà phê?"},
+    {"id":"coffee-sentence","startFrame":219,"endFrame":282,"language":"en","text":"I'd like a coffee, please."},
+    {"id":"station-context","startFrame":343,"endFrame":389,"language":"vi","text":"Đang tìm nhà ga?"},
+    {"id":"station-sentence","startFrame":428,"endFrame":489,"language":"en","text":"I'm looking for the station."},
+    {"id":"help-context","startFrame":541,"endFrame":594,"language":"vi","text":"Cần người khác giúp?"},
+    {"id":"help-sentence","startFrame":619,"endFrame":684,"language":"en","text":"Could you help me find it?"},
+    {"id":"method-see","startFrame":720,"endFrame":754,"language":"vi","text":"Nhìn tình huống."},
+    {"id":"method-choose","startFrame":755,"endFrame":782,"language":"vi","text":"Chọn cụm câu."},
+    {"id":"method-say","startFrame":783,"endFrame":811,"language":"vi","text":"Rồi nói!"},
+    {"id":"cta","startFrame":815,"endFrame":892,"language":"vi","text":"Lưu lại để luyện phản xạ nhé!"}
+  ]
+}

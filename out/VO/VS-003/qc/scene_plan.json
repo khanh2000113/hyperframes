@@ -1,0 +1,10 @@
+[
+  {"id":"SEG_01","cueIds":["VO_01"],"text":"MAKE không chỉ có nghĩa là “làm”!","anchorFrames":[6],"visual":"MAKE is already visible at frame 0; gift emerges at 2–22 and lid opens at 15–32.","window":[5,85]},
+  {"id":"SEG_02","cueIds":["VO_02","VO_03"],"text":"Chọn quà mà phân vân? I can't make up my mind!","anchorFrames":[98,142],"visual":"Reach to first gift 101–123; locked English at frame 126 (strongly readable at 133); pick-up starts at 223.","window":[96,263]},
+  {"id":"SEG_03","cueIds":["VO_04","VO_05"],"text":"Nhắc bạn mang bánh? Make sure you bring the cake!","anchorFrames":[282,338],"visual":"Checklist opens 280–305; English revealed at 326; cake lands at 397 and check draws through 411.","window":[279,444]},
+  {"id":"SEG_04","cueIds":["VO_06","VO_07"],"text":"Đến vừa kịp lúc? I made it just in time!","anchorFrames":[497,557],"visual":"Clock and entrance follow the travelling pan; organizer settles through frame 545, English reveals at 550, knock follows at 613.","window":[480,657]},
+  {"id":"SEG_05","cueIds":["VO_08","VO_09"],"text":"Người nhận quà vui mừng: You made my day!","anchorFrames":[670,735],"visual":"Guest enters 653–683, opens gift 702–725, and is identified by the English caption at 728.","window":[662,839]},
+  {"id":"SEG_06","cueIds":["VO_10"],"text":"Bốn cụm MAKE, một câu chuyện!","anchorFrames":[840],"visual":"Recap opacity is established by 850. Four rows arrive from 839 onward.","window":[831,905]},
+  {"id":"SEG_07","cueIds":["VO_11"],"text":"Lưu lại nhé!","anchorFrames":[903],"visual":"CTA is visible from frame 860. Bookmark lands at 908 and the visual loop begins folding at 933.","window":[887,934]}
+]
+

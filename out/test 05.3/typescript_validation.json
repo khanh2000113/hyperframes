@@ -1,0 +1,16 @@
+{
+  "compiler": "5.9.3",
+  "before": [
+    {
+      "code": 2322,
+      "file": "experiments/character-typography-03/geometry.ts",
+      "message": "Type '{ B: { width: number; height: number; contours: number[][][]; }; C: { width: number; height: number; contours: number[][][]; }; H: { width: number; height: number; contours: number[][][]; }; I: { width: number; height: number; contours: number[][][]; }; ... 10 more ...; D: { ...; }; }' is not assignable to type 'Record<string, Outline>'.   Property '\"B\"' is incompatible with index signature.     Type '{ width: number; height: number; contours: number[][][]; }' is not assignable to type 'Outline'.       Types of property 'contours' are incompatible.         Type 'number[][][]' is not assignable to type 'Contours'.           Type 'number[][]' is not assignable to type 'Point[]'.             Type 'number[]' is not assignable to type 'Point'.               Target requires 2 element(s) but source may have fewer."
+    }
+  ],
+  "after": [],
+  "changedFile": "experiments/character-typography-03/geometry.ts",
+  "preservedGlyphs": 15,
+  "preservedPortalSamples": 5,
+  "preservedCharacterSvgFrames": 360,
+  "paritySha256": "44a52ccdf666e8fd308990d81f79a78656540f8051211e8e3383d92f3fae1f8f"
+}

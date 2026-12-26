@@ -1,0 +1,119 @@
+{
+  "skill": {
+    "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+    "use": "Disney anticipation, arcs and follow-through, material timing and coordinated choreography adapted through Motion Direction Profile V1",
+    "version": "1.0.0",
+    "name": "hyperframes:motion-design"
+  },
+  "adaptiveVideoEditor": "Educational focus, stable example holds and local QC",
+  "videoShotcraft": "Motivated framing and motion-event Foley",
+  "engine": "Native HyperFrames 0.9.15",
+  "approvedB": {
+    "matchedSourceRenders": 179,
+    "frameRange": "211–389 inclusive",
+    "exactPcmSha256": "04bd39652d7cf32b0ddf45a6c1a8b623a0ce0c115ae00b12d6fbcd1856538bfd",
+    "reuse": "Direct imports of approved render, cloth, state sampler and event clock",
+    "sharedPcmSamplesPerChannel": 286400,
+    "matchedSourceStates": 179
+  },
+  "directReuse": [
+    "Character V1.0 pose solving, rig, expressions, foot locks and scale",
+    "Semantic Motion V1 glyph contours, morph and shape transforms",
+    "Continuous Motion Composer V1 state, timeline, handoffs",
+    "Original radial portal endpoint and original HOME, bed and reverse semantic object maps",
+    "Sound Design V2+ offline mixer and same cue materials"
+  ],
+  "adaptedFromBaseline": [
+    "Frame-source entry and HTML host",
+    "Local copy of world layer renderer",
+    "Packet-preserving clean archive and FFmpeg QC"
+  ],
+  "authoredFor081": [
+    "Wake-up breathing, alarm reaction and weight transfer",
+    "Bounded extension of existing gait",
+    "World-space planted-target conversion for left-facing pivot",
+    "Shifted camera emphasis and asymmetrical reading lanes",
+    "OUT morphing to O portal and U/T pavement",
+    "Foreground jamb occlusion",
+    "Recap protected above reconstruction of 4"
+  ],
+  "effects": {
+    "standaloneEffectsImported": [],
+    "method": "Kinetic typography uses existing Semantic Motion APIs",
+    "pending": 18
+  },
+  "hashes": [
+    {
+      "path": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design\\SKILL.md",
+      "sha256": "c639050706d07e62501db06c90c644d24d4815d5c05908b64771e1bf775778d7"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\MOTION_DIRECTION_PROFILE_V1.md",
+      "sha256": "6b16809dbb46ac27285447876621043e4b91a49db5cce8c879596366cc3a519a"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\MOTION_DIRECTION_TEST_08_DRY_RUN.md",
+      "sha256": "62386f1c47cf5b578563396b1dad0d044264056db313bdb8a7e980200feb88e4"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\ART_DIRECTION_S2.md",
+      "sha256": "144a9cf85e2868dee77593bbbd068bc27b77a8e57f2f665fae1a38cdd00fa1aa"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\skills\\adaptive-video-editor\\SKILL.md",
+      "sha256": "e80089a2900d186149a00e78db79a449e3cb321e2e6e9c63a5b7508c9642e033"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\skills\\video-shotcraft-main\\SKILL.md",
+      "sha256": "9e6b2d68f50cae3d5405178d35d2bd305ee2045691fa726b63bae3ab8bb62e6b"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\character-system\\v1\\index.ts",
+      "sha256": "fa3dacb82947e89386e6b1ad81a7d22949cba6b5c3d597be86072b155e77b9f5"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\semantic-motion-system\\v1\\index.ts",
+      "sha256": "34d7ba21c9d8eb37444a9a99cf95d97f0430c804bf990918d791e274ba580835"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\continuous-motion-composer\\v1\\composer.ts",
+      "sha256": "07e84e817b550ae5d7fc7228033697a12e02f05ba8af1451d64aaa92448fb915"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\test-08-md-ab\\cloth.ts",
+      "sha256": "fb0ab21e8c2299af4daee2a66c37ce11a80b44273f155cb2d84a6c8ca72fc406"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\test-08-md-ab\\motion.ts",
+      "sha256": "6dd40f0c1c2e6903ca9733356f166237f627ad1c1c22a6c0b0643ac5489e6c87"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\test-08-md-ab\\render.ts",
+      "sha256": "4eea2d329bf1206f4597c283e03b6373397121a95e82db3de2bf71e7f5ab4e79"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\series3-pilot-08\\scene.ts",
+      "sha256": "d29ab92b806a6b5276e4c21017d4573f97f4714d85495f74547abd685cffc362"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\series3-pilot-08\\objects.ts",
+      "sha256": "e5c8c20f1802d17adf255748a9f7aa2f1f80e18002f6eaa09ba382f852348290"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\series3-pilot-08\\route.ts",
+      "sha256": "cc33d7ffeadb1d5114b058be86992df493742746a8824e17d84de4ce380dd819"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\series3-pilot-08\\direction.ts",
+      "sha256": "1789085017c3dfb9ece75f077d495692be4f4c66ca88050d369c7b025011fe45"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\typography-object-morphing-05-1\\sound.py",
+      "sha256": "de8e737e0c12cfcf4a20f6c43dcdb83a4b7981e5b00ce001d8c194efd0db5597"
+    },
+    {
+      "path": "C:\\Github\\REANIMATE\\effect_library\\registry.json",
+      "sha256": "d644eb335585bbcba509e93f604ea3c5be5d326c3d871d5e726b8fb54a480151"
+    }
+  ]
+}

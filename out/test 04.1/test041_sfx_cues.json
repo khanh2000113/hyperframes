@@ -1,0 +1,216 @@
+{
+  "cueSource": "events.json",
+  "sampleRate": 48000,
+  "channels": 2,
+  "cues": [
+    {
+      "event": "stopApproach",
+      "eventFrame": 26,
+      "frame": 26,
+      "seconds": 0.8666666666666667,
+      "intentionalOffsetFrames": 0,
+      "kind": "scrape",
+      "baselineSeed": 40871,
+      "sourcePeakSample": 44356,
+      "description": "Brake and set the feet"
+    },
+    {
+      "event": "brace",
+      "eventFrame": 30,
+      "frame": 30,
+      "seconds": 1.0,
+      "intentionalOffsetFrames": 0,
+      "kind": "thud",
+      "baselineSeed": 40875,
+      "sourcePeakSample": 48259,
+      "description": "Wrist makes contact with S"
+    },
+    {
+      "event": "bend",
+      "eventFrame": 38,
+      "frame": 34,
+      "seconds": 1.1333333333333333,
+      "intentionalOffsetFrames": -4,
+      "kind": "rubber",
+      "baselineSeed": 40879,
+      "sourcePeakSample": 59592,
+      "description": "Localized S pressure ramps up"
+    },
+    {
+      "event": "rebound",
+      "eventFrame": 49,
+      "frame": 49,
+      "seconds": 1.6333333333333333,
+      "intentionalOffsetFrames": 0,
+      "kind": "chit",
+      "baselineSeed": 40891,
+      "sourcePeakSample": 78505,
+      "description": "Letter releases and rebounds"
+    },
+    {
+      "event": "landW",
+      "eventFrame": 85,
+      "frame": 85,
+      "seconds": 2.8333333333333335,
+      "intentionalOffsetFrames": 0,
+      "kind": "shoe",
+      "baselineSeed": 40930,
+      "sourcePeakSample": 136076,
+      "description": "W roof takes the full weight"
+    },
+    {
+      "event": "pushW",
+      "eventFrame": 110,
+      "frame": 109,
+      "seconds": 3.6333333333333333,
+      "intentionalOffsetFrames": -1,
+      "kind": "scrape",
+      "baselineSeed": 40954,
+      "sourcePeakSample": 178862,
+      "description": "Tilted W unloads"
+    },
+    {
+      "event": "ledge",
+      "eventFrame": 119,
+      "frame": 119,
+      "seconds": 3.966666666666667,
+      "intentionalOffsetFrames": 0,
+      "kind": "shoe",
+      "baselineSeed": 40964,
+      "sourcePeakSample": 190466,
+      "description": "Short ledge catch"
+    },
+    {
+      "event": "takeoff",
+      "eventFrame": 131,
+      "frame": 128,
+      "seconds": 4.266666666666667,
+      "intentionalOffsetFrames": -3,
+      "kind": "rubber",
+      "baselineSeed": 40973,
+      "sourcePeakSample": 209117,
+      "description": "Crouch stores the takeoff"
+    },
+    {
+      "event": "passage",
+      "eventFrame": 151,
+      "frame": 135,
+      "seconds": 4.5,
+      "intentionalOffsetFrames": -16,
+      "kind": "sweep",
+      "baselineSeed": 40980,
+      "sourcePeakSample": 252881,
+      "description": "Move through the O counter"
+    },
+    {
+      "event": "landFar",
+      "eventFrame": 192,
+      "frame": 192,
+      "seconds": 6.4,
+      "intentionalOffsetFrames": 0,
+      "kind": "thud",
+      "baselineSeed": 41037,
+      "sourcePeakSample": 307459,
+      "description": "Far-side landing"
+    },
+    {
+      "event": "grab",
+      "eventFrame": 215,
+      "frame": 215,
+      "seconds": 7.166666666666667,
+      "intentionalOffsetFrames": 0,
+      "kind": "chit",
+      "baselineSeed": 41060,
+      "sourcePeakSample": 344107,
+      "description": "Front hand locks to C"
+    },
+    {
+      "event": "tension",
+      "eventFrame": 221,
+      "frame": 221,
+      "seconds": 7.366666666666666,
+      "intentionalOffsetFrames": 0,
+      "kind": "tension",
+      "baselineSeed": 41066,
+      "sourcePeakSample": 366449,
+      "description": "Body loads the link before letters slide"
+    },
+    {
+      "event": "pull",
+      "eventFrame": 227,
+      "frame": 229,
+      "seconds": 7.633333333333334,
+      "intentionalOffsetFrames": 2,
+      "kind": "scrape",
+      "baselineSeed": 41074,
+      "sourcePeakSample": 370480,
+      "description": "Sliding letter group gains momentum"
+    },
+    {
+      "event": "catch",
+      "eventFrame": 246,
+      "frame": 246,
+      "seconds": 8.2,
+      "intentionalOffsetFrames": 0,
+      "kind": "snap",
+      "baselineSeed": 41091,
+      "sourcePeakSample": 393849,
+      "description": "CH reaches registration"
+    },
+    {
+      "event": "chain",
+      "eventFrame": 249,
+      "frame": 249,
+      "seconds": 8.3,
+      "intentionalOffsetFrames": 0,
+      "kind": "chit",
+      "baselineSeed": 41099,
+      "sourcePeakSample": 398505,
+      "description": "Assembly wave"
+    },
+    {
+      "event": "chain",
+      "eventFrame": 249,
+      "frame": 255,
+      "seconds": 8.5,
+      "intentionalOffsetFrames": 6,
+      "kind": "chit",
+      "baselineSeed": 41108,
+      "sourcePeakSample": 408107,
+      "description": "A trailing glyph aligns"
+    },
+    {
+      "event": "landI",
+      "eventFrame": 288,
+      "frame": 288,
+      "seconds": 9.6,
+      "intentionalOffsetFrames": 0,
+      "kind": "shoe",
+      "baselineSeed": 41133,
+      "sourcePeakSample": 460877,
+      "description": "Feet settle onto the I and N caps"
+    },
+    {
+      "event": "lock",
+      "eventFrame": 304,
+      "frame": 304,
+      "seconds": 10.133333333333333,
+      "intentionalOffsetFrames": 0,
+      "kind": "scrape",
+      "baselineSeed": 41149,
+      "sourcePeakSample": 489132,
+      "description": "Deliberate final weight shift"
+    },
+    {
+      "event": "finalSeat",
+      "eventFrame": 309,
+      "frame": 309,
+      "seconds": 10.3,
+      "intentionalOffsetFrames": 0,
+      "kind": "resolve",
+      "baselineSeed": 41154,
+      "sourcePeakSample": 494754,
+      "description": "I reaches its seat and propagates the final lock"
+    }
+  ]
+}

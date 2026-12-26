@@ -1,0 +1,12 @@
+# S3_EP01 · Why can I understand English but not respond?
+
+## Topic evaluation
+
+**English Brain Freeze** addresses a specific beginner pain point in a common exchange about the day. Saying a familiar starter plus one detail gives Vietnamese-speaking learners something they can try in their next conversation. The film presents word-by-word construction as one possible cause of freezing. The story moves from an experiential question through problem and realization into immediately usable examples.
+
+## Direction and editable source
+
+- The conversation opens on the question, a caught breath and an incomplete reply. Orange fragments tangle, then align into a blue phrase at 5 seconds. The briefcase, folding house and meeting gesture give the three sentences different actions in the same space. The original question returns with all three starters.
+- The background is warm paper and the accent changes from orange to blue when the words become useful. The narrator's main points, full English examples and Vietnamese meanings also read on mute. The closing holds the speaking takeaway for review.
+- [Motion clock and choreography](motion.ts), [vector staging and bilingual copy](scene.ts), [HyperFrames entry](index.html), [frame adapter](hyperframes.ts), [Foley cues](sfx_cue_sheet.json) and [timed external VO](EXTERNAL_VOICE_OVER_TIMING.md) are editable. The source uses the repository's existing Character, Semantic Motion and Composer modules, plus the accepted Pilot 02.1 arm fit and cubic basis. WORK, HOME and FRIEND reuse the existing outline atlas. Blender and Reanimate were unnecessary for the native vector staging.
+- Rebuild from this folder with `node build.mjs` and `python sound.py`. The build looks for esbuild in `work/toolchain/node_modules` or through normal Node resolution. Use HyperFrames CLI with 30 fps and CRF 18 for the local master.

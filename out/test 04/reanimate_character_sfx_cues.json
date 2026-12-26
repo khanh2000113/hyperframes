@@ -1,0 +1,320 @@
+{
+  "sampleRate": 48000,
+  "channels": 2,
+  "procedural": true,
+  "busGain": 1.22,
+  "cues": [
+    {
+      "frame": 5,
+      "seconds": 0.16666666666666666,
+      "kind": "shoe",
+      "durationSeconds": 0.115,
+      "gain": 0.09,
+      "pan": [
+        -0.52,
+        -0.52
+      ],
+      "sfx": "First visible running plant",
+      "sourcePeakSeconds": 0.1684375
+    },
+    {
+      "frame": 12,
+      "seconds": 0.4,
+      "kind": "shoe",
+      "durationSeconds": 0.103,
+      "gain": 0.084,
+      "pan": [
+        -0.45,
+        -0.45
+      ],
+      "sfx": "Running plant",
+      "sourcePeakSeconds": 0.4018125
+    },
+    {
+      "frame": 19,
+      "seconds": 0.6333333333333333,
+      "kind": "shoe",
+      "durationSeconds": 0.1,
+      "gain": 0.103,
+      "pan": [
+        -0.37,
+        -0.37
+      ],
+      "sfx": "Running plant",
+      "sourcePeakSeconds": 0.6346875
+    },
+    {
+      "frame": 26,
+      "seconds": 0.8666666666666667,
+      "kind": "scrape",
+      "durationSeconds": 0.19,
+      "gain": 0.126,
+      "pan": [
+        -0.25,
+        -0.16
+      ],
+      "sfx": "Braking foot drags before contact",
+      "sourcePeakSeconds": 0.9438541666666667
+    },
+    {
+      "frame": 30,
+      "seconds": 1.0,
+      "kind": "thud",
+      "durationSeconds": 0.23,
+      "gain": 0.234,
+      "pan": [
+        -0.18,
+        -0.18
+      ],
+      "sfx": "Hands load the S outline",
+      "sourcePeakSeconds": 1.005375
+    },
+    {
+      "frame": 32,
+      "seconds": 1.0666666666666667,
+      "kind": "rubber",
+      "durationSeconds": 0.32,
+      "gain": 0.136,
+      "pan": [
+        -0.13,
+        0.06
+      ],
+      "sfx": "S vector bows and recoils",
+      "sourcePeakSeconds": 1.2143125
+    },
+    {
+      "frame": 38,
+      "seconds": 1.2666666666666666,
+      "kind": "chit",
+      "durationSeconds": 0.1,
+      "gain": 0.115,
+      "pan": [
+        0.27,
+        0.3
+      ],
+      "sfx": "Impact reaches the far glyphs",
+      "sourcePeakSeconds": 1.2688333333333333
+    },
+    {
+      "frame": 63,
+      "seconds": 2.1,
+      "kind": "chit",
+      "durationSeconds": 0.1,
+      "gain": 0.118,
+      "pan": [
+        -0.37,
+        -0.37
+      ],
+      "sfx": "First separated glyphs release",
+      "sourcePeakSeconds": 2.1017083333333333
+    },
+    {
+      "frame": 72,
+      "seconds": 2.4,
+      "kind": "chit",
+      "durationSeconds": 0.092,
+      "gain": 0.108,
+      "pan": [
+        0.42,
+        0.42
+      ],
+      "sfx": "Counterbeat from BY",
+      "sourcePeakSeconds": 2.4022916666666667
+    },
+    {
+      "frame": 85,
+      "seconds": 2.8333333333333335,
+      "kind": "shoe",
+      "durationSeconds": 0.19,
+      "gain": 0.181,
+      "pan": [
+        -0.2,
+        -0.2
+      ],
+      "sfx": "Foot loads the W",
+      "sourcePeakSeconds": 2.8349375
+    },
+    {
+      "frame": 108,
+      "seconds": 3.6,
+      "kind": "scrape",
+      "durationSeconds": 0.28,
+      "gain": 0.128,
+      "pan": [
+        -0.37,
+        -0.19
+      ],
+      "sfx": "W rolls out under the planted foot",
+      "sourcePeakSeconds": 3.7079583333333335
+    },
+    {
+      "frame": 127,
+      "seconds": 4.233333333333333,
+      "kind": "rubber",
+      "durationSeconds": 0.23,
+      "gain": 0.121,
+      "pan": [
+        -0.24,
+        -0.1
+      ],
+      "sfx": "Launch compression",
+      "sourcePeakSeconds": 4.371479166666667
+    },
+    {
+      "frame": 136,
+      "seconds": 4.533333333333333,
+      "kind": "sweep",
+      "durationSeconds": 1.2,
+      "gain": 0.157,
+      "pan": [
+        -0.58,
+        0.61
+      ],
+      "sfx": "Jump and camera cross the O counter",
+      "sourcePeakSeconds": 5.245958333333333
+    },
+    {
+      "frame": 174,
+      "seconds": 5.8,
+      "kind": "sweep",
+      "durationSeconds": 0.27,
+      "gain": 0.098,
+      "pan": [
+        0.28,
+        0.64
+      ],
+      "sfx": "Inner edge clears the full frame",
+      "sourcePeakSeconds": 5.962166666666667
+    },
+    {
+      "frame": 192,
+      "seconds": 6.4,
+      "kind": "thud",
+      "durationSeconds": 0.24,
+      "gain": 0.186,
+      "pan": [
+        -0.3,
+        -0.24
+      ],
+      "sfx": "Destination landing",
+      "sourcePeakSeconds": 6.405375
+    },
+    {
+      "frame": 200,
+      "seconds": 6.666666666666667,
+      "kind": "shoe",
+      "durationSeconds": 0.103,
+      "gain": 0.096,
+      "pan": [
+        -0.17,
+        -0.1
+      ],
+      "sfx": "Approach step",
+      "sourcePeakSeconds": 6.6683125
+    },
+    {
+      "frame": 215,
+      "seconds": 7.166666666666667,
+      "kind": "chit",
+      "durationSeconds": 0.103,
+      "gain": 0.11,
+      "pan": [
+        0.11,
+        0.1
+      ],
+      "sfx": "First grip shape reaches the C",
+      "sourcePeakSeconds": 7.168895833333333
+    },
+    {
+      "frame": 221,
+      "seconds": 7.366666666666666,
+      "kind": "tension",
+      "durationSeconds": 0.8,
+      "gain": 0.132,
+      "pan": [
+        0.35,
+        -0.23
+      ],
+      "sfx": "C slides left under locked hands",
+      "sourcePeakSeconds": 7.876895833333333
+    },
+    {
+      "frame": 246,
+      "seconds": 8.2,
+      "kind": "snap",
+      "durationSeconds": 0.21,
+      "gain": 0.25,
+      "pan": [
+        -0.02,
+        -0.01
+      ],
+      "sfx": "CHUNKS magnet catches at the alignment",
+      "sourcePeakSeconds": 8.2051875
+    },
+    {
+      "frame": 253,
+      "seconds": 8.433333333333334,
+      "kind": "chit",
+      "durationSeconds": 0.1,
+      "gain": 0.132,
+      "pan": [
+        0.11,
+        0.11
+      ],
+      "sfx": "Second magnetic catch",
+      "sourcePeakSeconds": 8.435583333333334
+    },
+    {
+      "frame": 261,
+      "seconds": 8.7,
+      "kind": "chit",
+      "durationSeconds": 0.1,
+      "gain": 0.122,
+      "pan": [
+        0.34,
+        0.34
+      ],
+      "sfx": "Third magnetic catch",
+      "sourcePeakSeconds": 8.702208333333333
+    },
+    {
+      "frame": 277,
+      "seconds": 9.233333333333333,
+      "kind": "chit",
+      "durationSeconds": 0.13,
+      "gain": 0.123,
+      "pan": [
+        -0.19,
+        -0.19
+      ],
+      "sfx": "IN settles against the final grid",
+      "sourcePeakSeconds": 9.235479166666666
+    },
+    {
+      "frame": 288,
+      "seconds": 9.6,
+      "kind": "shoe",
+      "durationSeconds": 0.22,
+      "gain": 0.162,
+      "pan": [
+        -0.42,
+        -0.42
+      ],
+      "sfx": "Foot lands on the I cap",
+      "sourcePeakSeconds": 9.60125
+    },
+    {
+      "frame": 310,
+      "seconds": 10.333333333333334,
+      "kind": "resolve",
+      "durationSeconds": 0.46,
+      "gain": 0.161,
+      "pan": [
+        -0.12,
+        0.19
+      ],
+      "sfx": "Coordinated final weight transfer and glyph recoil",
+      "sourcePeakSeconds": 10.340729166666666
+    }
+  ]
+}

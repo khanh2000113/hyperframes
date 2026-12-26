@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Build Sentences Without Translating</title>
+<style>
+@font-face {font-family:Lesson;src:url("assets/fonts/be-vietnam-pro-600.ttf") format("truetype");font-weight:600;font-display:block}
+html,body {margin:0;width:1080px;height:1920px;background:#F7F6F2;overflow:hidden}
+#build-sentences,#world {position:absolute;inset:0;overflow:hidden}
+#world svg {display:block;font-family:Lesson,sans-serif;font-weight:600}
+</style>
+</head>
+<body>
+<main id="build-sentences" data-composition-id="build-sentences" data-width="1080" data-height="1920" data-start="0" data-duration="30" data-fps="30">
+  <div id="world" aria-label="An English speaking practice technique" data-layout-allow-overflow></div>
+  <audio id="foley" class="clip" src="work/sfx.wav" data-start="0" data-duration="30" data-volume="1" data-track-index="1"></audio>
+</main>
+<script src="composition.js"></script>
+</body>
+</html>

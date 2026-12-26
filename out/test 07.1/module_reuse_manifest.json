@@ -1,0 +1,83 @@
+{
+  "test": "07.1",
+  "baseline": "C:/Github/hyperframes/out/test 07/continuous_semantic_motion_test_07.mp4",
+  "modules": [
+    {
+      "mode": "direct",
+      "module": "Continuous Motion Composer V1.0",
+      "sources": [
+        "experiments/continuous-motion-composer/v1/composer.ts"
+      ],
+      "use": "Character and object samples, event timing, boundary validation and camera track interpolation."
+    },
+    {
+      "mode": "direct",
+      "module": "Character System V1.0",
+      "sources": [
+        "experiments/character-system/v1/index.ts"
+      ],
+      "use": "Canonical body and face, scale 0.5015, grounded locomotion, foot plants, wrist locks, handoffs and event-bound expressions."
+    },
+    {
+      "mode": "direct",
+      "module": "Semantic Motion System V1.0",
+      "sources": [
+        "experiments/semantic-motion-system/v1/index.ts"
+      ],
+      "use": "Be Vietnam Pro outline atlas, contour parsing, part mapping, assembly, reverse morph and shared hand anchors."
+    },
+    {
+      "mode": "adapted",
+      "module": "TEST 07 BOX and CHAIR assignments",
+      "sources": [
+        "experiments/continuous-motion-composer/v1/objects.ts",
+        "experiments/continuous-motion-composer/test-07-1/objects.ts"
+      ],
+      "use": "Preserved B/O/X body-lid-latch and parcel-to-CHAIR-to-chair roles, destination meshes and anchors. Applied larger glyph layout, new arcs and intermediate rotations."
+    },
+    {
+      "mode": "adapted",
+      "module": "TEST 07 choreography",
+      "sources": [
+        "experiments/continuous-motion-composer/v1/character.ts",
+        "experiments/continuous-motion-composer/v1/route.ts"
+      ],
+      "use": "Higher locomotion pelvis, lower swing arcs, localized footfall changes, grip/load timing and seated follow-through. Changes are shot inputs."
+    },
+    {
+      "mode": "new choreography",
+      "module": "Letter fields and camera",
+      "sources": [
+        "experiments/continuous-motion-composer/test-07-1/direction.ts",
+        "experiments/continuous-motion-composer/test-07-1/scene.ts"
+      ],
+      "use": "Parcel displacement drives UP vertex deformation. Shared ground impact drives DOWN. The same DOWN outlines move to the floor and react to seated contact."
+    },
+    {
+      "mode": "adapted",
+      "module": "Native HyperFrames 0.9.15",
+      "sources": [
+        "experiments/continuous-motion-composer/v1/hyperframes.ts",
+        "experiments/character-cross-engine-05-3/.runtime"
+      ],
+      "use": "Same HTML frame-source render workflow, one native full-quality master."
+    },
+    {
+      "mode": "direct",
+      "module": "Sound Design V2+",
+      "sources": [
+        "experiments/character-system/v1/events.ts",
+        "experiments/typography-object-morphing-05-1/sound.py"
+      ],
+      "use": "Existing mixer and materials, with revised event timing and two authored typography Foley cues."
+    },
+    {
+      "mode": "reviewed",
+      "module": "Kinetic Typography Effect Library",
+      "sources": [
+        "C:/Github/REANIMATE/effect_library/registry.json"
+      ],
+      "use": "Relevant typography entries are standalone-verified and list pending individual approval. The custom shot uses the existing semantic contour engine for physically coupled lettering."
+    }
+  ]
+}

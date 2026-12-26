@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TEST 05.3 — PUSH</title>
+<style>
+@font-face {font-family:Series2;src:url("be-vietnam-pro-900.ttf");font-weight:900;font-display:block}
+html,body {margin:0;width:1080px;height:1920px;overflow:hidden;background:#F7F6F2}
+#test053,#shot {position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden}
+#shot canvas,#shot svg {position:absolute;display:block;pointer-events:none}
+#card {z-index:1}
+#signal-layer {inset:0;z-index:2}
+#lock {width:648px;height:364.5px;z-index:3;visibility:hidden}
+#rig-layer {inset:0;z-index:4}
+</style>
+</head>
+<body>
+<main id="test053" data-composition-id="test053" data-width="1080" data-height="1920" data-start="0" data-duration="6" data-fps="30">
+<div id="shot" data-layout-ignore>
+<canvas id="card" width="820" height="820" aria-label="PUSH rotates and reveals ON"></canvas>
+<svg id="signal-layer" width="1080" height="1920" viewBox="0 0 540 960" aria-hidden="true">
+<path id="floor" stroke="#141416" stroke-width="1.3" opacity=".45" fill="none"/>
+<path id="signal" stroke="#6D28D9" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<canvas id="lock" width="648" height="365" aria-label="Activated violet lock"></canvas>
+<svg id="rig-layer" width="1080" height="1920" viewBox="0 0 540 960" aria-label="Series 2 Character System V1.0">
+<g id="character"></g>
+<path id="contact-mark" stroke="#6D28D9" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
+</div>
+<audio class="clip" id="foley" src="work/sfx.wav" data-start="0" data-duration="6" data-track-index="1" data-volume="1"></audio>
+</main>
+<script>
+  window.__timelines = window.__timelines || {};
+  let playhead = 0;
+  window.__timelines["test053"] = {
+    duration: () => 6, totalDuration: () => 6,
+    seek(value) { playhead = value; return this; },
+    time(value) { return value === undefined ? playhead : this.seek(value); },
+    totalTime(value) { return this.time(value); },
+    pause() { return this; }
+  };
+</script>
+<script src="composition.js"></script>
+</body>
+</html>

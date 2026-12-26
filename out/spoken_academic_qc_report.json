@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "movie": "C:\\Github\\hyperframes\\out\\spoken_vs_academic_english.mp4",
+  "bytes": 6879924,
+  "sha256": "19a7f7c3ec37918a8da2e2be93373d99376300e85c34fc8566f67a0d31e8b75f",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "codec": "H.264",
+    "profile": "High",
+    "pixelFormat": "yuvj420p",
+    "crf": 18,
+    "fps": 30,
+    "durationSeconds": 30.0,
+    "decodedFrames": 900,
+    "noBlankFrames": true,
+    "safeMarginInkViolations": 0,
+    "longestNearStaticConsecutiveFrameChanges": 60,
+    "longestNearStaticRange": [
+      766,
+      826
+    ],
+    "seamLumaMAE0to255": 0.12563,
+    "seamFrames": [
+      0,
+      899
+    ]
+  },
+  "sound": {
+    "codec": "AAC",
+    "sampleRate": 48000,
+    "channels": 2,
+    "SfxOnly": true,
+    "cueCount": 30,
+    "truePeakDbTP": -16.8,
+    "integratedLoudnessLUFS": -33.2,
+    "clipping": false,
+    "listeningReview": "Encoded signal checked using meters and cue windows."
+  },
+  "education": {
+    "manifest": "C:\\Github\\hyperframes\\out\\spoken_vs_academic_fact_check.json",
+    "pairsMatchLockedCopy": true,
+    "labels": [
+      "OVERLY FORMAL HERE",
+      "NATURAL IN CASUAL SPEECH"
+    ],
+    "standards": "All examples grammatical; labels are context-specific; no IELTS band-score claims."
+  },
+  "visual": {
+    "font": "Be Vietnam Pro",
+    "accent": "#6D28D9",
+    "character": "Approved faceless Series 2 Person",
+    "morphs": [
+      "Address form to house",
+      "Stamped coffee forms to served coffee",
+      "Ceremonial podium to team table"
+    ],
+    "cta": "SAVE THIS! with animated bookmark and study book reset",
+    "transitionCheck": "Moved the hook-to-introduction carrier away from the incoming head. Independent geometric check estimates 77.8px minimum clearance including the decorative streaks.",
+    "readingHold": "The longest near-static beat holds the complete comparison and context takeaway for reading (approximately two seconds)."
+  },
+  "voiceOver": "External take pending. 30-second layout leaves room for context and a book loop without speeding narration.",
+  "qcStills": [
+    {
+      "frame": 165,
+      "description": "Address paperwork",
+      "path": "C:\\Github\\hyperframes\\out\\spoken_academic_qc_01.png",
+      "bytes": 400721
+    },
+    {
+      "frame": 452,
+      "description": "Everyday coffee purchase",
+      "path": "C:\\Github\\hyperframes\\out\\spoken_academic_qc_02.png",
+      "bytes": 337292
+    },
+    {
+      "frame": 566,
+      "description": "Ceremonial meeting",
+      "path": "C:\\Github\\hyperframes\\out\\spoken_academic_qc_03.png",
+      "bytes": 435005
+    },
+    {
+      "frame": 850,
+      "description": "Takeaway and CTA",
+      "path": "C:\\Github\\hyperframes\\out\\spoken_academic_qc_04.png",
+      "bytes": 424082
+    }
+  ]
+}

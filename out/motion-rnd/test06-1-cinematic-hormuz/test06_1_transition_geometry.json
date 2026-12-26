@@ -1,0 +1,141 @@
+{
+  "meshEvidence": [
+    {
+      "vertices": 58101,
+      "triangleCount": 115200
+    },
+    {
+      "vertices": 108661,
+      "triangleCount": 216000
+    },
+    {
+      "vertices": 12513,
+      "triangleCount": 24576
+    },
+    {
+      "vertices": 5934,
+      "triangleCount": 1978
+    },
+    {
+      "vertices": 532,
+      "triangleCount": 900
+    },
+    {
+      "vertices": 532,
+      "triangleCount": 900
+    },
+    {
+      "vertices": 532,
+      "triangleCount": 900
+    },
+    {
+      "vertices": 1649,
+      "triangleCount": 3072
+    },
+    {
+      "vertices": 1649,
+      "triangleCount": 3072
+    },
+    {
+      "vertices": 1649,
+      "triangleCount": 3072
+    },
+    {
+      "vertices": 1649,
+      "triangleCount": 3072
+    }
+  ],
+  "approximateGaugeKm": 39.010276027387185,
+  "waterwayGauge": "Illustrative transect at the mapped strait. IEA measurement is cited separately.",
+  "markerErrors": [
+    {
+      "lon": 56.46,
+      "lat": 26.535,
+      "oneMillionthFlattenStepKm": 0,
+      "globe": [
+        0,
+        0,
+        0
+      ],
+      "plane": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "lon": 56.37,
+      "lat": 26.84,
+      "oneMillionthFlattenStepKm": 9.950774798114455e-8,
+      "globe": [
+        -8.9294353724689,
+        -0.09654182169742853,
+        -33.9174255459658
+      ],
+      "plane": [
+        -8.953365067847978,
+        0,
+        -33.91445262659038
+      ]
+    },
+    {
+      "lon": 56.39,
+      "lat": 26.37,
+      "oneMillionthFlattenStepKm": 3.189346262638355e-8,
+      "globe": [
+        -6.973711666331601,
+        -0.030229257074097404,
+        18.34523440632111
+      ],
+      "plane": [
+        -6.963728386103747,
+        0,
+        18.347162896352096
+      ]
+    },
+    {
+      "lon": 55.92,
+      "lat": 26.7,
+      "oneMillionthFlattenStepKm": 2.8751789933646756e-7,
+      "globe": [
+        -53.64192349031308,
+        -0.25257367981339485,
+        -18.460067144690722
+      ],
+      "plane": [
+        -53.720190407085745,
+        0,
+        -18.347162896352096
+      ]
+    }
+  ],
+  "cameraNetworkBridgeMaxPixelErrorAtCut1080x1920": 9.60711850196813e-13,
+  "maximumSampledStepFromFrame809To810Px": 0.8009000899665794,
+  "tankerTravelBetween7And9Km": 0.020127742706853396,
+  "handoffs": [
+    {
+      "frame": 180,
+      "method": "The same longitude/latitude sample maps into both spherical and tangent-plane XYZ. A registered fine patch inherits the global surface under the continuously moving geographic camera."
+    },
+    {
+      "frame": 390,
+      "method": "An uninterrupted eye/look path closes the distance logarithmically while the sea surface resolves from the chart plane to a shaded near-field patch. The hull and wake share a single illustrative pose."
+    },
+    {
+      "frame": 600,
+      "method": "An editorial dark-surface match cut with hull reflection and studio reflections. Benchmark contains two coordinate systems."
+    },
+    {
+      "frame": 710,
+      "method": "Two swept tube surfaces change centerline, taper, curvature and position with fixed mesh topology. The final centerlines read as 20."
+    },
+    {
+      "frame": 810,
+      "method": "Two tube centerlines match two geographic arcs in screen space at the handoff. Path samples are backprojected to the macro set then rendered in geographic coordinates across the cut."
+    },
+    {
+      "frame": 1020,
+      "method": "One geographic camera moves inward from orbit. The terrain mesh levels from curved Earth toward the final local projection."
+    }
+  ]
+}

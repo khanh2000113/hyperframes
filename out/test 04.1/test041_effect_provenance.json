@@ -1,0 +1,49 @@
+{
+  "effects": [
+    {
+      "category": "REANIMATE_REUSED",
+      "module": "conveyor, panelReveal, diagonalStack",
+      "source": "C:\\Github\\REANIMATE\\effect_library\\families\\typography\\v1\\layout.mjs",
+      "integration": "Inherited indirectly via Test 04 and Test 03 source-tracks.ts, which samples actual canvas commands from the original functions",
+      "parameterOverrides": "No changes in this revision",
+      "adaptations": "Retain the existing opening lateral motion, expanding inversion surface and angled typography.",
+      "evidence": "The Test 04 effect manifest and same-frame comparison."
+    },
+    {
+      "category": "HYPERFRAMES_REUSED",
+      "module": "Local Remotion companion",
+      "source": "C:/Github/hyperframes/.agents/remotion-app",
+      "integration": "Installed Remotion 4.0.544 via existing Hyperframes checkout. Chrome SVG frame capture, standalone FFmpeg encoding.",
+      "parameterOverrides": "1080 × 1920 at 30 fps, libx264 CRF 18.",
+      "adaptations": "No native HyperFrames timeline changes.",
+      "evidence": "Verified encoded metadata."
+    },
+    {
+      "category": "CUSTOM_REMOTION",
+      "module": "Production rig and SVG portal",
+      "source": "C:/Github/hyperframes/experiments/character-typography-04/rig.ts",
+      "integration": "Direct rig import; inherited portal counter from Test 03 via Test 04.",
+      "parameterOverrides": "Revised world-space pose targets and camera track only.",
+      "adaptations": "Same silhouette, platform-local shoe constraints and smoother camera acceleration.",
+      "evidence": "Identity sheet, contact evidence and camera trajectory."
+    },
+    {
+      "category": "CUSTOM_REMOTION",
+      "module": "Contact, local S deformation, release, chain gate and final recovery",
+      "source": "C:/Github/hyperframes/experiments/character-typography-04-1/world.ts",
+      "integration": "Frame-clock wrappers around inherited Test 04 world geometry.",
+      "parameterOverrides": "Grip through F48, W contact through F112, target F246 and dependent chain delay 3 frames.",
+      "adaptations": "Retimed existing SVG warp; secondary letters hold until latch, final recovery settles head and torso.",
+      "evidence": "test041_contact_evidence.json and before/after sheet."
+    },
+    {
+      "category": "CUSTOM_REMOTION",
+      "module": "Motion event and SFX adapter",
+      "source": "C:/Github/hyperframes/experiments/character-typography-04-1/events.json and sound.py",
+      "integration": "Imported prior synthesizer and original seed/material settings. Cue frames derive from the same event data as the image.",
+      "parameterOverrides": "Event offsets recorded for intentional sound leads. Removed unused duplicate approach cues.",
+      "adaptations": "19 layers; source MP4 audio excluded.",
+      "evidence": "SFX cue sheet and encoded audio waveform correlations."
+    }
+  ]
+}

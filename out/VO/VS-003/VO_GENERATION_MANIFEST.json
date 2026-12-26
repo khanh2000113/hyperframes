@@ -1,0 +1,344 @@
+{
+  "candidate": "B0",
+  "benchmark": "VS-003",
+  "engine": "omnivoice-gguf",
+  "api": "http://127.0.0.1:3900/generate",
+  "version": "0.6.1",
+  "profileSelection": "Original VS-002.1 B0",
+  "lockedProfileFound": false,
+  "profile": {
+    "id": "dea1916a",
+    "name": "VS-002 B · Energetic conversational teacher",
+    "kind": "design",
+    "seed": 4187,
+    "instruct": "male, young adult, moderate pitch",
+    "language": "Auto",
+    "is_locked": 0
+  },
+  "device": {
+    "backend": "vulkan",
+    "cpu_pinned": false,
+    "device": "Vulkan1",
+    "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "vendor": "nvidia",
+    "device_type": "DISCRETE_GPU",
+    "dedicated_vram_gb": 4.0,
+    "effective_vram_gb": 4.0,
+    "shared_memory": false,
+    "native_bf16": null,
+    "system_ram_gb": 15.7,
+    "probe_source": "vulkaninfo"
+  },
+  "model": {
+    "repo": "Serveurperso/OmniVoice-GGUF",
+    "revision": "361609388ae572a820d085185bbbe2a2aac4b30e",
+    "nativeRevision": "040c8b344d8c670ce1475194751d119b5ef82c78",
+    "quant": "Q8_0",
+    "artifactNames": [
+      "omnivoice-base-Q8_0.gguf",
+      "omnivoice-tokenizer-Q8_0.gguf"
+    ],
+    "fileHashes": {
+      "omnivoice-base-Q8_0.gguf": "2882d887921798aea13d45236556bdf8012842ab6f8cd2690943eead6289f298",
+      "omnivoice-tokenizer-Q8_0.gguf": "75204fa566a8e30984e7a1066da6557184c9fd099c8f1bc0cb5b9415edfec255"
+    }
+  },
+  "priorConfiguration": "C:\\Github\\VoiceStudio\\voice_rnd\\VS-002.1\\CANDIDATE_B_ORIGINAL.json",
+  "goldenSamples": [
+    {
+      "file": "C:\\Github\\VoiceStudio\\voice_rnd\\VS-002.1\\raw\\B0_script_01.wav",
+      "sha256": "9952b35bd492ad7df2ccbcd1b4e024278105622b705d3d0dfbbe0a007135b0ca"
+    },
+    {
+      "file": "C:\\Github\\VoiceStudio\\voice_rnd\\VS-002.1\\raw\\B0_script_02.wav",
+      "sha256": "b61a50d5cc136f2605ce10de75e1bd82b804e6b18d712cc51c7fe22b6b611c45"
+    },
+    {
+      "file": "C:\\Github\\VoiceStudio\\voice_rnd\\VS-002.1\\raw\\B0_script_03.wav",
+      "sha256": "4954c02977413a8b348079f39fd77a2989e8327a3d7be9af625be7896ee2aba4"
+    }
+  ],
+  "engineParameters": {
+    "engine": "omnivoice-gguf",
+    "num_step": "32",
+    "denoise": "false",
+    "effect_preset": "raw",
+    "pronounce": "false",
+    "wav_bits": "16",
+    "profile_id": "dea1916a",
+    "seed": 4187
+  },
+  "originalDefaults": {
+    "language": "Auto from profile; language omitted in generation request",
+    "speed": "Omitted; generic default 1.0 is not forwarded as a GGUF speed control",
+    "duration": "Omitted; model determines duration",
+    "guidanceScale": "Omitted; unsupported for GGUF",
+    "samplingTemperatures": "Omitted; not forwarded by GGUF",
+    "steps": 32
+  },
+  "delivery": "Whole-scene phrasing, retained approved profile and sampling, no engine prompt tags.",
+  "takes": [
+    {
+      "segment": "SEG_01",
+      "file": "raw/SEG_01.wav",
+      "request": {
+        "engine": "omnivoice-gguf",
+        "num_step": "32",
+        "denoise": "false",
+        "effect_preset": "raw",
+        "pronounce": "false",
+        "wav_bits": "16",
+        "profile_id": "dea1916a",
+        "seed": 4187,
+        "text": "MAKE không chỉ có nghĩa là “làm”!"
+      },
+      "sha256": "aebae14ee16e05c5e02e2c3f9d8819cb8e426cace97806b4169bc241d5ad8395",
+      "bytes": 85484,
+      "durationSeconds": 1.78,
+      "format": {
+        "sampleRate": 24000,
+        "channels": 1,
+        "sampleWidthBytes": 2
+      },
+      "wallSeconds": 44.22,
+      "responseHeaders": {
+        "x-audio-id": "c07c3aae",
+        "x-gen-time": "43.54",
+        "x-audio-path": "c07c3aae.wav",
+        "x-seed": "4187",
+        "x-audio-duration": "1.78",
+        "x-omnivoice-backend": "0.6.1",
+        "x-voicestudio-request-id": "5df865f7d5c6488bae1cf684483329d6"
+      }
+    },
+    {
+      "segment": "SEG_02",
+      "file": "raw/SEG_02.wav",
+      "request": {
+        "engine": "omnivoice-gguf",
+        "num_step": "32",
+        "denoise": "false",
+        "effect_preset": "raw",
+        "pronounce": "false",
+        "wav_bits": "16",
+        "profile_id": "dea1916a",
+        "seed": 4187,
+        "text": "Chọn quà mà phân vân? I can't make up my mind!"
+      },
+      "sha256": "11a56d9945c344f840e5dd6bc16d5ec203fa8b454a5848a9857e6ccf599065c1",
+      "bytes": 132044,
+      "durationSeconds": 2.75,
+      "format": {
+        "sampleRate": 24000,
+        "channels": 1,
+        "sampleWidthBytes": 2
+      },
+      "wallSeconds": 5.861,
+      "responseHeaders": {
+        "x-audio-id": "d10870e7",
+        "x-gen-time": "5.67",
+        "x-audio-path": "d10870e7.wav",
+        "x-seed": "4187",
+        "x-audio-duration": "2.75",
+        "x-omnivoice-backend": "0.6.1",
+        "x-voicestudio-request-id": "0d98ffc524b54c4fa82d92e6a18b7b9c"
+      }
+    },
+    {
+      "segment": "SEG_03",
+      "file": "raw/SEG_03.wav",
+      "request": {
+        "engine": "omnivoice-gguf",
+        "num_step": "32",
+        "denoise": "false",
+        "effect_preset": "raw",
+        "pronounce": "false",
+        "wav_bits": "16",
+        "profile_id": "dea1916a",
+        "seed": 4187,
+        "text": "Nhắc bạn mang bánh? Make sure you bring the cake!"
+      },
+      "sha256": "8ca919f8c0acc99d84a57d9123a6edc04b1136e5fc34ddf0721800fcc215e3a2",
+      "bytes": 147884,
+      "durationSeconds": 3.08,
+      "format": {
+        "sampleRate": 24000,
+        "channels": 1,
+        "sampleWidthBytes": 2
+      },
+      "wallSeconds": 5.632,
+      "responseHeaders": {
+        "x-audio-id": "2b35e53b",
+        "x-gen-time": "5.43",
+        "x-audio-path": "2b35e53b.wav",
+        "x-seed": "4187",
+        "x-audio-duration": "3.08",
+        "x-omnivoice-backend": "0.6.1",
+        "x-voicestudio-request-id": "f6636783897e43f3bcd03474f66ca843"
+      }
+    },
+    {
+      "segment": "SEG_04",
+      "file": "raw/SEG_04.wav",
+      "request": {
+        "engine": "omnivoice-gguf",
+        "num_step": "32",
+        "denoise": "false",
+        "effect_preset": "raw",
+        "pronounce": "false",
+        "wav_bits": "16",
+        "profile_id": "dea1916a",
+        "seed": 4187,
+        "text": "Đến vừa kịp lúc? I made it just in time!"
+      },
+      "sha256": "9f5d411a23da34cdd41a0a08a2020848a6ff25f4925d30eef6c5023614c5c8b2",
+      "bytes": 117164,
+      "durationSeconds": 2.44,
+      "format": {
+        "sampleRate": 24000,
+        "channels": 1,
+        "sampleWidthBytes": 2
+      },
+      "wallSeconds": 49.508,
+      "responseHeaders": {
+        "x-audio-id": "f5f9daaa",
+        "x-gen-time": "49.19",
+        "x-audio-path": "f5f9daaa.wav",
+        "x-seed": "4187",
+        "x-audio-duration": "2.44",
+        "x-omnivoice-backend": "0.6.1",
+        "x-voicestudio-request-id": "7a264c2259684eb6b52a14784b784916"
+      }
+    },
+    {
+      "segment": "SEG_05",
+      "file": "raw/SEG_05.wav",
+      "request": {
+        "engine": "omnivoice-gguf",
+        "num_step": "32",
+        "denoise": "false",
+        "effect_preset": "raw",
+        "pronounce": "false",
+        "wav_bits": "16",
+        "profile_id": "dea1916a",
+        "seed": 4187,
+        "text": "Người nhận quà vui mừng: You made my day!"
+      },
+      "sha256": "86ab8d64571786651f4f4b03cf560e0fe9ddcfd107208e8d186e8cec7832f8bd",
+      "bytes": 122924,
+      "durationSeconds": 2.56,
+      "format": {
+        "sampleRate": 24000,
+        "channels": 1,
+        "sampleWidthBytes": 2
+      },
+      "wallSeconds": 97.056,
+      "responseHeaders": {
+        "x-audio-id": "63bc1f65",
+        "x-gen-time": "95.4",
+        "x-audio-path": "63bc1f65.wav",
+        "x-seed": "4187",
+        "x-audio-duration": "2.56",
+        "x-omnivoice-backend": "0.6.1",
+        "x-voicestudio-request-id": "10c6eed243f34bd2ab9a41df1210c16e"
+      }
+    },
+    {
+      "segment": "SEG_06",
+      "file": "raw/SEG_06.wav",
+      "request": {
+        "engine": "omnivoice-gguf",
+        "num_step": "32",
+        "denoise": "false",
+        "effect_preset": "raw",
+        "pronounce": "false",
+        "wav_bits": "16",
+        "profile_id": "dea1916a",
+        "seed": 4187,
+        "text": "Bốn cụm MAKE, một câu chuyện!"
+      },
+      "sha256": "0b0b14c038e62f20c719bd85638790afe832c4657b6492169f34d74affa53327",
+      "bytes": 96524,
+      "durationSeconds": 2.01,
+      "format": {
+        "sampleRate": 24000,
+        "channels": 1,
+        "sampleWidthBytes": 2
+      },
+      "wallSeconds": 10.218,
+      "responseHeaders": {
+        "x-audio-id": "f6709c6f",
+        "x-gen-time": "9.95",
+        "x-audio-path": "f6709c6f.wav",
+        "x-seed": "4187",
+        "x-audio-duration": "2.01",
+        "x-omnivoice-backend": "0.6.1",
+        "x-voicestudio-request-id": "bed3af76336142d3a3320802b802e414"
+      }
+    },
+    {
+      "segment": "SEG_07",
+      "file": "raw/SEG_07.wav",
+      "request": {
+        "engine": "omnivoice-gguf",
+        "num_step": "32",
+        "denoise": "false",
+        "effect_preset": "raw",
+        "pronounce": "false",
+        "wav_bits": "16",
+        "profile_id": "dea1916a",
+        "seed": 4187,
+        "text": "Lưu lại nhé!"
+      },
+      "sha256": "58e81a6f4db9706c03580b61b1c2f9d9f8e4206a8748694bc5dc52a45e8d1bfe",
+      "bytes": 76844,
+      "durationSeconds": 1.6,
+      "format": {
+        "sampleRate": 24000,
+        "channels": 1,
+        "sampleWidthBytes": 2
+      },
+      "wallSeconds": 10.29,
+      "responseHeaders": {
+        "x-audio-id": "96741322",
+        "x-gen-time": "10.04",
+        "x-audio-path": "96741322.wav",
+        "x-seed": "4187",
+        "x-audio-duration": "1.6",
+        "x-omnivoice-backend": "0.6.1",
+        "x-voicestudio-request-id": "23d96fd8bbf046d1aa96a9e0f7a69f5a"
+      }
+    }
+  ],
+  "evaluationTakes": [
+    {
+      "file": "raw/SEG_02_TAKE_02.wav",
+      "segment": "SEG_02",
+      "reason": "Offline Vietnamese pass confused mà with mở. Retake submits identical words and punctuation with a sentence line break.",
+      "request": {
+        "engine": "omnivoice-gguf",
+        "num_step": "32",
+        "denoise": "false",
+        "effect_preset": "raw",
+        "pronounce": "false",
+        "wav_bits": "16",
+        "profile_id": "dea1916a",
+        "seed": 4187,
+        "text": "Chọn quà mà phân vân?\nI can't make up my mind!"
+      },
+      "responseHeaders": {
+        "x-audio-id": "d7aa90b4",
+        "x-gen-time": "87.57",
+        "x-audio-path": "d7aa90b4.wav",
+        "x-seed": "4187",
+        "x-audio-duration": "2.88",
+        "x-omnivoice-backend": "0.6.1",
+        "x-voicestudio-request-id": "891660ee65f44301a1bf2ba72dbda4af"
+      },
+      "sha256": "87bca34f308ddac822e9f59f7edd7a87ad356b09b0e9fbc9610be3cd6bd6541d",
+      "durationSeconds": 2.88,
+      "wallSeconds": 95.5,
+      "usedInMaster": false
+    }
+  ]
+}

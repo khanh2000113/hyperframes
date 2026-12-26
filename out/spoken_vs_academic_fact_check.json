@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "sources": [
+    {
+      "url": "https://ielts.org/news-and-insights/ielts-speaking-tips-common-myths-and-how-to-overcome-them",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "finding": "IELTS describes appropriate, flexible, precise use in context. Unnecessarily academic vocabulary is not required."
+    },
+    {
+      "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-key-assessment-criteria.pdf",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "finding": "The criteria discuss range, precision, appropriate style, collocation and paraphrase. Speaking also assesses fluency and coherence, grammar, and pronunciation."
+    },
+    {
+      "url": "https://www.britishcouncil.vn/en/adults/tips/ielts-speaking-part-1",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "finding": "Part 1 guidance recommends everyday vocabulary appropriate to its familiar questions."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/formal-language",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "finding": "The actual Cambridge grammar article links register to situation and recognizes both formal speech and informal writing.",
+      "requestedURL": "https://dictionary.cambridge.org/grammar/british-grammar/formal-and-informal",
+      "requestedURLStatus": "PREVERIFIED_FROM_BRIEF",
+      "accessNote": "The requested slug was inaccessible. The equivalent Cambridge article at the URL above was independently read."
+    }
+  ],
+  "phrases": [
+    {
+      "exactPhrase": "I currently reside in Hanoi.",
+      "matchingOnScreenString": "I currently reside in Hanoi.",
+      "intendedMeaning": "To give Hanoi as the place where the speaker lives.",
+      "context": "Casual introduction",
+      "formalityClassification": "Formal in this sense",
+      "screenLabel": "OVERLY FORMAL HERE",
+      "grammatical": true,
+      "sourceURL": "https://dictionary.cambridge.org/us/dictionary/english/reside",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "linguisticLimitations": "Cambridge marks reside formal and defines it using live. Currently states the present time explicitly; the everyday version conveys it through the simple present."
+    },
+    {
+      "exactPhrase": "I live in Hanoi.",
+      "matchingOnScreenString": "I live in Hanoi.",
+      "intendedMeaning": "To give Hanoi as the place where the speaker lives.",
+      "context": "Casual introduction",
+      "formalityClassification": "Neutral everyday usage",
+      "screenLabel": "NATURAL IN CASUAL SPEECH",
+      "grammatical": true,
+      "sourceURL": "https://dictionary.cambridge.org/us/dictionary/english/reside",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "linguisticLimitations": "Cambridge marks reside formal and defines it using live. Currently states the present time explicitly; the everyday version conveys it through the simple present."
+    },
+    {
+      "exactPhrase": "I'd like to purchase this coffee.",
+      "matchingOnScreenString": "I'd like to purchase this coffee.",
+      "intendedMeaning": "To say the speaker would like to pay for this coffee.",
+      "context": "Casual coffee purchase",
+      "formalityClassification": "Formal in this sense",
+      "screenLabel": "OVERLY FORMAL HERE",
+      "grammatical": true,
+      "sourceURL": "https://dictionary.cambridge.org/dictionary/english/purchase",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "linguisticLimitations": "Cambridge marks the verb purchase formal and defines it as buy. The register assessment concerns this casual transaction; both sentences are grammatical."
+    },
+    {
+      "exactPhrase": "I'd like to buy this coffee.",
+      "matchingOnScreenString": "I'd like to buy this coffee.",
+      "intendedMeaning": "To say the speaker would like to pay for this coffee.",
+      "context": "Casual coffee purchase",
+      "formalityClassification": "Neutral everyday usage",
+      "screenLabel": "NATURAL IN CASUAL SPEECH",
+      "grammatical": true,
+      "sourceURL": "https://dictionary.cambridge.org/dictionary/english/purchase",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "linguisticLimitations": "Cambridge marks the verb purchase formal and defines it as buy. The register assessment concerns this casual transaction; both sentences are grammatical."
+    },
+    {
+      "exactPhrase": "Can we commence the meeting?",
+      "matchingOnScreenString": "Can we commence the meeting?",
+      "intendedMeaning": "To ask whether the group can begin the meeting.",
+      "context": "Casual team meeting",
+      "formalityClassification": "Formal in this sense",
+      "screenLabel": "OVERLY FORMAL HERE",
+      "grammatical": true,
+      "sourceURL": "https://dictionary.cambridge.org/dictionary/english/commence",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "linguisticLimitations": "Cambridge marks commence formal and its grammar guide explicitly contrasts commence and start. Either sentence can be grammatical, and the appropriate register depends on the setting."
+    },
+    {
+      "exactPhrase": "Can we start the meeting?",
+      "matchingOnScreenString": "Can we start the meeting?",
+      "intendedMeaning": "To ask whether the group can begin the meeting.",
+      "context": "Casual team meeting",
+      "formalityClassification": "Neutral everyday usage",
+      "screenLabel": "NATURAL IN CASUAL SPEECH",
+      "grammatical": true,
+      "sourceURL": "https://dictionary.cambridge.org/dictionary/english/commence",
+      "verifiedStatus": "VERIFIED_FROM_SOURCE",
+      "linguisticLimitations": "Cambridge marks commence formal and its grammar guide explicitly contrasts commence and start. Either sentence can be grammatical, and the appropriate register depends on the setting."
+    }
+  ],
+  "limitations": [
+    "The sources verify senses and register. The six example sentences came from the brief and were checked editorially. They are not presented as dictionary quotations.",
+    "The props dramatize formality in these three situations. They are not definitions or claims about IELTS scores.",
+    "The reside entry was accessed through the US edition of the same Cambridge dictionary entry."
+  ]
+}

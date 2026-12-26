@@ -1,0 +1,9 @@
+{
+  "baselineScale": 0.59,
+  "uniformFactor": 0.85,
+  "scale": 0.5015,
+  "neutralHeightRigUnits": 367,
+  "faceVariant": "Series 2 facial expression V1",
+  "state": "Experimental, pending user review",
+  "rig": "../character-typography-04/rig.ts"
+}

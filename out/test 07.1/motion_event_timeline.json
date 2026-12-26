@@ -1,0 +1,594 @@
+{
+  "fps": 30,
+  "frames": 360,
+  "events": [
+    {
+      "id": "run",
+      "frame": 0,
+      "after": [],
+      "kind": "motion"
+    },
+    {
+      "id": "run1",
+      "frame": 10,
+      "after": [
+        "run"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.105,
+        -0.12
+      ]
+    },
+    {
+      "id": "run2",
+      "frame": 19,
+      "after": [
+        "run1"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.105,
+        -0.12
+      ]
+    },
+    {
+      "id": "run3",
+      "frame": 28,
+      "after": [
+        "run2"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.105,
+        -0.12
+      ]
+    },
+    {
+      "id": "brake",
+      "frame": 37,
+      "after": [
+        "run3"
+      ],
+      "kind": "brake",
+      "sfx": [
+        "scrape",
+        0.18,
+        0.17,
+        -0.22
+      ]
+    },
+    {
+      "id": "brace-foot",
+      "frame": 42,
+      "after": [
+        "brake"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.12,
+        -0.12
+      ]
+    },
+    {
+      "id": "box-morph",
+      "frame": 44,
+      "after": [
+        "brace-foot"
+      ],
+      "kind": "deform",
+      "sfx": [
+        "rubber",
+        0.28,
+        0.13,
+        0.14
+      ]
+    },
+    {
+      "id": "box-lid",
+      "frame": 49,
+      "after": [
+        "box-morph"
+      ],
+      "kind": "motion"
+    },
+    {
+      "id": "brace-back",
+      "frame": 52,
+      "after": [
+        "brace-foot"
+      ],
+      "kind": "plant"
+    },
+    {
+      "id": "box-handle",
+      "frame": 53,
+      "after": [
+        "box-lid"
+      ],
+      "kind": "motion"
+    },
+    {
+      "id": "box-ready",
+      "frame": 64,
+      "after": [
+        "box-morph",
+        "box-lid",
+        "box-handle"
+      ],
+      "kind": "assembly",
+      "sfx": [
+        "snap",
+        0.16,
+        0.16,
+        0.16
+      ]
+    },
+    {
+      "id": "reach",
+      "frame": 65,
+      "after": [
+        "box-ready"
+      ],
+      "kind": "motion"
+    },
+    {
+      "id": "grip",
+      "frame": 77,
+      "after": [
+        "reach"
+      ],
+      "kind": "grip",
+      "sfx": [
+        "click.wav",
+        0.1,
+        0.16,
+        0.14
+      ]
+    },
+    {
+      "id": "lift",
+      "frame": 81,
+      "after": [
+        "grip"
+      ],
+      "kind": "lift",
+      "sfx": [
+        "tension",
+        0.28,
+        0.11,
+        0.08
+      ]
+    },
+    {
+      "id": "type-pull",
+      "frame": 86,
+      "after": [
+        "lift"
+      ],
+      "kind": "deform",
+      "sfx": [
+        "rubber",
+        0.18,
+        0.07,
+        -0.12
+      ]
+    },
+    {
+      "id": "clear-floor",
+      "frame": 91,
+      "after": [
+        "lift"
+      ],
+      "kind": "clearance"
+    },
+    {
+      "id": "carry",
+      "frame": 111,
+      "after": [
+        "clear-floor"
+      ],
+      "kind": "carry",
+      "sfx": [
+        "chit",
+        0.09,
+        0.09,
+        0.08
+      ]
+    },
+    {
+      "id": "carry-step-0",
+      "frame": 120,
+      "after": [
+        "carry"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.1,
+        -0.12
+      ]
+    },
+    {
+      "id": "carry-step-1",
+      "frame": 132,
+      "after": [
+        "carry-step-0"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.1,
+        -0.12
+      ]
+    },
+    {
+      "id": "carry-step-2",
+      "frame": 144,
+      "after": [
+        "carry-step-1"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.1,
+        -0.12
+      ]
+    },
+    {
+      "id": "carry-step-3",
+      "frame": 156,
+      "after": [
+        "carry-step-2"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.1,
+        -0.12
+      ]
+    },
+    {
+      "id": "carry-step-4",
+      "frame": 168,
+      "after": [
+        "carry-step-3"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.1,
+        -0.12
+      ]
+    },
+    {
+      "id": "carry-step-5",
+      "frame": 180,
+      "after": [
+        "carry-step-4"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.1,
+        -0.12
+      ]
+    },
+    {
+      "id": "lower",
+      "frame": 184,
+      "after": [
+        "carry-step-5"
+      ],
+      "kind": "lower",
+      "sfx": [
+        "rubber",
+        0.27,
+        0.11,
+        0.08
+      ]
+    },
+    {
+      "id": "carry-step-6",
+      "frame": 192,
+      "after": [
+        "carry-step-5"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.1,
+        -0.12
+      ]
+    },
+    {
+      "id": "carry-step-7",
+      "frame": 203,
+      "after": [
+        "carry-step-6"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.12,
+        -0.12
+      ]
+    },
+    {
+      "id": "ground",
+      "frame": 219,
+      "after": [
+        "lower",
+        "carry-step-7"
+      ],
+      "kind": "ground",
+      "sfx": [
+        "thud",
+        0.22,
+        0.23,
+        0.14
+      ]
+    },
+    {
+      "id": "type-impact",
+      "frame": 221,
+      "after": [
+        "ground"
+      ],
+      "kind": "glyph-compression",
+      "sfx": [
+        "chit",
+        0.09,
+        0.079,
+        0.19
+      ]
+    },
+    {
+      "id": "release",
+      "frame": 227,
+      "after": [
+        "ground"
+      ],
+      "kind": "release",
+      "sfx": [
+        "click.wav",
+        0.1,
+        0.11,
+        0.1
+      ]
+    },
+    {
+      "id": "hands-free",
+      "frame": 234,
+      "after": [
+        "release"
+      ],
+      "kind": "motion"
+    },
+    {
+      "id": "chair-word",
+      "frame": 235,
+      "after": [
+        "hands-free"
+      ],
+      "kind": "reverse",
+      "sfx": [
+        "rubber",
+        0.24,
+        0.14,
+        0.13
+      ]
+    },
+    {
+      "id": "seat-step-0",
+      "frame": 252,
+      "after": [
+        "hands-free"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.105,
+        -0.12
+      ]
+    },
+    {
+      "id": "chair-letters",
+      "frame": 254,
+      "after": [
+        "chair-word"
+      ],
+      "kind": "glyph-lock",
+      "sfx": [
+        "chit",
+        0.1,
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "id": "seat-step-1",
+      "frame": 265,
+      "after": [
+        "seat-step-0"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.105,
+        -0.12
+      ]
+    },
+    {
+      "id": "chair-morph",
+      "frame": 270,
+      "after": [
+        "chair-letters"
+      ],
+      "kind": "deform",
+      "sfx": [
+        "tension",
+        0.3,
+        0.13,
+        0.12
+      ]
+    },
+    {
+      "id": "chair-leg",
+      "frame": 274,
+      "after": [
+        "chair-morph"
+      ],
+      "kind": "motion"
+    },
+    {
+      "id": "seat-step-2",
+      "frame": 278,
+      "after": [
+        "seat-step-1"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.105,
+        -0.12
+      ]
+    },
+    {
+      "id": "chair-rail",
+      "frame": 278,
+      "after": [
+        "chair-leg"
+      ],
+      "kind": "motion"
+    },
+    {
+      "id": "blink",
+      "frame": 289,
+      "after": [
+        "chair-morph"
+      ],
+      "kind": "blink"
+    },
+    {
+      "id": "seat-step-3",
+      "frame": 291,
+      "after": [
+        "seat-step-2"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.105,
+        -0.12
+      ]
+    },
+    {
+      "id": "chair-ready",
+      "frame": 294,
+      "after": [
+        "chair-rail",
+        "chair-morph",
+        "chair-leg"
+      ],
+      "kind": "assembly",
+      "sfx": [
+        "snap",
+        0.17,
+        0.19,
+        0.14
+      ]
+    },
+    {
+      "id": "seat-step-4",
+      "frame": 304,
+      "after": [
+        "seat-step-3"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.105,
+        -0.12
+      ]
+    },
+    {
+      "id": "seat-step-5",
+      "frame": 314,
+      "after": [
+        "seat-step-4"
+      ],
+      "kind": "plant",
+      "sfx": [
+        "shoe",
+        0.1,
+        0.105,
+        -0.12
+      ]
+    },
+    {
+      "id": "sit",
+      "frame": 315,
+      "after": [
+        "chair-ready",
+        "seat-step-5"
+      ],
+      "kind": "lower",
+      "sfx": [
+        "scrape",
+        0.15,
+        0.075,
+        -0.04
+      ]
+    },
+    {
+      "id": "seated",
+      "frame": 339,
+      "after": [
+        "sit"
+      ],
+      "kind": "seat-contact",
+      "sfx": [
+        "thud",
+        0.16,
+        0.16,
+        0.08
+      ]
+    },
+    {
+      "id": "settle",
+      "frame": 348,
+      "after": [
+        "seated"
+      ],
+      "kind": "resolve",
+      "sfx": [
+        "resolve",
+        0.32,
+        0.15,
+        0.04
+      ]
+    }
+  ]
+}

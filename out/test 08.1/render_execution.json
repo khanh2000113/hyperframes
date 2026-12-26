@@ -1,0 +1,7 @@
+{
+  "workers": 3,
+  "crf": 18,
+  "renderWallSeconds": 93.7766732,
+  "engine": "HyperFrames 0.9.15",
+  "frames": 840
+}

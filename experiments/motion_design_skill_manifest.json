@@ -1,0 +1,307 @@
+{
+  "upstream": "https://github.com/LottieFiles/motion-design-skill",
+  "branch": "main",
+  "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+  "commitInfo": [
+    "2026-11-19T20:52:19+11:00",
+    "Merge pull request #7 from LottieFiles/cursor/mcp-install-fixes-a437"
+  ],
+  "name": "motion-design",
+  "version": "1.0.0",
+  "license": "MIT",
+  "frontmatter": "name: motion-design\ndescription: >\n  Applies motion design principles to create emotionally-driven, technically sound animations and transitions.\n  Provides timing, easing, choreography, and Disney animation principles adapted for UI.\n  Use when creating animations, transitions, micro-interactions, loading states, page transitions,\n  scroll-triggered effects, or any motion work. Works with CSS, Framer Motion, GSAP, Lottie, Spring,\n  or any animation system.\nlicense: MIT\nmetadata:\n  author: LottieFiles\n  version: \"1.0.0\"",
+  "installation": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design",
+  "upstreamPaths": [
+    {
+      "path": ".gitignore",
+      "blob": "617dde01440b8787c2ee19f73a3c5e504041ea22",
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "blob": "cf29711a87aa93532c1253aa71c8c9815938abe2",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "blob": "271b6b70905884e3faa3c3871b13bcd997b982d4",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/SKILL.md",
+      "blob": "4246c64986636d6ed2ab8ed4a571eaa77b455502",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/director/choreography.md",
+      "blob": "8b0322efe715247e4e120c561d2023308d2273a2",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/director/context-adaptation.md",
+      "blob": "97bc36ee57deb70b2c721caaad41b76191a066dd",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/director/core-philosophy.md",
+      "blob": "b48ea367dca840ec251b4cc36adbdc6df34c243f",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/director/decision-framework.md",
+      "blob": "040e1ed776993ea0071388425143e39bc7664d0b",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/director/disney-principles.md",
+      "blob": "4e573031d960aaf69aeea9aa42a2d00a1985afcc",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/director/emotion-mapping.md",
+      "blob": "3a923b76b405231074881f5f27415a7ec8978fd6",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/director/motion-personality.md",
+      "blob": "63e319397123f15169af44e3da904d32fd8a34c9",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/director/narrative-structure.md",
+      "blob": "c989603d1e8749220e66d7273f349bb69db72b82",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/patterns/ambient-continuous.md",
+      "blob": "17d6533571b39a1e8a171b6366623bf8df6c1e1b",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/patterns/entrance-exit.md",
+      "blob": "4f3dc318565fce5ae410da5c95448bc786d1407f",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/patterns/multi-element.md",
+      "blob": "68aab1c0ccfd08a535a59bc01b3d39ad4823dc72",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/patterns/state-feedback.md",
+      "blob": "8efb7209986ee450a11df829c413a943ff156de7",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/reference/export-and-render.md",
+      "blob": "4d1979f658c162ce12f56ac3696b9437c72a60e7",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/reference/property-selection.md",
+      "blob": "21e8594a4eb360093b22aa3ed3146dbb513618ce",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/reference/quality-checklist.md",
+      "blob": "a3d7033f744256e3b6d45468b64a3f19b48ebb6e",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/reference/timing-easing-tables.md",
+      "blob": "810de35c9923d8f43ffc37aeef70faebb7e5bbfc",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/motion-design/reference/troubleshooting.md",
+      "blob": "dbae0ebed28c920893393d9210661c1c4e27bf64",
+      "mode": "100644"
+    }
+  ],
+  "installedFilesSha256": {
+    "LICENSE": "9fc2e8685daa09e28d54b6afa8a38f168417c5735a3cd676c80c159785e93a80",
+    "SKILL.md": "c639050706d07e62501db06c90c644d24d4815d5c05908b64771e1bf775778d7",
+    "director/choreography.md": "c81257b56160b9b2f3d99f78d4b8172b425c22d9ca73be06d3ffaa7305a34deb",
+    "director/context-adaptation.md": "550e96a1c8c369513304ee74c0e89b63168bc7287b83e9ed5685bb65609986b3",
+    "director/core-philosophy.md": "7aaa8a065d9940dad0198cf9cfe74979008495e6daf87f46f9022fff1b6a85e9",
+    "director/decision-framework.md": "4b6758da6742475c928b4f8be8c662f4b5ed0964468ba7760df8f7635c779358",
+    "director/disney-principles.md": "39024711890c2684a3434659a4d95a52ca8231facea74e87e79503054aaca671",
+    "director/emotion-mapping.md": "a279e55a3f52a9f5830d38dc54679c652d9a5c26f0dd360700c16e23766d468b",
+    "director/motion-personality.md": "66a3623b6654869482c02157ca791034a614ca6dcb02a8112049e28d292ee18a",
+    "director/narrative-structure.md": "d49db19db40425dec027c3012d553b50fd74ed79e27ace9dec1226796469061b",
+    "patterns/ambient-continuous.md": "f9cfa00d3325dceadcb9ffd77dcb5dcbc51d34121f3b1f162979939006056773",
+    "patterns/entrance-exit.md": "70b3fc3a8d58ebe58e293e643b78fd13750d9c8ef1c8fc5fe85e52f7378cbd91",
+    "patterns/multi-element.md": "46c8da91843c593deb763a4a7fa32849bdaeb7a7ecd4d559e3b21bcc976f2c46",
+    "patterns/state-feedback.md": "dac86388c2d8fcdfc2f194b4f8877caedcdc010df9ce29d27dfc99d08cf8c60e",
+    "reference/export-and-render.md": "355468ea4aef4679b18d98c379db5806c07036165e0f63eae978607e89c4ab1b",
+    "reference/property-selection.md": "053d830795fc824fed27618fbd18084207af6aeed55b73c0a6e1d5665de894ae",
+    "reference/quality-checklist.md": "c11bf193b700d9c9ebc5d871f1d5f193bccc441c4eccc0509b53a40d6e8dc558",
+    "reference/timing-easing-tables.md": "e478f3b99c4cac3f96eca008e20f8808d4cfae165f5799f260092baf9b6ebcff",
+    "reference/troubleshooting.md": "69e5aaeee108231d51187143ae3fce4db7a42936f10682908ca9462a008a047a"
+  },
+  "copyVerifiedByteForByte": true,
+  "markdownLinkOccurrences": 31,
+  "distinctRelativeTargets": 17,
+  "relativeReferenceEvidence": [
+    {
+      "source": "SKILL.md",
+      "target": "reference/export-and-render.md",
+      "resolved": "reference/export-and-render.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/core-philosophy.md",
+      "resolved": "director/core-philosophy.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/motion-personality.md",
+      "resolved": "director/motion-personality.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/property-selection.md",
+      "resolved": "reference/property-selection.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/timing-easing-tables.md",
+      "resolved": "reference/timing-easing-tables.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/timing-easing-tables.md",
+      "resolved": "reference/timing-easing-tables.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "patterns/entrance-exit.md",
+      "resolved": "patterns/entrance-exit.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "patterns/state-feedback.md",
+      "resolved": "patterns/state-feedback.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/choreography.md",
+      "resolved": "director/choreography.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/emotion-mapping.md",
+      "resolved": "director/emotion-mapping.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/quality-checklist.md",
+      "resolved": "reference/quality-checklist.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/troubleshooting.md",
+      "resolved": "reference/troubleshooting.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/core-philosophy.md",
+      "resolved": "director/core-philosophy.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/decision-framework.md",
+      "resolved": "director/decision-framework.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/disney-principles.md",
+      "resolved": "director/disney-principles.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/motion-personality.md",
+      "resolved": "director/motion-personality.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/emotion-mapping.md",
+      "resolved": "director/emotion-mapping.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/choreography.md",
+      "resolved": "director/choreography.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/narrative-structure.md",
+      "resolved": "director/narrative-structure.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "director/context-adaptation.md",
+      "resolved": "director/context-adaptation.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/timing-easing-tables.md",
+      "resolved": "reference/timing-easing-tables.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/property-selection.md",
+      "resolved": "reference/property-selection.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/troubleshooting.md",
+      "resolved": "reference/troubleshooting.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/quality-checklist.md",
+      "resolved": "reference/quality-checklist.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "reference/export-and-render.md",
+      "resolved": "reference/export-and-render.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "patterns/entrance-exit.md",
+      "resolved": "patterns/entrance-exit.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "patterns/state-feedback.md",
+      "resolved": "patterns/state-feedback.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "patterns/ambient-continuous.md",
+      "resolved": "patterns/ambient-continuous.md"
+    },
+    {
+      "source": "SKILL.md",
+      "target": "patterns/multi-element.md",
+      "resolved": "patterns/multi-element.md"
+    },
+    {
+      "source": "director/decision-framework.md",
+      "target": "motion-personality.md",
+      "resolved": "director/motion-personality.md"
+    },
+    {
+      "source": "director/decision-framework.md",
+      "target": "../reference/property-selection.md",
+      "resolved": "reference/property-selection.md"
+    }
+  ],
+  "missingRequestedFiles": [],
+  "brokenRelativeReferences": [],
+  "scripts": [],
+  "requiredRuntimeDependencies": [],
+  "creatorMcpActivatedByThisTask": false
+}

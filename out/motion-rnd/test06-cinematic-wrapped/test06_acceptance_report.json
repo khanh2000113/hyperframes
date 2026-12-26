@@ -1,0 +1,164 @@
+{
+  "composition": "CinematicWrappedTest06",
+  "title": "2026. A Year in Motion.",
+  "score": 85,
+  "maximum_score": 100,
+  "grading_basis": "Visual review of exact decoded master frames and transition sequences, verified against the geometry, camera and audio audits. Rubric scores are evaluator judgments.",
+  "scorecard": [
+    {
+      "category": "Object transformation and shared geometry",
+      "points": 17,
+      "maximum": 20,
+      "evidence": "Lime zero retains its twelve strips in the disc. Decoded sequences 01–06 and 08 show path and hinge changes. Some shapes briefly intersect in dense redistributions."
+    },
+    {
+      "category": "Camera continuity and spatial coherence",
+      "points": 14,
+      "maximum": 15,
+      "evidence": "A single fixed-field-of-view view path crosses Z=-1.55 at frame 711. Sequence 07 shows the second plane retaining a readable point of depth as the near plane passes the lens."
+    },
+    {
+      "category": "True 3D, depth and material quality",
+      "points": 12,
+      "maximum": 15,
+      "evidence": "Beveled sidewalls, camera-dependent reflections and cube face occlusion are visible at frames 162, 324, 568 and 853. Glass is a tinted rim and specular treatment with opaque depth writes."
+    },
+    {
+      "category": "Motion weight and easing",
+      "points": 12,
+      "maximum": 15,
+      "evidence": "The waveform arcs ease outward, the rising columns settle with staggered landings, and the cube folds in overlapping phases. Dense reassembly moves quickly at frames 758–774."
+    },
+    {
+      "category": "Composition and typography",
+      "points": 9,
+      "maximum": 10,
+      "evidence": "Decoded frames 92, 162, 324, 568, 708 and 899 show readable copy and clear hierarchy. The near threshold intentionally goes beyond the frame."
+    },
+    {
+      "category": "Lighting and art direction",
+      "points": 8,
+      "maximum": 10,
+      "evidence": "The shifting reflection bands and final light reveal differentiate chrome and lime. Lighting is analytic and can look flat when a panel faces the camera directly."
+    },
+    {
+      "category": "Sound-motion synchronization",
+      "points": 4,
+      "maximum": 5,
+      "evidence": "The near-plane cue and crossing share frame 711. The rendered AAC was compared against the cue source in samples. Subjective listening quality was not graded."
+    },
+    {
+      "category": "Technical integrity and reproducibility",
+      "points": 9,
+      "maximum": 10,
+      "evidence": "900 frames at 60/1 fps, exact 15.000-second streams and full decode. Strict checkJs, lint and deterministic seek passed. HyperFrames check emitted a dead-stretch heuristic warning that conflicts with the decoded moving canvas."
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "M01",
+      "capability": "Genuine object morphing",
+      "status": "PASS",
+      "evidence": "Vertex sections continuously deform. Decoded frames 189–213 visibly open the rings and carry the same segments into a wave."
+    },
+    {
+      "id": "M02",
+      "capability": "Shared geometry transitions",
+      "status": "PASS",
+      "evidence": "48 strip identities persist; the lime zero becomes the outer groove and both aperture planes reorganize into 2027."
+    },
+    {
+      "id": "M03",
+      "capability": "Continuous camera choreography",
+      "status": "PASS",
+      "evidence": "Eye and target splines are continuous. Pose and velocity checks cover all keys, and the near crossing is visible in the transition sequence."
+    },
+    {
+      "id": "M04",
+      "capability": "True 3D geometry and occlusion",
+      "status": "PASS",
+      "evidence": "WebGL perspective and hardware depth testing show thickness and occluding cube faces, particularly at frames 505–568."
+    },
+    {
+      "id": "M05",
+      "capability": "2.5D layering and parallax",
+      "status": "PASS",
+      "evidence": "A projected floor and spatially separated geometry shift behind the fixed screen-space typography and guides."
+    },
+    {
+      "id": "M06",
+      "capability": "Distinct material treatments",
+      "status": "PARTIAL",
+      "evidence": "Chrome, tinted glass-like and matte looks have separate shading. The glass treatment does not transmit or refract the scene behind it."
+    },
+    {
+      "id": "M07",
+      "capability": "Dynamic lighting and specular response",
+      "status": "PASS",
+      "evidence": "Moving key and reflected light bands respond to mesh normals and camera angle. The change is visible from frame 812 to 899."
+    },
+    {
+      "id": "M08",
+      "capability": "Anticipation, weight and settling",
+      "status": "PASS",
+      "evidence": "Staggered column rise, decaying settling and hinged overlap are visible across the data and memory beats."
+    },
+    {
+      "id": "M09",
+      "capability": "Procedural geometry and waveforms",
+      "status": "PASS",
+      "evidence": "Wave equations drive four swept lanes; those lanes become height-profile bars and later tiled panels."
+    },
+    {
+      "id": "M10",
+      "capability": "Kinetic typography as physical geometry",
+      "status": "PASS",
+      "evidence": "The year forms are dimensional stroke meshes, with visible progressive drawing and 2027 reassembly."
+    },
+    {
+      "id": "M11",
+      "capability": "Procedural audio synthesis",
+      "status": "PASS",
+      "evidence": "Seeded source generates all 17 cues. Stereo AAC was decoded and measured against source."
+    },
+    {
+      "id": "M12",
+      "capability": "Render-based visual QA",
+      "status": "PASS",
+      "evidence": "Draft stills, eight transition series and decoded masters were reviewed. The QA prompted two rounds of visual corrections."
+    }
+  ],
+  "limits": [
+    "Dense shared-strip handoffs can intersect briefly. There is no collision solver.",
+    "Glass is simulated through shading. Reflections are analytic.",
+    "Visual inspection used frame sequences rather than real-time playback. Sound was verified through timing and signal analysis.",
+    "The HyperFrames DOM-oriented craft heuristic flagged a static stretch in a visibly animated canvas."
+  ],
+  "verified_master": {
+    "file": "test06_cinematic_wrapped.mp4",
+    "duration_seconds": 15,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "decoded_frames": 900,
+    "video_codec": "H.264",
+    "pixel_format": "yuv420p",
+    "x264_crf": 18,
+    "audio_codec": "AAC",
+    "audio_channels": 2,
+    "audio_sample_rate_hz": 48000,
+    "decoded_audio_integrated_lufs": -21.8,
+    "decoded_audio_true_peak_dbfs": -5.5,
+    "decoded_audio_alignment_samples": 0,
+    "source_decoded_stereo_correlation": [
+      0.999992,
+      0.999992
+    ]
+  },
+  "visual_evidence": {
+    "contact_sheet": "test06_contact_sheet.png",
+    "poster_frame": 853,
+    "transition_sheet_directory": "qa",
+    "reference": "test06_implementation_report.md"
+  }
+}

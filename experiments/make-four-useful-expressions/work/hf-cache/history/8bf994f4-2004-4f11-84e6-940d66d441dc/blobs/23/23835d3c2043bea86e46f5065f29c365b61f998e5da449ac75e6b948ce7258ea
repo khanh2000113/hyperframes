@@ -1,0 +1,12 @@
+from pathlib import Path
+p=Path("motion.ts")
+s=p.read_text(encoding="utf-8-sig").replace("132*ease(f,653,711)","158*ease(f,653,711)").replace("690,set)+41*pass","690,set)+17*pass").replace("770,set","796,set")
+p.write_text(s,encoding="utf-8")
+p=Path("scene.ts")
+s=p.read_text(encoding="utf-8-sig").replace("table(634,623,183,1)","table(634,623,219,1)").replace("during(f,899,910,935,946)","during(f,892,907,937,946)")
+s=s.replace('const closing=ease(f,934,956);\n  ','')
+s=s.replace('const worldGiftAlpha=0;\n','')
+s=s.replace('world+=group(gift(coral,gold,giftP.open),xy(giftP.x,giftP.y),1-ease(f,837,864));','world+=group(gift(coral,gold,giftP.open),xy(giftP.x,giftP.y),+(f>=103 && f<=837));')
+s=s.replace('group(gift(coral,gold,giftP.open),xy(cx,cy),1-fold)','group(gift(coral,gold,giftP.open),xy(cx,cy),(1-fold)/Math.max(a,.001))')
+s=s.replace('ease(f,68,89)*(1-ease(f,93,103))','ease(f,68,89)')
+p.write_text(s,encoding="utf-8")

@@ -1,0 +1,28 @@
+{
+  "SEG_02": [
+    {
+      "start": 0,
+      "end": 2360,
+      "text": "Chọn quà mở phân vân, I can't make up my mind."
+    }
+  ],
+  "SEG_04": [
+    {
+      "start": 0,
+      "end": 2260,
+      "text": "Đến vừa kịp lúc, I made it just in time."
+    }
+  ],
+  "SEG_05": [
+    {
+      "start": 0,
+      "end": 1120,
+      "text": "Người nhận quà vui mừng."
+    },
+    {
+      "start": 1480,
+      "end": 2260,
+      "text": "You made my day."
+    }
+  ]
+}

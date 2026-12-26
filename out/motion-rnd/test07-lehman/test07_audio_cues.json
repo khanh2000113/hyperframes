@@ -1,0 +1,91 @@
+{
+  "sample_rate": 48000,
+  "fps": 60,
+  "seed": 20080915,
+  "cues": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "sample": 0,
+      "sound": "bed",
+      "visual": "Opening tonal bed"
+    },
+    {
+      "frame": 64,
+      "seconds": 1.066666667,
+      "sample": 51200,
+      "sound": "tick",
+      "visual": "Closing ledger appears"
+    },
+    {
+      "frame": 164,
+      "seconds": 2.733333333,
+      "sample": 131200,
+      "sound": "air",
+      "visual": "Illustrative funding model takes the foreground"
+    },
+    {
+      "frame": 243,
+      "seconds": 4.05,
+      "sample": 194400,
+      "sound": "tick",
+      "visual": "Funding premium crosses the stress threshold"
+    },
+    {
+      "frame": 340,
+      "seconds": 5.666666667,
+      "sample": 272000,
+      "sound": "tick",
+      "visual": "Lehman row separates from the ledger"
+    },
+    {
+      "frame": 407,
+      "seconds": 6.783333333,
+      "sample": 325600,
+      "sound": "impact",
+      "visual": "The equity trace breaks toward the filing-day close"
+    },
+    {
+      "frame": 515,
+      "seconds": 8.583333333,
+      "sample": 412000,
+      "sound": "air",
+      "visual": "The trace extends into the exposure chain"
+    },
+    {
+      "frame": 597,
+      "seconds": 9.95,
+      "sample": 477600,
+      "sound": "tick",
+      "visual": "The money-market exposure registers"
+    },
+    {
+      "frame": 802,
+      "seconds": 13.366666667,
+      "sample": 641600,
+      "sound": "impact",
+      "visual": "S&P closes lower on the filing day"
+    },
+    {
+      "frame": 884,
+      "seconds": 14.733333333,
+      "sample": 707200,
+      "sound": "tick",
+      "visual": "September 17 closing trough and VIX peak within the sequence"
+    },
+    {
+      "frame": 941,
+      "seconds": 15.683333333,
+      "sample": 752800,
+      "sound": "tick",
+      "visual": "Final session advances"
+    },
+    {
+      "frame": 1048,
+      "seconds": 17.466666667,
+      "sample": 838400,
+      "sound": "resolve",
+      "visual": "The week\u2019s trace settles beneath the closing title"
+    }
+  ]
+}

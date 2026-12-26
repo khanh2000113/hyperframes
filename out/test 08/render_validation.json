@@ -1,0 +1,406 @@
+{
+  "path": "C:\\Github\\hyperframes\\out\\test 08\\series3_pilot_01_4_everyday_phrasal_verbs.mp4",
+  "fileBytes": 6367051,
+  "durationSeconds": 28.0,
+  "picture": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "nb_read_frames": "840",
+    "duration": "28.000000",
+    "pix_fmt": "yuv420p"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "duration": "28.000000"
+  },
+  "x264CrfFromSei": 18.0,
+  "blankFrameDetection": {
+    "decodedFrames": 840,
+    "threshold": "Fewer than 8 downsampled 108\u00d7192 luma pixels below 112.",
+    "minimumForegroundPixels": 133,
+    "blankFrameIndexes": [],
+    "ffmpegBlackIntervals": []
+  },
+  "decodedAudio": {
+    "decodedSamplesPerChannel": 1344000,
+    "rmsDbfs": -40.663779906136426,
+    "samplePeakDbfs": -17.61090237427743,
+    "oversampledPeakDbtp": -17.26542651019136,
+    "clippedSamples": 0,
+    "minimumCueCorrelation": 0.98115,
+    "maximumAbsoluteLagSamples": 0,
+    "cueMatches": [
+      {
+        "event": "touch-4",
+        "frame": 18,
+        "startSample": 28800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99462
+      },
+      {
+        "event": "bed-fold",
+        "frame": 25,
+        "startSample": 40000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99835
+      },
+      {
+        "event": "bed-lock",
+        "frame": 63,
+        "startSample": 100800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99983
+      },
+      {
+        "event": "alarm",
+        "frame": 81,
+        "startSample": 129600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99998
+      },
+      {
+        "event": "alarm-repeat",
+        "frame": 99,
+        "startSample": 158400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99996
+      },
+      {
+        "event": "stretch",
+        "frame": 110,
+        "startSample": 176000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99737
+      },
+      {
+        "event": "soles",
+        "frame": 156,
+        "startSample": 249600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99871
+      },
+      {
+        "event": "up-pull",
+        "frame": 161,
+        "startSample": 257600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99812
+      },
+      {
+        "event": "step-0",
+        "frame": 179,
+        "startSample": 286400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99834
+      },
+      {
+        "event": "step-2",
+        "frame": 203,
+        "startSample": 324800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99809
+      },
+      {
+        "event": "step-3",
+        "frame": 215,
+        "startSample": 344000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99855
+      },
+      {
+        "event": "jacket-fold",
+        "frame": 235,
+        "startSample": 376000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99802
+      },
+      {
+        "event": "step-5",
+        "frame": 241,
+        "startSample": 385600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99781
+      },
+      {
+        "event": "jacket-ready",
+        "frame": 272,
+        "startSample": 435200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99699
+      },
+      {
+        "event": "grip",
+        "frame": 290,
+        "startSample": 464000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99456
+      },
+      {
+        "event": "dress",
+        "frame": 293,
+        "startSample": 468800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.98115
+      },
+      {
+        "event": "jacket-on",
+        "frame": 326,
+        "startSample": 521600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99676
+      },
+      {
+        "event": "step-6",
+        "frame": 351,
+        "startSample": 561600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.9982
+      },
+      {
+        "event": "step-8",
+        "frame": 377,
+        "startSample": 603200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99835
+      },
+      {
+        "event": "step-9",
+        "frame": 390,
+        "startSample": 624000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99832
+      },
+      {
+        "event": "step-11",
+        "frame": 416,
+        "startSample": 665600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.9981
+      },
+      {
+        "event": "portal-growth",
+        "frame": 425,
+        "startSample": 680000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99751
+      },
+      {
+        "event": "step-12",
+        "frame": 429,
+        "startSample": 686400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99582
+      },
+      {
+        "event": "step-14",
+        "frame": 455,
+        "startSample": 728000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99833
+      },
+      {
+        "event": "portal-open",
+        "frame": 465,
+        "startSample": 744000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99964
+      },
+      {
+        "event": "step-15",
+        "frame": 468,
+        "startSample": 748800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99888
+      },
+      {
+        "event": "traverse",
+        "frame": 475,
+        "startSample": 760000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99833
+      },
+      {
+        "event": "step-17",
+        "frame": 494,
+        "startSample": 790400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99841
+      },
+      {
+        "event": "step-18",
+        "frame": 507,
+        "startSample": 811200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99804
+      },
+      {
+        "event": "step-20",
+        "frame": 533,
+        "startSample": 852800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99839
+      },
+      {
+        "event": "step-21",
+        "frame": 546,
+        "startSample": 873600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99782
+      },
+      {
+        "event": "brake",
+        "frame": 567,
+        "startSample": 907200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.98211
+      },
+      {
+        "event": "step-23",
+        "frame": 572,
+        "startSample": 915200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99757
+      },
+      {
+        "event": "turn",
+        "frame": 581,
+        "startSample": 929600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99873
+      },
+      {
+        "event": "step-26",
+        "frame": 605,
+        "startSample": 968000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99839
+      },
+      {
+        "event": "step-27",
+        "frame": 618,
+        "startSample": 988800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99833
+      },
+      {
+        "event": "step-29",
+        "frame": 644,
+        "startSample": 1030400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99794
+      },
+      {
+        "event": "step-30",
+        "frame": 657,
+        "startSample": 1051200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99819
+      },
+      {
+        "event": "home-fold",
+        "frame": 662,
+        "startSample": 1059200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99771
+      },
+      {
+        "event": "step-32",
+        "frame": 683,
+        "startSample": 1092800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99815
+      },
+      {
+        "event": "step-33",
+        "frame": 696,
+        "startSample": 1113600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99813
+      },
+      {
+        "event": "home-lock",
+        "frame": 709,
+        "startSample": 1134400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99775
+      },
+      {
+        "event": "step-35",
+        "frame": 722,
+        "startSample": 1155200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99809
+      },
+      {
+        "event": "step-36",
+        "frame": 735,
+        "startSample": 1176000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99819
+      },
+      {
+        "event": "step-38",
+        "frame": 761,
+        "startSample": 1217600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99806
+      },
+      {
+        "event": "enter-home",
+        "frame": 768,
+        "startSample": 1228800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99526
+      },
+      {
+        "event": "step-39",
+        "frame": 774,
+        "startSample": 1238400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99777
+      },
+      {
+        "event": "return-four",
+        "frame": 785,
+        "startSample": 1256000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99809
+      },
+      {
+        "event": "step-41",
+        "frame": 799,
+        "startSample": 1278400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99833
+      },
+      {
+        "event": "rest",
+        "frame": 811,
+        "startSample": 1297600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99977
+      },
+      {
+        "event": "step-42",
+        "frame": 811,
+        "startSample": 1297600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99977
+      },
+      {
+        "event": "loop",
+        "frame": 832,
+        "startSample": 1331200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99982
+      }
+    ]
+  }
+}

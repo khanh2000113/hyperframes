@@ -1,0 +1,115 @@
+{
+  "video": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "nb_frames": "750",
+    "duration": "25.000000"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "25.000000"
+  },
+  "fullDecode": "pass",
+  "cueAlignment": [
+    {
+      "event": "word-slip",
+      "offsetSamples": 0,
+      "correlation": 0.9687
+    },
+    {
+      "event": "word-clack",
+      "offsetSamples": 0,
+      "correlation": 0.9958
+    },
+    {
+      "event": "jam",
+      "offsetSamples": 0,
+      "correlation": 1.0
+    },
+    {
+      "event": "tile-touch",
+      "offsetSamples": 0,
+      "correlation": 0.9913
+    },
+    {
+      "event": "gather",
+      "offsetSamples": 0,
+      "correlation": 0.9983
+    },
+    {
+      "event": "order-lock",
+      "offsetSamples": 0,
+      "correlation": 0.9973
+    },
+    {
+      "event": "brew",
+      "offsetSamples": 0,
+      "correlation": 0.9749
+    },
+    {
+      "event": "cup-set",
+      "offsetSamples": 0,
+      "correlation": 0.9954
+    },
+    {
+      "event": "lid-lock",
+      "offsetSamples": 0,
+      "correlation": 0.9891
+    },
+    {
+      "event": "bag-open",
+      "offsetSamples": 0,
+      "correlation": 0.9683
+    },
+    {
+      "event": "pack",
+      "offsetSamples": 0,
+      "correlation": 0.9732
+    },
+    {
+      "event": "bag-land",
+      "offsetSamples": 0,
+      "correlation": 1.0
+    },
+    {
+      "event": "print",
+      "offsetSamples": 0,
+      "correlation": 0.9713
+    },
+    {
+      "event": "receipt-stop",
+      "offsetSamples": 0,
+      "correlation": 0.9959
+    },
+    {
+      "event": "bag-grip",
+      "offsetSamples": 0,
+      "correlation": 0.9777
+    },
+    {
+      "event": "practice",
+      "offsetSamples": 0,
+      "correlation": 0.9983
+    },
+    {
+      "event": "practice-ready",
+      "offsetSamples": 0,
+      "correlation": 1.0
+    },
+    {
+      "event": "exit-step",
+      "offsetSamples": 0,
+      "correlation": 0.9987
+    },
+    {
+      "event": "exit-close",
+      "offsetSamples": 0,
+      "correlation": 0.9985
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "SEG_01":{"startFrame":6},
+  "SEG_02":{"startFrame":107,"englishOnset":1.335,"boundaryEvidence":"Estimated from the raw waveform transition near 1.30 s and the offline English phrase screen. English follows the caption reveal."},
+  "SEG_03":{"startFrame":292,"englishOnset":1.595,"boundaryEvidence":"Estimated from the transition back to voiced energy after the quiet consonant cluster around 1.10–1.50 s. English is placed within the cake-reminder reading hold."},
+  "SEG_04":{"startFrame":528,"englishOnset":1.025,"boundaryEvidence":"Estimated from the rising energy after the 0.9–1.0 s valley. English meets the arrival caption near frame 556."},
+  "SEG_05":{"startFrame":694,"englishOnset":1.515,"boundaryEvidence":"Estimated from the long low-energy area leading to the second phrase. English meets the guest caption near frame 735."},
+  "SEG_06":{"startFrame":836,"silenceEdit":{"sourceSeconds":[0.865,1.115],"finalSeconds":0.145}},
+  "SEG_07":{"startFrame":888}
+}

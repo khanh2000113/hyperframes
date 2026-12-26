@@ -1,0 +1,22 @@
+# TEST 08.1 Motion Design comparison
+
+The comparison uses matched encoded frames, the native targeted preview and deterministic world-space samples. Judgments are against the original 28-second TEST 08 pilot. PUT ON changes are the approved B work. Work on the other beats is new to this revision.
+
+| Criterion | TEST 08 | TEST 08.1 and implementation evidence | Assessment |
+| --- | --- | --- | --- |
+| Material authenticity | A common rotation flourish made fabric look relatively solid | B bends and stages sleeve contours independently. The bed edge flexes during loading while the O and HOME keep firm shapes at lock. F157–177, F316, F475, F705 | Improved clearly |
+| Timing and easing | Rest, reach and framing advanced on broad common curves | The alarm reaction is sharp, the wake load waits for the plant, B has differential assembly windows, and the rigid aperture locks before traversal. Event and pose audit | Improved clearly |
+| Anticipation | Limited preparation before reach, rise and turn | Head and torso lead the alarm response and push off after foot placement. B retains the weight shift before grip. The returning figure loads ahead of F581. F91, F159, F316, F581 | Improved clearly |
+| Natural motion arcs | Jacket took a symmetric arc, and the waist sat low in extended return | B’s fabric sweeps into fit. The revised climb out of bed and gait continue through supported hips. Return mean included knee angle rose from 133.9° to 138.1° | Improved clearly |
+| Follow-through | The worn layer supplied much of the dressing resolution | Approved B’s trailing hem follows shoulders. The wake seam line recovers with the weight transfer and UP returns to its readable proportions. F159–177, F326–347 | Improved clearly |
+| Overlapping choreography | Portal and title were separate illustrations of one beat | The O keeps its counter while leaving OUT. U and T fold into the pavement through the crossing. B’s reach begins while the fabric resolves. F435–496 | Improved clearly |
+| Secondary animation | Bed rest had little visible life before the alarm | Initial closed eyes, small breathing after the fold, and gaze on the return support the hero motion. F18, F91, F581 | Improved slightly |
+| Character expressiveness | The direct wake and turn poses offered limited anticipation | A sleepy eye shape opens at the alarm, head and trunk separate their response, and B carries focus to relief. F91, F159, F316 | Improved clearly |
+| Physical contact and weight | Planted feet and hand contacts verified | Contact precision remains intact. The pose visibly loads before lifting and near the turn. The frame audit confirms zero locked residuals, and the garment PCM and contact contracts match B | Improved slightly |
+| Semantic morphing quality | The O portal and readable OUT appeared separately | The actual O from OUT grows a world counter. U and T use the existing contour engine to flatten into the path. Original 4 and HOME maps remain. F435, F475, F523 | Improved clearly |
+| Camera motivation and continuity | Tracking was continuous with similar shot scales | The bed gets a small push during attention, the aperture is approached and crossed, and the outdoor view opens as the camera follows through. Offset curves match approved B at the handoffs | Improved clearly |
+| Educational readability | All four examples legible in similar lower slots | Examples stay complete, and HEAD OUT has an upper reading rail clear of the portal. Recap and practice phrase clear the returning 4. The inherited WAKE UP to JACKET overlap is brief and remains inside the approved splice | Improved slightly |
+| Sound-to-motion relationship | The dressing scrape led visible movement and locks had equal prominence | The approved B scrape lands at F297 and retains its softened gain hierarchy. The UP, O and HOME cues are locally trimmed. Encoded event alignment independently checked | Improved slightly |
+| Overall motion appeal | Clear sequence with repeated headline/action/example stacking | Oversized wake type, a distinct portal crossing, wider street tracking, controlled return, and a compact practice layout vary emphasis while keeping one journey | Improved clearly |
+
+These ratings are internal editorial judgments based on the delivered footage. Learner comprehension and publication approval remain open. [Matched contact sheet](before_after_contact_sheet.jpg) · [Pose audit](contact_validation.json) · [Render validation](render_validation.json)

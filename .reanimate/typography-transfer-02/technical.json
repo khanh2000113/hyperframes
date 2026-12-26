@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "framesDecoded": 270,
+    "seconds": 9,
+    "audioCodec": "aac",
+    "audioRateHz": 48000,
+    "audioChannels": 2,
+    "encoderSettings": "rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpste"
+  },
+  "flatFrameIndices": [],
+  "fullDecode": "passed",
+  "largestLumaChanges": [
+    {
+      "frame": 214,
+      "mean8BitLumaDelta": 72.96
+    },
+    {
+      "frame": 213,
+      "mean8BitLumaDelta": 70.3
+    },
+    {
+      "frame": 1,
+      "mean8BitLumaDelta": 62.89
+    },
+    {
+      "frame": 211,
+      "mean8BitLumaDelta": 58.28
+    },
+    {
+      "frame": 212,
+      "mean8BitLumaDelta": 57.11
+    },
+    {
+      "frame": 42,
+      "mean8BitLumaDelta": 47.11
+    },
+    {
+      "frame": 210,
+      "mean8BitLumaDelta": 45.72
+    },
+    {
+      "frame": 41,
+      "mean8BitLumaDelta": 40.4
+    },
+    {
+      "frame": 43,
+      "mean8BitLumaDelta": 38.49
+    },
+    {
+      "frame": 215,
+      "mean8BitLumaDelta": 35.9
+    }
+  ],
+  "audio": {
+    "integratedLufs": -29.2,
+    "truePeakDbtp": -11.1,
+    "decodedClippedSamples": 0,
+    "cues": [
+      {
+        "frame": 1,
+        "kind": "sweep",
+        "durationSeconds": 0.47,
+        "gain": 0.12,
+        "pan": -0.58,
+        "cue": "Conveyor opening pass",
+        "decodedFirst100msPeakDbfs": -21.7
+      },
+      {
+        "frame": 25,
+        "kind": "thud",
+        "durationSeconds": 0.25,
+        "gain": 0.24,
+        "pan": -0.1,
+        "cue": "Pullback brakes into readable STOP",
+        "decodedFirst100msPeakDbfs": -11.39
+      },
+      {
+        "frame": 40,
+        "kind": "tick",
+        "durationSeconds": 0.09,
+        "gain": 0.17,
+        "pan": 0.2,
+        "cue": "Baseline takes over",
+        "decodedFirst100msPeakDbfs": -14.4
+      },
+      {
+        "frame": 49,
+        "kind": "sweep",
+        "durationSeconds": 0.62,
+        "gain": 0.13,
+        "pan": 0.6,
+        "cue": "TRANSLATING arcs left",
+        "decodedFirst100msPeakDbfs": -24.37
+      },
+      {
+        "frame": 70,
+        "kind": "tick",
+        "durationSeconds": 0.115,
+        "gain": 0.22,
+        "pan": -0.27,
+        "cue": "Rotating display settles",
+        "decodedFirst100msPeakDbfs": -12.26
+      },
+      {
+        "frame": 78,
+        "kind": "thud",
+        "durationSeconds": 0.22,
+        "gain": 0.18,
+        "pan": 0.1,
+        "cue": "Rule snaps upward and field expands",
+        "decodedFirst100msPeakDbfs": -14.28
+      },
+      {
+        "frame": 89,
+        "kind": "tick",
+        "durationSeconds": 0.1,
+        "gain": 0.18,
+        "pan": -0.32,
+        "cue": "First WORD enters",
+        "decodedFirst100msPeakDbfs": -14.03
+      },
+      {
+        "frame": 96,
+        "kind": "tick",
+        "durationSeconds": 0.08,
+        "gain": 0.14,
+        "pan": 0.24,
+        "cue": "BY enters",
+        "decodedFirst100msPeakDbfs": -17.12
+      },
+      {
+        "frame": 103,
+        "kind": "tick",
+        "durationSeconds": 0.12,
+        "gain": 0.2,
+        "pan": 0.51,
+        "cue": "Second WORD enters",
+        "decodedFirst100msPeakDbfs": -11.95
+      },
+      {
+        "frame": 135,
+        "kind": "suction",
+        "durationSeconds": 1.1,
+        "gain": 0.13,
+        "pan": -0.24,
+        "cue": "Split and glyph aperture draw inward",
+        "decodedFirst100msPeakDbfs": -63.86
+      },
+      {
+        "frame": 171,
+        "kind": "thud",
+        "durationSeconds": 0.24,
+        "gain": 0.24,
+        "pan": 0.05,
+        "cue": "Aperture clears into the card",
+        "decodedFirst100msPeakDbfs": -11.98
+      },
+      {
+        "frame": 184,
+        "kind": "tick",
+        "durationSeconds": 0.11,
+        "gain": 0.18,
+        "pan": -0.17,
+        "cue": "First grouped line arrives",
+        "decodedFirst100msPeakDbfs": -12.46
+      },
+      {
+        "frame": 192,
+        "kind": "tick",
+        "durationSeconds": 0.13,
+        "gain": 0.19,
+        "pan": 0.22,
+        "cue": "Second card row arrives",
+        "decodedFirst100msPeakDbfs": -13.61
+      },
+      {
+        "frame": 205,
+        "kind": "sweep",
+        "durationSeconds": 0.46,
+        "gain": 0.13,
+        "pan": 0.44,
+        "cue": "Card becomes the outgoing moving plane",
+        "decodedFirst100msPeakDbfs": -20.76
+      },
+      {
+        "frame": 214,
+        "kind": "thud",
+        "durationSeconds": 0.26,
+        "gain": 0.25,
+        "pan": 0.0,
+        "cue": "Final lockup emerges",
+        "decodedFirst100msPeakDbfs": -11.9
+      },
+      {
+        "frame": 248,
+        "kind": "suction",
+        "durationSeconds": 0.27,
+        "gain": 0.1,
+        "pan": -0.18,
+        "cue": "Final scale accelerates",
+        "decodedFirst100msPeakDbfs": -38.9
+      },
+      {
+        "frame": 256,
+        "kind": "tick",
+        "durationSeconds": 0.18,
+        "gain": 0.21,
+        "pan": 0.15,
+        "cue": "Overshoot reverses into close",
+        "decodedFirst100msPeakDbfs": -12.87
+      }
+    ]
+  }
+}

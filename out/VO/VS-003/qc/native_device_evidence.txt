@@ -1,0 +1,32 @@
+2026-12-18 13:43:49,227 INFO [omnivoice.gguf] [omnivoice-gguf] [CLI] Seed: 4187
+[Load] LM backend: Vulkan1 (CPU threads: 10)
+[GGUF] C:\Github\VoiceStudio\environment\models\models--Serveurperso--OmniVoice-GGUF\snapshots\361609388ae572a820d085185bbbe2a2aac4b30e\omnivoice-base-Q8_0.gguf: 312 tensors, data at offset 5339136
+[PipelineCodec] Loaded codec: sr=24000 hop=960 backend=Vulkan1
+2026-12-18 13:43:54,900 INFO [omnivoice.gguf] [omnivoice-gguf] [CLI] Seed: 4187
+[Load] LM backend: Vulkan1 (CPU threads: 10)
+[GGUF] C:\Github\VoiceStudio\environment\models\models--Serveurperso--OmniVoice-GGUF\snapshots\361609388ae572a820d085185bbbe2a2aac4b30e\omnivoice-base-Q8_0.gguf: 312 tensors, data at offset 5339136
+[PipelineCodec] Loaded codec: sr=24000 hop=960 backend=Vulkan1
+2026-12-18 13:44:00,735 INFO [omnivoice.gguf] [omnivoice-gguf] [CLI] Seed: 4187
+[Load] LM backend: Vulkan1 (CPU threads: 10)
+[GGUF] C:\Github\VoiceStudio\environment\models\models--Serveurperso--OmniVoice-GGUF\snapshots\361609388ae572a820d085185bbbe2a2aac4b30e\omnivoice-base-Q8_0.gguf: 312 tensors, data at offset 5339136
+[PipelineCodec] Loaded codec: sr=24000 hop=960 backend=Vulkan1
+2026-12-18 13:44:40,777 INFO [omnivoice.gguf] [omnivoice-gguf] [CLI] Seed: 4187
+[Load] LM backend: Vulkan1 (CPU threads: 10)
+[GGUF] C:\Github\VoiceStudio\environment\models\models--Serveurperso--OmniVoice-GGUF\snapshots\361609388ae572a820d085185bbbe2a2aac4b30e\omnivoice-base-Q8_0.gguf: 312 tensors, data at offset 5339136
+[PipelineCodec] Loaded codec: sr=24000 hop=960 backend=Vulkan1
+2026-12-18 13:46:09,966 INFO [omnivoice.gguf] [omnivoice-gguf] [CLI] Seed: 4187
+[Load] LM backend: Vulkan1 (CPU threads: 10)
+[GGUF] C:\Github\VoiceStudio\environment\models\models--Serveurperso--OmniVoice-GGUF\snapshots\361609388ae572a820d085185bbbe2a2aac4b30e\omnivoice-base-Q8_0.gguf: 312 tensors, data at offset 5339136
+[PipelineCodec] Loaded codec: sr=24000 hop=960 backend=Vulkan1
+2026-12-18 13:46:37,281 INFO [omnivoice.gguf] [omnivoice-gguf] [CLI] Seed: 4187
+[Load] LM backend: Vulkan1 (CPU threads: 10)
+[GGUF] C:\Github\VoiceStudio\environment\models\models--Serveurperso--OmniVoice-GGUF\snapshots\361609388ae572a820d085185bbbe2a2aac4b30e\omnivoice-base-Q8_0.gguf: 312 tensors, data at offset 5339136
+[PipelineCodec] Loaded codec: sr=24000 hop=960 backend=Vulkan1
+2026-12-18 13:46:47,681 INFO [omnivoice.gguf] [omnivoice-gguf] [CLI] Seed: 4187
+[Load] LM backend: Vulkan1 (CPU threads: 10)
+[GGUF] C:\Github\VoiceStudio\environment\models\models--Serveurperso--OmniVoice-GGUF\snapshots\361609388ae572a820d085185bbbe2a2aac4b30e\omnivoice-base-Q8_0.gguf: 312 tensors, data at offset 5339136
+[PipelineCodec] Loaded codec: sr=24000 hop=960 backend=Vulkan1
+2026-12-18 13:55:24,755 INFO [omnivoice.gguf] [omnivoice-gguf] [CLI] Seed: 4187
+[Load] LM backend: Vulkan1 (CPU threads: 10)
+[GGUF] C:\Github\VoiceStudio\environment\models\models--Serveurperso--OmniVoice-GGUF\snapshots\361609388ae572a820d085185bbbe2a2aac4b30e\omnivoice-base-Q8_0.gguf: 312 tensors, data at offset 5339136
+[PipelineCodec] Loaded codec: sr=24000 hop=960 backend=Vulkan1

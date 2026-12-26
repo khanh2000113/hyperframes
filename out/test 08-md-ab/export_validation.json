@@ -1,0 +1,138 @@
+{
+  "A": {
+    "path": "C:\\Github\\hyperframes\\out\\test 08-md-ab\\test_08_md_ab_A_baseline.mp4",
+    "bytes": 4158526,
+    "frames": 179,
+    "fps": "30/1",
+    "width": 1080,
+    "height": 1920,
+    "durationSeconds": 5.966667,
+    "codec": "h264",
+    "x264Crf": null,
+    "blankFrames": [],
+    "audio": [
+      {
+        "codec": "aac",
+        "profile": "LC",
+        "rate": "48000",
+        "channels": 2,
+        "durationSeconds": 5.966667,
+        "peakDbtp": -19.826009825671232,
+        "overSampledClips": 0
+      }
+    ]
+  },
+  "B": {
+    "path": "C:\\Github\\hyperframes\\out\\test 08-md-ab\\test_08_md_ab_B_motion_design.mp4",
+    "bytes": 1190126,
+    "frames": 179,
+    "fps": "30/1",
+    "width": 1080,
+    "height": 1920,
+    "durationSeconds": 5.966667,
+    "codec": "h264",
+    "x264Crf": 18.0,
+    "blankFrames": [],
+    "audio": [
+      {
+        "codec": "aac",
+        "profile": "LC",
+        "rate": "48000",
+        "channels": 2,
+        "durationSeconds": 5.966667,
+        "peakDbtp": -21.358190695476086,
+        "overSampledClips": 0
+      }
+    ]
+  },
+  "baselineMasterSha256": "3d36c7a52f60fe3bea95063712919d03c47edaf94bf3712d4a2ffede5223dca7",
+  "baselineDecodedPictureExact": true,
+  "encodedCueMatches": [
+    {
+      "event": "step-3",
+      "sourceFrame": 215,
+      "lagSamples": 0,
+      "correlation": 0.99856
+    },
+    {
+      "event": "jacket-fold",
+      "sourceFrame": 235,
+      "lagSamples": 0,
+      "correlation": 0.99758
+    },
+    {
+      "event": "step-5",
+      "sourceFrame": 241,
+      "lagSamples": 0,
+      "correlation": 0.99787
+    },
+    {
+      "event": "jacket-ready",
+      "sourceFrame": 272,
+      "lagSamples": 0,
+      "correlation": 0.99672
+    },
+    {
+      "event": "grip",
+      "sourceFrame": 290,
+      "lagSamples": 0,
+      "correlation": 0.99567
+    },
+    {
+      "event": "cloth-pickup",
+      "sourceFrame": 297,
+      "lagSamples": 0,
+      "correlation": 0.98072
+    },
+    {
+      "event": "jacket-on",
+      "sourceFrame": 326,
+      "lagSamples": 0,
+      "correlation": 0.99663
+    },
+    {
+      "event": "step-6",
+      "sourceFrame": 351,
+      "lagSamples": 0,
+      "correlation": 0.99832
+    },
+    {
+      "event": "step-8",
+      "sourceFrame": 377,
+      "lagSamples": 0,
+      "correlation": 0.99837
+    }
+  ],
+  "sideBySide": {
+    "path": "C:\\Github\\hyperframes\\out\\test 08-md-ab\\test_08_md_ab_side_by_side.mp4",
+    "bytes": 1435768,
+    "frames": 179,
+    "fps": "30/1",
+    "width": 2160,
+    "height": 1920,
+    "durationSeconds": 5.966667,
+    "codec": "h264",
+    "x264Crf": 18.0,
+    "blankFrames": [],
+    "audio": [
+      {
+        "codec": "aac",
+        "profile": "LC",
+        "rate": "48000",
+        "channels": 2,
+        "durationSeconds": 5.966667,
+        "peakDbtp": -21.358190695476086,
+        "overSampledClips": 0
+      },
+      {
+        "codec": "aac",
+        "profile": "LC",
+        "rate": "48000",
+        "channels": 2,
+        "durationSeconds": 5.966667,
+        "peakDbtp": -19.826009825671232,
+        "overSampledClips": 0
+      }
+    ]
+  }
+}

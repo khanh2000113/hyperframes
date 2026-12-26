@@ -1,0 +1,2190 @@
+{
+  "metrics": {
+    "comparison": [
+      {
+        "name": "run",
+        "baseline": {
+          "meanKneeAngle": 112.18186256497064,
+          "meanPelvisY": 635.4358325236319,
+          "minimumKneeAngle": 51.282155550916066,
+          "maximumKneeAngle": 166.4152790466461
+        },
+        "revision": {
+          "meanKneeAngle": 131.1561130842354,
+          "meanPelvisY": 632.0045906081789,
+          "minimumKneeAngle": 74.51765449839141,
+          "maximumKneeAngle": 166.41527904664733
+        }
+      },
+      {
+        "name": "carry",
+        "baseline": {
+          "meanKneeAngle": 104.82061714844058,
+          "meanPelvisY": 638.0076142194218,
+          "minimumKneeAngle": 49.49092737837409,
+          "maximumKneeAngle": 166.28859842340106
+        },
+        "revision": {
+          "meanKneeAngle": 126.81519261692462,
+          "meanPelvisY": 632.6316982767422,
+          "minimumKneeAngle": 71.9110695856657,
+          "maximumKneeAngle": 166.28859842340114
+        }
+      },
+      {
+        "name": "chair-approach",
+        "baseline": {
+          "meanKneeAngle": 104.4895414993402,
+          "meanPelvisY": 636.4226097138753,
+          "minimumKneeAngle": 58.754313607701285,
+          "maximumKneeAngle": 132.03417852332186
+        },
+        "revision": {
+          "meanKneeAngle": 127.76281904419378,
+          "meanPelvisY": 631.1185619491368,
+          "minimumKneeAngle": 76.24221887961161,
+          "maximumKneeAngle": 166.4152790466469
+        }
+      }
+    ],
+    "sampledFrames": 360,
+    "scale": 0.5015,
+    "maxHandError": 0,
+    "maxPlantError": 0,
+    "maxSeatError": 1.6077746776921858e-13,
+    "stationarySupportCount": 21,
+    "maxRootStep": 7.276744225809322,
+    "maxCameraStep": 2.853832197840034,
+    "parcelSplitAreaError": 2.9103830456733704e-11,
+    "shapeAreaError": 7.275957614183426e-11,
+    "lockedHandFrames": [
+      77,
+      227
+    ],
+    "groundedBeforeRelease": [
+      219,
+      227
+    ],
+    "seatContact": [
+      339,
+      359
+    ],
+    "scriptedObjectIdentity": "parcel",
+    "seekRepeatHashesIdentical": true,
+    "alternateComposer": "Three-frame 24 fps input with a different action list and no objects"
+  },
+  "handoffs": [
+    {
+      "from": "run",
+      "to": "brake",
+      "check": {
+        "frame": 37,
+        "positionDelta": 0,
+        "velocityDelta": 0.46116854534265966,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          192,
+          693.162
+        ],
+        "contacts": [
+          {
+            "id": "run3",
+            "endpoint": "leftFoot",
+            "target": [
+              184,
+              687.994
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          192,
+          693.162
+        ],
+        "contacts": [
+          {
+            "id": "run3",
+            "endpoint": "leftFoot",
+            "target": [
+              184,
+              687.994
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "from": "brake",
+      "to": "reach",
+      "check": {
+        "frame": 65,
+        "positionDelta": 0,
+        "velocityDelta": 0.3852310030413271,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          220,
+          692.162
+        ],
+        "contacts": [
+          {
+            "id": "brace-back",
+            "endpoint": "leftFoot",
+            "target": [
+              201,
+              687.994
+            ]
+          },
+          {
+            "id": "brace-foot",
+            "endpoint": "rightFoot",
+            "target": [
+              238,
+              687.994
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          220,
+          692.162
+        ],
+        "contacts": [
+          {
+            "id": "brace-back",
+            "endpoint": "leftFoot",
+            "target": [
+              201,
+              687.994
+            ]
+          },
+          {
+            "id": "brace-foot",
+            "endpoint": "rightFoot",
+            "target": [
+              238,
+              687.994
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "from": "reach",
+      "to": "grip",
+      "check": {
+        "frame": 77,
+        "positionDelta": 0,
+        "velocityDelta": 0.3897462277092245,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          220,
+          716.162
+        ],
+        "contacts": [
+          {
+            "id": "brace-back",
+            "endpoint": "leftFoot",
+            "target": [
+              201,
+              687.994
+            ]
+          },
+          {
+            "id": "brace-foot",
+            "endpoint": "rightFoot",
+            "target": [
+              238,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              265,
+              626
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              284,
+              637
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          220,
+          716.162
+        ],
+        "contacts": [
+          {
+            "id": "brace-back",
+            "endpoint": "leftFoot",
+            "target": [
+              201,
+              687.994
+            ]
+          },
+          {
+            "id": "brace-foot",
+            "endpoint": "rightFoot",
+            "target": [
+              238,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              265,
+              626
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              284,
+              637
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "from": "grip",
+      "to": "lift",
+      "check": {
+        "frame": 81,
+        "positionDelta": 0,
+        "velocityDelta": 0.04279835390957487,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          220,
+          717.4898463648834
+        ],
+        "contacts": [
+          {
+            "id": "brace-back",
+            "endpoint": "leftFoot",
+            "target": [
+              201,
+              687.994
+            ]
+          },
+          {
+            "id": "brace-foot",
+            "endpoint": "rightFoot",
+            "target": [
+              238,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              265,
+              626
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              284,
+              637
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          220,
+          717.4898463648834
+        ],
+        "contacts": [
+          {
+            "id": "brace-back",
+            "endpoint": "leftFoot",
+            "target": [
+              201,
+              687.994
+            ]
+          },
+          {
+            "id": "brace-foot",
+            "endpoint": "rightFoot",
+            "target": [
+              238,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              265,
+              626
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              284,
+              637
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "from": "lift",
+      "to": "carry",
+      "check": {
+        "frame": 111,
+        "positionDelta": 0,
+        "velocityDelta": 0.15039513662347492,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          231,
+          686.8326703215492
+        ],
+        "contacts": [
+          {
+            "id": "brace-foot",
+            "endpoint": "rightFoot",
+            "target": [
+              238,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              266,
+              563
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              285,
+              574
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          231,
+          686.8326703215492
+        ],
+        "contacts": [
+          {
+            "id": "brace-foot",
+            "endpoint": "rightFoot",
+            "target": [
+              238,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              266,
+              563
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              285,
+              574
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "from": "carry",
+      "to": "lower",
+      "check": {
+        "frame": 184,
+        "positionDelta": 0,
+        "velocityDelta": 0.07670184562695882,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          460.3497892835641,
+          689.040748902749
+        ],
+        "contacts": [
+          {
+            "id": "carry-step-5",
+            "endpoint": "rightFoot",
+            "target": [
+              463,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              495.3497892835641,
+              563
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              514.3497892835642,
+              574
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          460.3497892835641,
+          689.040748902749
+        ],
+        "contacts": [
+          {
+            "id": "carry-step-5",
+            "endpoint": "rightFoot",
+            "target": [
+              463,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              495.3497892835641,
+              563
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              514.3497892835642,
+              574
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "from": "lower",
+      "to": "release",
+      "check": {
+        "frame": 227,
+        "positionDelta": 0,
+        "velocityDelta": 0.2509104632914614,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          490,
+          716.162
+        ],
+        "contacts": [
+          {
+            "id": "carry-step-6",
+            "endpoint": "leftFoot",
+            "target": [
+              487,
+              687.994
+            ]
+          },
+          {
+            "id": "carry-step-7",
+            "endpoint": "rightFoot",
+            "target": [
+              515,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              535,
+              626
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              554,
+              637
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          490,
+          716.162
+        ],
+        "contacts": [
+          {
+            "id": "carry-step-6",
+            "endpoint": "leftFoot",
+            "target": [
+              487,
+              687.994
+            ]
+          },
+          {
+            "id": "carry-step-7",
+            "endpoint": "rightFoot",
+            "target": [
+              515,
+              687.994
+            ]
+          },
+          {
+            "id": "parcel-0",
+            "endpoint": "leftHand",
+            "target": [
+              535,
+              626
+            ]
+          },
+          {
+            "id": "parcel-1",
+            "endpoint": "rightHand",
+            "target": [
+              554,
+              637
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "from": "release",
+      "to": "walk-beside-chair",
+      "check": {
+        "frame": 234,
+        "positionDelta": 0,
+        "velocityDelta": 0.1777814254997765,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          490,
+          706.8711698792304
+        ],
+        "contacts": [
+          {
+            "id": "carry-step-6",
+            "endpoint": "leftFoot",
+            "target": [
+              487,
+              687.994
+            ]
+          },
+          {
+            "id": "carry-step-7",
+            "endpoint": "rightFoot",
+            "target": [
+              515,
+              687.994
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          490,
+          706.8711698792304
+        ],
+        "contacts": [
+          {
+            "id": "carry-step-6",
+            "endpoint": "leftFoot",
+            "target": [
+              487,
+              687.994
+            ]
+          },
+          {
+            "id": "carry-step-7",
+            "endpoint": "rightFoot",
+            "target": [
+              515,
+              687.994
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "from": "walk-beside-chair",
+      "to": "sit",
+      "check": {
+        "frame": 315,
+        "positionDelta": 0,
+        "velocityDelta": 0.20248953761869892,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          621,
+          684.162
+        ],
+        "contacts": [
+          {
+            "id": "seat-step-4",
+            "endpoint": "leftFoot",
+            "target": [
+              627,
+              687.994
+            ]
+          },
+          {
+            "id": "seat-step-5",
+            "endpoint": "rightFoot",
+            "target": [
+              640,
+              687.994
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          621,
+          684.162
+        ],
+        "contacts": [
+          {
+            "id": "seat-step-4",
+            "endpoint": "leftFoot",
+            "target": [
+              627,
+              687.994
+            ]
+          },
+          {
+            "id": "seat-step-5",
+            "endpoint": "rightFoot",
+            "target": [
+              640,
+              687.994
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "from": "sit",
+      "to": "seated",
+      "check": {
+        "frame": 339,
+        "positionDelta": 0,
+        "velocityDelta": 0.17320373211140644,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      },
+      "input": {
+        "root": [
+          594,
+          705.162
+        ],
+        "contacts": [
+          {
+            "id": "seat-step-4",
+            "endpoint": "leftFoot",
+            "target": [
+              627,
+              687.994
+            ]
+          },
+          {
+            "id": "seat-step-5",
+            "endpoint": "rightFoot",
+            "target": [
+              640,
+              687.994
+            ]
+          },
+          {
+            "id": "chair-seat",
+            "endpoint": "pelvis",
+            "target": [
+              594,
+              651
+            ]
+          }
+        ]
+      },
+      "output": {
+        "root": [
+          594,
+          705.162
+        ],
+        "contacts": [
+          {
+            "id": "seat-step-4",
+            "endpoint": "leftFoot",
+            "target": [
+              627,
+              687.994
+            ]
+          },
+          {
+            "id": "seat-step-5",
+            "endpoint": "rightFoot",
+            "target": [
+              640,
+              687.994
+            ]
+          },
+          {
+            "id": "chair-seat",
+            "endpoint": "pelvis",
+            "target": [
+              594,
+              651
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "samples": [
+    {
+      "f": 12,
+      "camera": {
+        "center": [
+          270.1771886802172,
+          460.38685282140773
+        ],
+        "scale": 1.04272759228717
+      },
+      "root": [
+        90.25966528316258,
+        687.4840193092722
+      ],
+      "pelvis": [
+        90.25966528316258,
+        633.3220193092722
+      ],
+      "head": [
+        113.76219633263389,
+        537.4297013377999
+      ],
+      "velocity": [
+        3.7702021739098512,
+        -1.8202486894958838
+      ],
+      "action": "run",
+      "box": {
+        "id": "parcel",
+        "position": [
+          262,
+          690
+        ],
+        "orientation": 0,
+        "phase": "forming",
+        "assemblyProgress": 0,
+        "transformProgress": 0,
+        "activated": false,
+        "anchors": {},
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "run1",
+          "endpoint": "leftFoot",
+          "target": [
+            110,
+            687.994
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 53,
+      "camera": {
+        "center": [
+          300,
+          473.7909324938529
+        ],
+        "scale": 1.165326011465546
+      },
+      "root": [
+        214.8567435359888,
+        689.162
+      ],
+      "pelvis": [
+        214.8567435359888,
+        635
+      ],
+      "head": [
+        220.8243734451448,
+        536.3890196441675
+      ],
+      "velocity": [
+        0.7562375443228007,
+        -0.044921875
+      ],
+      "action": "brake",
+      "box": {
+        "id": "parcel",
+        "position": [
+          262,
+          690
+        ],
+        "orientation": 0,
+        "phase": "forming",
+        "assemblyProgress": 0,
+        "transformProgress": 0,
+        "activated": false,
+        "anchors": {},
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "brace-back",
+          "endpoint": "leftFoot",
+          "target": [
+            201,
+            687.994
+          ]
+        },
+        {
+          "id": "brace-foot",
+          "endpoint": "rightFoot",
+          "target": [
+            238,
+            687.994
+          ]
+        }
+      ],
+      "events": [
+        "box-handle"
+      ]
+    },
+    {
+      "f": 77,
+      "camera": {
+        "center": [
+          304.33860884746554,
+          481.56797394678495
+        ],
+        "scale": 1.296518594743412
+      },
+      "root": [
+        220,
+        716.162
+      ],
+      "pelvis": [
+        220,
+        662
+      ],
+      "head": [
+        270.6403632716227,
+        577.5525125840087
+      ],
+      "velocity": [
+        0,
+        0.7743827160494448
+      ],
+      "action": "grip",
+      "box": {
+        "id": "parcel",
+        "position": [
+          262,
+          690
+        ],
+        "orientation": 0,
+        "phase": "box-ready",
+        "assemblyProgress": 1,
+        "transformProgress": 0,
+        "activated": true,
+        "anchors": {
+          "near": [
+            265,
+            626
+          ],
+          "far": [
+            284,
+            637
+          ],
+          "bottom": [
+            262,
+            690
+          ]
+        },
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "brace-back",
+          "endpoint": "leftFoot",
+          "target": [
+            201,
+            687.994
+          ]
+        },
+        {
+          "id": "brace-foot",
+          "endpoint": "rightFoot",
+          "target": [
+            238,
+            687.994
+          ]
+        },
+        {
+          "id": "parcel-0",
+          "endpoint": "leftHand",
+          "target": [
+            265,
+            626
+          ]
+        },
+        {
+          "id": "parcel-1",
+          "endpoint": "rightHand",
+          "target": [
+            284,
+            637
+          ]
+        }
+      ],
+      "events": [
+        "grip"
+      ]
+    },
+    {
+      "f": 96,
+      "camera": {
+        "center": [
+          309.67489813251564,
+          470.78340740740737
+        ],
+        "scale": 1.288272177977418
+      },
+      "root": [
+        220,
+        705.0665685161387
+      ],
+      "pelvis": [
+        220,
+        650.9045685161386
+      ],
+      "head": [
+        266.8136642669066,
+        564.2176688233108
+      ],
+      "velocity": [
+        0,
+        -2.0365250675170046
+      ],
+      "action": "lift",
+      "box": {
+        "id": "parcel",
+        "position": [
+          257,
+          658.5
+        ],
+        "orientation": 0,
+        "phase": "in-hand",
+        "assemblyProgress": 1,
+        "transformProgress": 0,
+        "activated": true,
+        "anchors": {
+          "near": [
+            260,
+            594.5
+          ],
+          "far": [
+            279,
+            605.5
+          ],
+          "bottom": [
+            257,
+            658.5
+          ]
+        },
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "brace-back",
+          "endpoint": "leftFoot",
+          "target": [
+            201,
+            687.994
+          ]
+        },
+        {
+          "id": "brace-foot",
+          "endpoint": "rightFoot",
+          "target": [
+            238,
+            687.994
+          ]
+        },
+        {
+          "id": "parcel-0",
+          "endpoint": "leftHand",
+          "target": [
+            260,
+            594.5
+          ]
+        },
+        {
+          "id": "parcel-1",
+          "endpoint": "rightHand",
+          "target": [
+            279,
+            605.5
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 120,
+      "camera": {
+        "center": [
+          333.7327087420851,
+          454.35894495412845
+        ],
+        "scale": 1.2358875689509112
+      },
+      "root": [
+        253,
+        686.2284816602316
+      ],
+      "pelvis": [
+        253,
+        632.0664816602316
+      ],
+      "head": [
+        289.83336824228627,
+        540.5715967602162
+      ],
+      "velocity": [
+        2.733103004221391,
+        -0.0368774885376979
+      ],
+      "action": "carry",
+      "box": {
+        "id": "parcel",
+        "position": [
+          285,
+          625.6556705869851
+        ],
+        "orientation": 0,
+        "phase": "in-hand",
+        "assemblyProgress": 1,
+        "transformProgress": 0,
+        "activated": true,
+        "anchors": {
+          "near": [
+            288,
+            561.6556705869851
+          ],
+          "far": [
+            307,
+            572.6556705869851
+          ],
+          "bottom": [
+            285,
+            625.6556705869851
+          ]
+        },
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "carry-step-0",
+          "endpoint": "leftFoot",
+          "target": [
+            267,
+            687.994
+          ]
+        },
+        {
+          "id": "brace-foot",
+          "endpoint": "rightFoot",
+          "target": [
+            238,
+            687.994
+          ]
+        },
+        {
+          "id": "parcel-0",
+          "endpoint": "leftHand",
+          "target": [
+            288,
+            561.6556705869851
+          ]
+        },
+        {
+          "id": "parcel-1",
+          "endpoint": "rightHand",
+          "target": [
+            307,
+            572.6556705869851
+          ]
+        }
+      ],
+      "events": [
+        "carry-step-0"
+      ]
+    },
+    {
+      "f": 150,
+      "camera": {
+        "center": [
+          404.72906988915804,
+          461.4195208227459
+        ],
+        "scale": 1.18
+      },
+      "root": [
+        349.4367283950617,
+        686.413699888662
+      ],
+      "pelvis": [
+        349.4367283950617,
+        632.251699888662
+      ],
+      "head": [
+        387.261856825588,
+        541.1726514075228
+      ],
+      "velocity": [
+        3.4251614654777995,
+        0.018610985899385923
+      ],
+      "action": "carry",
+      "box": {
+        "id": "parcel",
+        "position": [
+          381.4367283950617,
+          628.626345596729
+        ],
+        "orientation": 0,
+        "phase": "in-hand",
+        "assemblyProgress": 1,
+        "transformProgress": 0,
+        "activated": true,
+        "anchors": {
+          "near": [
+            384.4367283950617,
+            564.626345596729
+          ],
+          "far": [
+            403.4367283950617,
+            575.626345596729
+          ],
+          "bottom": [
+            381.4367283950617,
+            628.626345596729
+          ]
+        },
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "carry-step-2",
+          "endpoint": "leftFoot",
+          "target": [
+            345,
+            687.994
+          ]
+        },
+        {
+          "id": "parcel-0",
+          "endpoint": "leftHand",
+          "target": [
+            384.4367283950617,
+            564.626345596729
+          ]
+        },
+        {
+          "id": "parcel-1",
+          "endpoint": "rightHand",
+          "target": [
+            403.4367283950617,
+            575.626345596729
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 186,
+      "camera": {
+        "center": [
+          501.60798500498737,
+          481.95895918003447
+        ],
+        "scale": 1.2073789583783916
+      },
+      "root": [
+        465.1641330523781,
+        689.9941995841996
+      ],
+      "pelvis": [
+        465.1641330523781,
+        635.8321995841995
+      ],
+      "head": [
+        502.04594028130805,
+        544.3573232884305
+      ],
+      "velocity": [
+        2.367013470800714,
+        0.49094386694389414
+      ],
+      "action": "lower",
+      "box": {
+        "id": "parcel",
+        "position": [
+          497.18122916709217,
+          627.1077055226989
+        ],
+        "orientation": 0,
+        "phase": "in-hand",
+        "assemblyProgress": 1,
+        "transformProgress": 0,
+        "activated": true,
+        "anchors": {
+          "near": [
+            500.18122916709217,
+            563.1077055226989
+          ],
+          "far": [
+            519.1812291670922,
+            574.1077055226989
+          ],
+          "bottom": [
+            497.18122916709217,
+            627.1077055226989
+          ]
+        },
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "carry-step-5",
+          "endpoint": "rightFoot",
+          "target": [
+            463,
+            687.994
+          ]
+        },
+        {
+          "id": "parcel-0",
+          "endpoint": "leftHand",
+          "target": [
+            500.18122916709217,
+            563.1077055226989
+          ]
+        },
+        {
+          "id": "parcel-1",
+          "endpoint": "rightHand",
+          "target": [
+            519.1812291670922,
+            574.1077055226989
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 208,
+      "camera": {
+        "center": [
+          547.4540146636089,
+          494.0963874771969
+        ],
+        "scale": 1.2760070259889589
+      },
+      "root": [
+        490,
+        703.7810520618618
+      ],
+      "pelvis": [
+        490,
+        649.6190520618618
+      ],
+      "head": [
+        538.3611163509646,
+        563.8093196435307
+      ],
+      "velocity": [
+        0,
+        0.812520197902245
+      ],
+      "action": "lower",
+      "box": {
+        "id": "parcel",
+        "position": [
+          530.1751354078658,
+          678.5033530695544
+        ],
+        "orientation": 0,
+        "phase": "in-hand",
+        "assemblyProgress": 1,
+        "transformProgress": 0,
+        "activated": true,
+        "anchors": {
+          "near": [
+            533.1751354078658,
+            614.5033530695544
+          ],
+          "far": [
+            552.1751354078658,
+            625.5033530695544
+          ],
+          "bottom": [
+            530.1751354078658,
+            678.5033530695544
+          ]
+        },
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "carry-step-6",
+          "endpoint": "leftFoot",
+          "target": [
+            487,
+            687.994
+          ]
+        },
+        {
+          "id": "carry-step-7",
+          "endpoint": "rightFoot",
+          "target": [
+            515,
+            687.994
+          ]
+        },
+        {
+          "id": "parcel-0",
+          "endpoint": "leftHand",
+          "target": [
+            533.1751354078658,
+            614.5033530695544
+          ]
+        },
+        {
+          "id": "parcel-1",
+          "endpoint": "rightHand",
+          "target": [
+            552.1751354078658,
+            625.5033530695544
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 220,
+      "camera": {
+        "center": [
+          571.6196474732188,
+          496.85420200033906
+        ],
+        "scale": 1.2995387799351659
+      },
+      "root": [
+        490,
+        716.162
+      ],
+      "pelvis": [
+        490,
+        662
+      ],
+      "head": [
+        541.8055980785259,
+        578.2824675736001
+      ],
+      "velocity": [
+        0,
+        0
+      ],
+      "action": "lower",
+      "box": {
+        "id": "parcel",
+        "position": [
+          532,
+          690
+        ],
+        "orientation": 0,
+        "phase": "grounded",
+        "assemblyProgress": 1,
+        "transformProgress": 0,
+        "activated": true,
+        "anchors": {
+          "near": [
+            535,
+            626
+          ],
+          "far": [
+            554,
+            637
+          ],
+          "bottom": [
+            532,
+            690
+          ]
+        },
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "carry-step-6",
+          "endpoint": "leftFoot",
+          "target": [
+            487,
+            687.994
+          ]
+        },
+        {
+          "id": "carry-step-7",
+          "endpoint": "rightFoot",
+          "target": [
+            515,
+            687.994
+          ]
+        },
+        {
+          "id": "parcel-0",
+          "endpoint": "leftHand",
+          "target": [
+            535,
+            626
+          ]
+        },
+        {
+          "id": "parcel-1",
+          "endpoint": "rightHand",
+          "target": [
+            554,
+            637
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 227,
+      "camera": {
+        "center": [
+          574.7926635771544,
+          489.5985516284763
+        ],
+        "scale": 1.2759342021002662
+      },
+      "root": [
+        490,
+        716.162
+      ],
+      "pelvis": [
+        490,
+        662
+      ],
+      "head": [
+        535.2070700751211,
+        574.4417354308779
+      ],
+      "velocity": [
+        0,
+        0
+      ],
+      "action": "release",
+      "box": {
+        "id": "parcel",
+        "position": [
+          532,
+          690
+        ],
+        "orientation": 0,
+        "phase": "grounded",
+        "assemblyProgress": 1,
+        "transformProgress": 0,
+        "activated": true,
+        "anchors": {
+          "near": [
+            535,
+            626
+          ],
+          "far": [
+            554,
+            637
+          ],
+          "bottom": [
+            532,
+            690
+          ]
+        },
+        "parts": [
+          "body",
+          "lid",
+          "latch"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "carry-step-6",
+          "endpoint": "leftFoot",
+          "target": [
+            487,
+            687.994
+          ]
+        },
+        {
+          "id": "carry-step-7",
+          "endpoint": "rightFoot",
+          "target": [
+            515,
+            687.994
+          ]
+        },
+        {
+          "id": "parcel-0",
+          "endpoint": "leftHand",
+          "target": [
+            535,
+            626
+          ]
+        },
+        {
+          "id": "parcel-1",
+          "endpoint": "rightHand",
+          "target": [
+            554,
+            637
+          ]
+        }
+      ],
+      "events": [
+        "release"
+      ]
+    },
+    {
+      "f": 244,
+      "camera": {
+        "center": [
+          580.0308055820888,
+          469.86588172771394
+        ],
+        "scale": 1.1916474525963736
+      },
+      "root": [
+        500,
+        690.6573296129113
+      ],
+      "pelvis": [
+        500,
+        636.4953296129113
+      ],
+      "head": [
+        510.96157027929,
+        538.3238252999257
+      ],
+      "velocity": [
+        1.4371428571428169,
+        -0.5046703870887086
+      ],
+      "action": "walk-beside-chair",
+      "box": {
+        "id": "parcel",
+        "position": [
+          532,
+          690
+        ],
+        "orientation": 0,
+        "phase": "reverse",
+        "assemblyProgress": 1,
+        "transformProgress": 0.450748940167578,
+        "activated": false,
+        "anchors": {},
+        "parts": [
+          "letter-0",
+          "letter-1",
+          "letter-2",
+          "letter-3",
+          "letter-4"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "carry-step-7",
+          "endpoint": "rightFoot",
+          "target": [
+            515,
+            687.994
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 257,
+      "camera": {
+        "center": [
+          592.4890485733911,
+          469.22238028028005
+        ],
+        "scale": 1.19
+      },
+      "root": [
+        529.252080027228,
+        685.4465588127096
+      ],
+      "pelvis": [
+        529.252080027228,
+        631.2845588127095
+      ],
+      "head": [
+        540.213650306518,
+        533.113054499724
+      ],
+      "velocity": [
+        1.7151626091271055,
+        -0.28255743187742155
+      ],
+      "action": "walk-beside-chair",
+      "box": {
+        "id": "parcel",
+        "position": [
+          532,
+          690
+        ],
+        "orientation": 0,
+        "phase": "chair-word",
+        "assemblyProgress": 1,
+        "transformProgress": 1,
+        "activated": false,
+        "anchors": {},
+        "parts": [
+          "letter-0",
+          "letter-1",
+          "letter-2",
+          "letter-3",
+          "letter-4"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "seat-step-0",
+          "endpoint": "leftFoot",
+          "target": [
+            532,
+            687.994
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 281,
+      "camera": {
+        "center": [
+          598.4143686502177,
+          476.8913043478261
+        ],
+        "scale": 1.2417703916068723
+      },
+      "root": [
+        576.1095902645975,
+        684.47840625
+      ],
+      "pelvis": [
+        576.1095902645975,
+        630.31640625
+      ],
+      "head": [
+        587.0274558973763,
+        532.1399198849371
+      ],
+      "velocity": [
+        2.034725912694057,
+        0.03465625000001182
+      ],
+      "action": "walk-beside-chair",
+      "box": {
+        "id": "parcel",
+        "position": [
+          532,
+          690
+        ],
+        "orientation": 0,
+        "phase": "chair-forming",
+        "assemblyProgress": 0.04876899719238281,
+        "transformProgress": 1,
+        "activated": false,
+        "anchors": {},
+        "parts": [
+          "back-and-rear-post",
+          "rear-leg",
+          "seat",
+          "front-leg",
+          "backrest"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "seat-step-2",
+          "endpoint": "leftFoot",
+          "target": [
+            587,
+            687.994
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 294,
+      "camera": {
+        "center": [
+          595.2615979395075,
+          493
+        ],
+        "scale": 1.29
+      },
+      "root": [
+        602.5604261801044,
+        684.946
+      ],
+      "pelvis": [
+        602.5604261801044,
+        630.784
+      ],
+      "head": [
+        607.9916361277413,
+        532.1413129541627
+      ],
+      "velocity": [
+        2.3268345249265394,
+        0.03221874999996999
+      ],
+      "action": "walk-beside-chair",
+      "box": {
+        "id": "parcel",
+        "position": [
+          532,
+          690
+        ],
+        "orientation": 0,
+        "phase": "chair-ready",
+        "assemblyProgress": 1,
+        "transformProgress": 1,
+        "activated": false,
+        "anchors": {
+          "seat": [
+            594,
+            654
+          ]
+        },
+        "parts": [
+          "back-and-rear-post",
+          "rear-leg",
+          "seat",
+          "front-leg",
+          "backrest"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "seat-step-3",
+          "endpoint": "rightFoot",
+          "target": [
+            614,
+            687.994
+          ]
+        }
+      ],
+      "events": [
+        "chair-ready"
+      ]
+    },
+    {
+      "f": 322,
+      "camera": {
+        "center": [
+          580.9279983901337,
+          517.2104680764279
+        ],
+        "scale": 1.238756855509267
+      },
+      "root": [
+        615.44921875,
+        688.4792743055557
+      ],
+      "pelvis": [
+        615.44921875,
+        634.3172743055557
+      ],
+      "head": [
+        628.3548719093695,
+        536.387830872272
+      ],
+      "velocity": [
+        -1.33203125,
+        1.0360243055556566
+      ],
+      "action": "sit",
+      "box": {
+        "id": "parcel",
+        "position": [
+          532,
+          690
+        ],
+        "orientation": 0,
+        "phase": "chair-ready",
+        "assemblyProgress": 1,
+        "transformProgress": 1,
+        "activated": false,
+        "anchors": {
+          "seat": [
+            594,
+            654
+          ]
+        },
+        "parts": [
+          "back-and-rear-post",
+          "rear-leg",
+          "seat",
+          "front-leg",
+          "backrest"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "seat-step-4",
+          "endpoint": "leftFoot",
+          "target": [
+            627,
+            687.994
+          ]
+        },
+        {
+          "id": "seat-step-5",
+          "endpoint": "rightFoot",
+          "target": [
+            640,
+            687.994
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 338,
+      "camera": {
+        "center": [
+          575.670803529315,
+          525.5796933911508
+        ],
+        "scale": 1.225
+      },
+      "root": [
+        594.13671875,
+        705.0556631944445
+      ],
+      "pelvis": [
+        594.13671875,
+        650.8936631944445
+      ],
+      "head": [
+        590.0512006589897,
+        552.1846024234537
+      ],
+      "velocity": [
+        -0.39453125,
+        0.30685763888891415
+      ],
+      "action": "sit",
+      "box": {
+        "id": "parcel",
+        "position": [
+          532,
+          690
+        ],
+        "orientation": 0,
+        "phase": "chair-ready",
+        "assemblyProgress": 1,
+        "transformProgress": 1,
+        "activated": false,
+        "anchors": {
+          "seat": [
+            594,
+            654
+          ]
+        },
+        "parts": [
+          "back-and-rear-post",
+          "rear-leg",
+          "seat",
+          "front-leg",
+          "backrest"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "seat-step-4",
+          "endpoint": "leftFoot",
+          "target": [
+            627,
+            687.994
+          ]
+        },
+        {
+          "id": "seat-step-5",
+          "endpoint": "rightFoot",
+          "target": [
+            640,
+            687.994
+          ]
+        }
+      ],
+      "events": []
+    },
+    {
+      "f": 355,
+      "camera": {
+        "center": [
+          573.1227070518827,
+          530.7656347950207
+        ],
+        "scale": 1.225
+      },
+      "root": [
+        594,
+        705.162
+      ],
+      "pelvis": [
+        594,
+        651
+      ],
+      "head": [
+        589.2937531012307,
+        552.3192176089204
+      ],
+      "velocity": [
+        0,
+        0
+      ],
+      "action": "seated",
+      "box": {
+        "id": "parcel",
+        "position": [
+          532,
+          690
+        ],
+        "orientation": 0,
+        "phase": "occupied",
+        "assemblyProgress": 1,
+        "transformProgress": 1,
+        "activated": true,
+        "anchors": {
+          "seat": [
+            594,
+            654
+          ]
+        },
+        "parts": [
+          "back-and-rear-post",
+          "rear-leg",
+          "seat",
+          "front-leg",
+          "backrest"
+        ]
+      },
+      "contacts": [
+        {
+          "id": "seat-step-4",
+          "endpoint": "leftFoot",
+          "target": [
+            627,
+            687.994
+          ]
+        },
+        {
+          "id": "seat-step-5",
+          "endpoint": "rightFoot",
+          "target": [
+            640,
+            687.994
+          ]
+        },
+        {
+          "id": "chair-seat",
+          "endpoint": "pelvis",
+          "target": [
+            594,
+            651
+          ]
+        }
+      ],
+      "events": []
+    }
+  ],
+  "seekHashes": [
+    {
+      "frame": 220,
+      "digest": "c0e2c83a0f4c2c32fba93c81ec9ca3d380b24357fd908935fb5072867ec7b5e3"
+    },
+    {
+      "frame": 77,
+      "digest": "52467d3e0b525f7fcbb60f5ec180554a49987c406166c346f0412ea5cf14b4f4"
+    },
+    {
+      "frame": 337,
+      "digest": "ea17b9bfd8325945fd6695b029f132020ad694e4cc04edabcddb686595cfaf4d"
+    },
+    {
+      "frame": 12,
+      "digest": "0caf03de59a6158c1c55302ecf42e35e8b9f9e5978355313aa270ac40bedcdc1"
+    },
+    {
+      "frame": 254,
+      "digest": "2a7e67b41f5f588987e226246c5258d0137107c9c49619c9d18ae87c2ff465b3"
+    },
+    {
+      "frame": 180,
+      "digest": "e7d4b40822ae51157649527fda86f7475dad383e5a7cd01ca290fffd7ecf1d68"
+    }
+  ]
+}

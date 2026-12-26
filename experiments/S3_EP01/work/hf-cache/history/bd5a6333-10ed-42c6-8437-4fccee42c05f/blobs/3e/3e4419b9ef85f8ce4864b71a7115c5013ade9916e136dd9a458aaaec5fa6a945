@@ -1,0 +1,74 @@
+{
+  "frames": 750,
+  "maxArmRatioError": 4.884981308350689e-15,
+  "contacts": {
+    "L-start": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "R-start": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "friend-L-out": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "friend-R-out": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "L-make-room": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "R-make-room": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "case-handle": {
+      "maxError": 1.1368683772161603e-13,
+      "frame": 222
+    },
+    "R-home": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "L-home": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "L-meet": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "friend-L-in": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "friend-R-in": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "R-meet": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "friend-L-meet": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "meet-palm": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "friend-palm": {
+      "maxError": 0,
+      "frame": 0
+    },
+    "friend-R-meet": {
+      "maxError": 0,
+      "frame": 0
+    }
+  }
+}

@@ -1,0 +1,667 @@
+{
+  "schemaVersion": 1,
+  "composition": "HybridTankerTest062",
+  "common": {
+    "durationSeconds": 8,
+    "frames": 480,
+    "fps": 60,
+    "width": 1080,
+    "height": 1920,
+    "canonicalLengthKm": 0.329,
+    "normalizedForward": [
+      1,
+      0,
+      0
+    ],
+    "normalizedUp": [
+      0,
+      1,
+      0
+    ],
+    "canonicalWakeAnchorKm": [
+      -0.153,
+      0.0018,
+      0
+    ]
+  },
+  "variantA": {
+    "type": "procedural",
+    "source": "environment/vessel.mjs",
+    "sha256": "c5f4250bbaf365f027175e2c174c0fc5c974f714d253dab1546285ed4b3c99e3",
+    "sourceBoundsKm": {
+      "min": [
+        -0.16300000250339508,
+        -0.008999999612569809,
+        -0.03350000083446503
+      ],
+      "max": [
+        0.16599999368190765,
+        0.06800000369548798,
+        0.03350000083446503
+      ],
+      "size": [
+        0.32899999618530273,
+        0.07700000330805779,
+        0.06700000166893005
+      ]
+    },
+    "normalizedBoundsKm": {
+      "min": [
+        -0.16300000250339508,
+        -0.008999999612569809,
+        -0.03350000083446503
+      ],
+      "max": [
+        0.16599999368190765,
+        0.06800000369548798,
+        0.03350000083446503
+      ],
+      "size": [
+        0.32899999618530273,
+        0.07700000330805779,
+        0.06700000166893005
+      ]
+    },
+    "triangles": 1978
+  },
+  "variantB": {
+    "type": "glb",
+    "creator": "Innerscene Corp",
+    "name": "Oil tanker",
+    "license": "CC0-1.0",
+    "sourcePage": "https://www.innerscene.com/tools/library/3d-parts/oil-tanker-7d16a21c",
+    "publisherDownload": "https://www.innerscene.com/api/library/oil-tanker-7d16a21c/download",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "path": "assets/oil-tanker.glb",
+    "sha256": "38b4263e04a8f9f3c08468389b3fbcac1803afccfa329f5520cddea32e1c90db",
+    "bytes": 7400852,
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "copyright": "Authored by Innerscene Corp (innerscene.com). Public domain: dedicated under CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/. Free to use, modify and redistribute for any purpose, with no credit required.",
+    "boundsMeters": {
+      "min": [
+        -1.2000000476837158,
+        0,
+        -22.200000762939453
+      ],
+      "max": [
+        246.5,
+        48.099998474121094,
+        22.200000762939453
+      ],
+      "size": [
+        247.70000004768372,
+        48.099998474121094,
+        44.400001525878906
+      ]
+    },
+    "normalizedBoundsKm": {
+      "min": [
+        -0.16300000250339508,
+        -0.01912636309862137,
+        -0.029486477375030518
+      ],
+      "max": [
+        0.16599999368190765,
+        0.04476099833846092,
+        0.029486477375030518
+      ],
+      "size": [
+        0.32899999618530273,
+        0.06388736143708229,
+        0.058972954750061035
+      ]
+    },
+    "scaleKmPerModelMeter": 0.0013282196202529899,
+    "waterlineSourceMeters": 14.4,
+    "pivotOrientedSource": [
+      122.64999997615814,
+      14.4,
+      0
+    ],
+    "outputPlacementKm": [
+      0.0015,
+      0,
+      0
+    ],
+    "triangles": 46244,
+    "nodeCount": 20,
+    "primitiveCount": 43,
+    "materials": [
+      {
+        "index": 0,
+        "name": "White deckhouse with windows",
+        "roughness": 0.36,
+        "metallic": 0,
+        "textureSlots": [
+          0,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 1,
+        "name": "White superstructure paint",
+        "roughness": 0.41999998688697815,
+        "metallic": 0,
+        "textureSlots": [
+          2,
+          1,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 2,
+        "name": "Grey non-slip deck",
+        "roughness": 0.699999988079071,
+        "metallic": 0,
+        "textureSlots": [
+          4,
+          3,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 3,
+        "name": "White paint",
+        "roughness": 0.41999998688697815,
+        "metallic": 0,
+        "textureSlots": [
+          5,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 4,
+        "name": "Bridge front windows in white frame",
+        "roughness": 0.20000000298023224,
+        "metallic": 0,
+        "textureSlots": [
+          6,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 5,
+        "name": "Dark grey paint",
+        "roughness": 0.5,
+        "metallic": 0,
+        "textureSlots": [
+          7,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 6,
+        "name": "Steel wire rope",
+        "roughness": 0.3499999940395355,
+        "metallic": 0.8999999761581421,
+        "textureSlots": [
+          8,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 7,
+        "name": "Black paint",
+        "roughness": 0.5,
+        "metallic": 0,
+        "textureSlots": [
+          9,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 8,
+        "name": "Black anchor paint",
+        "roughness": 0.550000011920929,
+        "metallic": 0,
+        "textureSlots": [
+          10,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 9,
+        "name": "Red paint",
+        "roughness": 0.4399999976158142,
+        "metallic": 0,
+        "textureSlots": [
+          11,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 10,
+        "name": "Steel grating",
+        "roughness": 0.44999998807907104,
+        "metallic": 0.699999988079071,
+        "textureSlots": [
+          13,
+          12,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 11,
+        "name": "White navigation light",
+        "roughness": 0.20000000298023224,
+        "metallic": 0,
+        "textureSlots": [
+          14,
+          null,
+          null,
+          null,
+          14
+        ]
+      },
+      {
+        "index": 12,
+        "name": "Orange gelcoat",
+        "roughness": 0.2199999988079071,
+        "metallic": 0,
+        "textureSlots": [
+          15,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 13,
+        "name": "Blue paint",
+        "roughness": 0.44999998807907104,
+        "metallic": 0,
+        "textureSlots": [
+          16,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 14,
+        "name": "Funnel top black",
+        "roughness": 0.6000000238418579,
+        "metallic": 0,
+        "textureSlots": [
+          17,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 15,
+        "name": "Yellow paint",
+        "roughness": 0.41999998688697815,
+        "metallic": 0,
+        "textureSlots": [
+          18,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 16,
+        "name": "Antifouling red bottom paint",
+        "roughness": 0.699999988079071,
+        "metallic": 0,
+        "textureSlots": [
+          20,
+          19,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 17,
+        "name": "Red hull paint",
+        "roughness": 0.54,
+        "metallic": 0,
+        "textureSlots": [
+          21,
+          19,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 18,
+        "name": "Green deck paint",
+        "roughness": 0.6200000047683716,
+        "metallic": 0,
+        "textureSlots": [
+          22,
+          3,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 19,
+        "name": "Propeller bronze",
+        "roughness": 0.23999999463558197,
+        "metallic": 1,
+        "textureSlots": [
+          23,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "index": 20,
+        "name": "Radar scanner",
+        "roughness": 0.4000000059604645,
+        "metallic": 0,
+        "textureSlots": [
+          24,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "textureUploads": [
+      {
+        "image": 0,
+        "name": "sh301_windows_white",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 1024,
+        "height": 1024,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 5592404
+      },
+      {
+        "image": 2,
+        "name": "sh301_house_white",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 1024,
+        "height": 1024,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 5592404
+      },
+      {
+        "image": 1,
+        "name": "sh301_house_n",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 1024,
+        "height": 1024,
+        "transfer": "linear",
+        "allocatedRgbaMipBytes": 5592404
+      },
+      {
+        "image": 4,
+        "name": "sh301_deck_grey",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 3,
+        "name": "sh301_deck_n",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 1024,
+        "height": 1024,
+        "transfer": "linear",
+        "allocatedRgbaMipBytes": 5592404
+      },
+      {
+        "image": 5,
+        "name": "fc3f48446582ba96",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 6,
+        "name": "sh301_bridge_white",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 1024,
+        "height": 1024,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 5592404
+      },
+      {
+        "image": 7,
+        "name": "a6566186c7844aee",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 8,
+        "name": "ad60cd8ba5c9d8a0",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 9,
+        "name": "725cba061efd6da7",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 10,
+        "name": "2ac8e3295f9ba6d7",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 11,
+        "name": "d70c37fcf0161fc1",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 13,
+        "name": "sh301_grating",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 12,
+        "name": "sh301_grating_n",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "linear",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 14,
+        "name": "73790ea4629026f5",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 15,
+        "name": "sh301_gelcoat_orange",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 16,
+        "name": "7a2696596a45c1f1",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 17,
+        "name": "6f2dc12cfbbdedd1",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 18,
+        "name": "0fd7421ae6fc535e",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 20,
+        "name": "sh301_antifouling",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 19,
+        "name": "sh301_hull_n",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 1024,
+        "height": 1024,
+        "transfer": "linear",
+        "allocatedRgbaMipBytes": 5592404
+      },
+      {
+        "image": 21,
+        "name": "sh301_hull_red",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 1024,
+        "height": 1024,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 5592404
+      },
+      {
+        "image": 22,
+        "name": "sh301_deck_green",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 1024,
+        "height": 1024,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 5592404
+      },
+      {
+        "image": 23,
+        "name": "a73a7206d96b5f9b",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      },
+      {
+        "image": 24,
+        "name": "bc4cf40f098ac482",
+        "originalWidth": 2048,
+        "originalHeight": 2048,
+        "width": 512,
+        "height": 512,
+        "transfer": "sRGB",
+        "allocatedRgbaMipBytes": 1398100
+      }
+    ],
+    "estimatedTextureMipBytes": 68506932
+  },
+  "verifiedFrozenBaselineFiles": 91,
+  "baselineCopiesSha256": {
+    "motion.mjs": "d2589b3dc63c4d784424c4662f18bbfef653dadcf9bb7b80d51ab30c2a63a8bb",
+    "geography.mjs": "87e231e4c1a66b3febc395e7b97e995237749c7c1198e6e838d376d918c4d579",
+    "meshes.mjs": "047848dcd1fda3e6e409faa644fe9f976e75f03df93da22e3cabc8db2a950fde",
+    "vessel.mjs": "c5f4250bbaf365f027175e2c174c0fc5c974f714d253dab1546285ed4b3c99e3",
+    "assets/atlas.mjs": "399ef9fe646872018f51fedcba6a033da92094bf0c4b8c82c7eaecc2f3238be6",
+    "geographic_sources.md": "c76093c163e839ade5b286f7db50135087603d8e32225f693e95b90e2dcb45c8"
+  }
+}

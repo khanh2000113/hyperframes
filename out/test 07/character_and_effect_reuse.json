@@ -1,0 +1,66 @@
+{
+  "test": "07",
+  "scope": "R&D",
+  "items": [
+    {
+      "mode": "direct reuse",
+      "component": "Character System V1.0",
+      "source": "experiments/character-system/v1/index.ts",
+      "use": "Canonical geometry, 0.5015 scale, grounded movement, local foot positions, head-local expression, grip constraints, handoff checks and SVG rendering."
+    },
+    {
+      "mode": "direct reuse",
+      "component": "Semantic Motion System V1.0",
+      "source": "experiments/semantic-motion-system/v1/index.ts",
+      "use": "Glyph layout, contour splits, assembly, reverse morph and frame-bound hand adapter."
+    },
+    {
+      "mode": "adapted",
+      "component": "BOX recipe",
+      "source": "experiments/semantic-motion-system/v1/validation/fixtures.ts",
+      "use": "B body, O lid and X latch attribution in new parcel dimensions. The body and lid become source geometry for CHAIR."
+    },
+    {
+      "mode": "adapted",
+      "component": "Camera track",
+      "source": "experiments/typography-object-morphing-05/world.ts; experiments/character-typography-03/geometry.ts",
+      "use": "Hermite camera and log-scale sampling plus a weighted character and parcel focus during carry."
+    },
+    {
+      "mode": "adapted",
+      "component": "Native frame-source host",
+      "source": "experiments/character-cross-engine-05-3/hyperframes.ts",
+      "use": "HyperFrames 0.9.15 HTML composition and verified registerFrameSource workflow. The native CLI rendered the one full master."
+    },
+    {
+      "mode": "direct reuse",
+      "component": "Sound Design V2+",
+      "source": "experiments/character-system/v1/events.ts; experiments/typography-object-morphing-05-1/sound.py",
+      "use": "Shared event cue map and unmodified existing Foley/sample-bank mixer. TEST 07 chooses timing and gain."
+    },
+    {
+      "mode": "new authored geometry",
+      "component": "Parcel → CHAIR → chair",
+      "source": "experiments/continuous-motion-composer/v1/objects.ts",
+      "use": "Manual mapping with matching world outlines at each handoff."
+    },
+    {
+      "mode": "new project choreography",
+      "component": "Reach, lift, carry, lower and sit",
+      "source": "experiments/continuous-motion-composer/v1/character.ts; experiments/continuous-motion-composer/v1/route.ts",
+      "use": "Authored route, grip placement, pelvis curve, and seat timing using V1 primitives. These tracks are not standalone action-library additions."
+    },
+    {
+      "mode": "new reusable orchestration",
+      "component": "Continuous Motion Composer V1.0",
+      "source": "experiments/continuous-motion-composer/v1/composer.ts",
+      "use": "Absolute frame evaluation, checked handoffs, event grouping and persistent object state."
+    },
+    {
+      "mode": "reviewed",
+      "component": "External Kinetic Typography catalog",
+      "source": "C:/Github/REANIMATE/effect_library/registry.json",
+      "use": "Indexed typography effects show pending individual approval. TEST 07 supplies physical typography through Semantic V1 and custom display phrase staging."
+    }
+  ]
+}

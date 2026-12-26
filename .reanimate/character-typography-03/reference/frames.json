@@ -1,0 +1,12 @@
+{
+  "input": "C:\\Github\\hyperframes\\references\\Typo AI with sound.mov",
+  "durationS": 10.22,
+  "width": 1080,
+  "height": 1080,
+  "sourceFps": 30,
+  "fps": 30,
+  "count": 306,
+  "start": 0,
+  "outWidth": 360,
+  "note": "frame i (1-based file name) is at t = start + (i-1)/fps seconds of the source"
+}

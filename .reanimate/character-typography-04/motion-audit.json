@@ -1,0 +1,132 @@
+{
+  "metrics": {
+    "principalWristStop": {
+      "frame": 30,
+      "error": 0
+    },
+    "principalWristPull": {
+      "frame": 215,
+      "error": 0
+    },
+    "platformWPlant": {
+      "frame": 85,
+      "error": 0
+    },
+    "finalCapsIFootAndNFoot": {
+      "frame": 288,
+      "error": 0
+    },
+    "allAnkleTargets": {
+      "frame": 0,
+      "error": 0
+    },
+    "priorPullAnkleTargetError": {
+      "frame": 226,
+      "error": 0.004695392092521256
+    },
+    "updatedPullAnkleTargetError": {
+      "frame": 215,
+      "error": 0
+    },
+    "lastMaskedFrame": 176,
+    "screenCornersInsideCounter": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "unsupportedPullFrames": [],
+    "minimumGroundKneeClearanceIncludingStroke": 1.1740736659726418,
+    "projectedCameraCenterStep": {
+      "frame": 184,
+      "error": 13.097737287446664
+    }
+  },
+  "deformation": {
+    "glyph": "S",
+    "source": "Test 03 normalized Be Vietnam Pro 900 outlines from the local production font",
+    "method": "Subdivide font outline segments to at most five world units, apply a compact fourth-order horizontal warp around normalized y=0.61, then use the same forward outline both for SVG and the wrist intersection.",
+    "timeline": {
+      "contact": 30,
+      "peak": 38,
+      "release": 46,
+      "settledBy": 54
+    },
+    "sampleFrames": [
+      {
+        "frame": 30,
+        "strokeOffset": 0
+      },
+      {
+        "frame": 33,
+        "strokeOffset": 15.46212242387077
+      },
+      {
+        "frame": 36,
+        "strokeOffset": 50.36763232686047
+      },
+      {
+        "frame": 38,
+        "strokeOffset": 56.18350272625831
+      },
+      {
+        "frame": 40,
+        "strokeOffset": 55.53554991830929
+      },
+      {
+        "frame": 44,
+        "strokeOffset": 22.287293059321488
+      },
+      {
+        "frame": 47,
+        "strokeOffset": 0.6479528079490594
+      },
+      {
+        "frame": 50,
+        "strokeOffset": 5.915418737233331
+      },
+      {
+        "frame": 54,
+        "strokeOffset": 0.3259791614554176
+      }
+    ],
+    "estimatedPeakLocalDisplacement": {
+      "frame": 38,
+      "error": 56.18350272625831
+    },
+    "baselinePeakLocalDisplacement": {
+      "frame": 33,
+      "error": 25.220640986013425
+    },
+    "displacementUnits": "World design units, camera excluded. Left outline sampled at 49 shared normalized y coordinates.",
+    "minimumLocalDerivative": 0.8280998164686829,
+    "properNonadjacentSegmentCrossings": 0,
+    "validation": "Positive horizontal derivative at every sampled frame, unchanged y coordinates, and no detected self-crossings preserve contour topology."
+  },
+  "design": {
+    "headDiameter": 124,
+    "stroke": 8,
+    "lengths": {
+      "arms": [
+        [
+          44.45011248579693,
+          49.257613624697655
+        ],
+        [
+          50.63718989043527,
+          49.10320763453239
+        ]
+      ],
+      "legs": [
+        [
+          64.88451279003334,
+          58.52349955359813
+        ],
+        [
+          69.07966415668217,
+          51.62363799656123
+        ]
+      ]
+    }
+  }
+}

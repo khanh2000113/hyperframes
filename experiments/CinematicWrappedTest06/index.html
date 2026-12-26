@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2026. A Year in Motion.</title>
+<style>
+html,body { margin:0; width:100%; height:100%; overflow:hidden; background:#09090b; }
+main { position:absolute; inset:0; width:1080px; height:1920px; overflow:hidden; }
+canvas { position:absolute; inset:0; width:100%; height:100%; }
+</style>
+</head>
+<body>
+<main data-composition-id="CinematicWrappedTest06" data-width="1080" data-height="1920" data-start="0" data-duration="15" data-fps="60">
+<canvas id="scene" width="1080" height="1920" data-layout-ignore aria-label="3D year-in-review sculpture"></canvas>
+<canvas id="type" width="1080" height="1920" data-layout-ignore aria-label="Fictional year-in-review statistics"></canvas>
+<audio id="score" class="clip" src="work/score.wav" data-start="0" data-duration="15" data-track-index="1"></audio>
+</main>
+<script>
+let playhead = 0;
+window.__timelines = window.__timelines || {};
+window.__timelines["CinematicWrappedTest06"] = {
+  duration: () => 15, totalDuration: () => 15,
+  seek(seconds) { playhead = seconds; if (!window.wrapped?.useFrameSource) window.wrapped?.time(seconds); return this; },
+  time(seconds) { return seconds === undefined ? playhead : this.seek(seconds); },
+  totalTime(seconds) { return this.time(seconds); },
+  pause() { return this; }
+};
+</script>
+<script type="module" src="composition.mjs"></script>
+</body>
+</html>

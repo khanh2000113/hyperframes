@@ -1,0 +1,307 @@
+{
+  "sampleRate": 48000,
+  "channels": 2,
+  "busGain": 1.25,
+  "procedural": true,
+  "cues": [
+    {
+      "frame": 6,
+      "seconds": 0.2,
+      "kind": "shoe",
+      "durationSeconds": 0.11,
+      "gain": 0.11,
+      "pan": [
+        -0.42,
+        -0.35
+      ],
+      "action": "First planted step",
+      "sourcePeakSeconds": 0.20216666666666666
+    },
+    {
+      "frame": 13,
+      "seconds": 0.43333333333333335,
+      "kind": "shoe",
+      "durationSeconds": 0.12,
+      "gain": 0.09,
+      "pan": [
+        -0.34,
+        -0.28
+      ],
+      "action": "Alternating running step",
+      "sourcePeakSeconds": 0.43525
+    },
+    {
+      "frame": 19,
+      "seconds": 0.6333333333333333,
+      "kind": "shoe",
+      "durationSeconds": 0.104,
+      "gain": 0.1,
+      "pan": [
+        -0.27,
+        -0.2
+      ],
+      "action": "Fast approach plant",
+      "sourcePeakSeconds": 0.634625
+    },
+    {
+      "frame": 26,
+      "seconds": 0.8666666666666667,
+      "kind": "scrape",
+      "durationSeconds": 0.16,
+      "gain": 0.105,
+      "pan": [
+        -0.28,
+        -0.14
+      ],
+      "action": "Brake and set the feet",
+      "sourcePeakSeconds": 0.9240833333333334
+    },
+    {
+      "frame": 30,
+      "seconds": 1.0,
+      "kind": "thud",
+      "durationSeconds": 0.2,
+      "gain": 0.207,
+      "pan": [
+        -0.13,
+        -0.1
+      ],
+      "action": "Wrist makes contact with S",
+      "sourcePeakSeconds": 1.0053958333333333
+    },
+    {
+      "frame": 34,
+      "seconds": 1.1333333333333333,
+      "kind": "rubber",
+      "durationSeconds": 0.23,
+      "gain": 0.15,
+      "pan": [
+        -0.08,
+        0.04
+      ],
+      "action": "Localized S pressure ramps up",
+      "sourcePeakSeconds": 1.2415
+    },
+    {
+      "frame": 46,
+      "seconds": 1.5333333333333334,
+      "kind": "chit",
+      "durationSeconds": 0.11,
+      "gain": 0.124,
+      "pan": [
+        0.12,
+        0.17
+      ],
+      "action": "Letter releases and rebounds",
+      "sourcePeakSeconds": 1.5355208333333332
+    },
+    {
+      "frame": 85,
+      "seconds": 2.8333333333333335,
+      "kind": "shoe",
+      "durationSeconds": 0.19,
+      "gain": 0.174,
+      "pan": [
+        -0.22,
+        -0.24
+      ],
+      "action": "W roof takes the full weight",
+      "sourcePeakSeconds": 2.8349166666666665
+    },
+    {
+      "frame": 109,
+      "seconds": 3.6333333333333333,
+      "kind": "scrape",
+      "durationSeconds": 0.23,
+      "gain": 0.118,
+      "pan": [
+        -0.23,
+        -0.13
+      ],
+      "action": "Tilted W unloads",
+      "sourcePeakSeconds": 3.7262916666666666
+    },
+    {
+      "frame": 119,
+      "seconds": 3.966666666666667,
+      "kind": "shoe",
+      "durationSeconds": 0.13,
+      "gain": 0.111,
+      "pan": [
+        -0.16,
+        -0.13
+      ],
+      "action": "Short ledge catch",
+      "sourcePeakSeconds": 3.9680416666666667
+    },
+    {
+      "frame": 128,
+      "seconds": 4.266666666666667,
+      "kind": "rubber",
+      "durationSeconds": 0.18,
+      "gain": 0.1,
+      "pan": [
+        -0.15,
+        -0.03
+      ],
+      "action": "Crouch stores the takeoff",
+      "sourcePeakSeconds": 4.356604166666667
+    },
+    {
+      "frame": 135,
+      "seconds": 4.5,
+      "kind": "sweep",
+      "durationSeconds": 1.3,
+      "gain": 0.176,
+      "pan": [
+        -0.6,
+        0.66
+      ],
+      "action": "Move through the O counter",
+      "sourcePeakSeconds": 5.268354166666667
+    },
+    {
+      "frame": 192,
+      "seconds": 6.4,
+      "kind": "thud",
+      "durationSeconds": 0.25,
+      "gain": 0.191,
+      "pan": [
+        -0.2,
+        -0.11
+      ],
+      "action": "Far-side landing",
+      "sourcePeakSeconds": 6.405395833333333
+    },
+    {
+      "frame": 204,
+      "seconds": 6.8,
+      "kind": "shoe",
+      "durationSeconds": 0.11,
+      "gain": 0.082,
+      "pan": [
+        -0.09,
+        -0.05
+      ],
+      "action": "Grounded run-up to CH",
+      "sourcePeakSeconds": 6.801895833333333
+    },
+    {
+      "frame": 215,
+      "seconds": 7.166666666666667,
+      "kind": "chit",
+      "durationSeconds": 0.1,
+      "gain": 0.105,
+      "pan": [
+        0.14,
+        0.12
+      ],
+      "action": "Front hand locks to C",
+      "sourcePeakSeconds": 7.168895833333333
+    },
+    {
+      "frame": 221,
+      "seconds": 7.366666666666666,
+      "kind": "tension",
+      "durationSeconds": 0.64,
+      "gain": 0.152,
+      "pan": [
+        0.29,
+        -0.14
+      ],
+      "action": "Body loads the link before letters slide",
+      "sourcePeakSeconds": 7.634354166666666
+    },
+    {
+      "frame": 229,
+      "seconds": 7.633333333333334,
+      "kind": "scrape",
+      "durationSeconds": 0.29,
+      "gain": 0.09,
+      "pan": [
+        0.18,
+        -0.17
+      ],
+      "action": "Sliding letter group gains momentum",
+      "sourcePeakSeconds": 7.718333333333334
+    },
+    {
+      "frame": 246,
+      "seconds": 8.2,
+      "kind": "snap",
+      "durationSeconds": 0.2,
+      "gain": 0.222,
+      "pan": [
+        -0.1,
+        0.04
+      ],
+      "action": "CH reaches registration",
+      "sourcePeakSeconds": 8.2051875
+    },
+    {
+      "frame": 254,
+      "seconds": 8.466666666666667,
+      "kind": "chit",
+      "durationSeconds": 0.1,
+      "gain": 0.125,
+      "pan": [
+        0.09,
+        0.19
+      ],
+      "action": "Assembly wave",
+      "sourcePeakSeconds": 8.468854166666667
+    },
+    {
+      "frame": 263,
+      "seconds": 8.766666666666667,
+      "kind": "chit",
+      "durationSeconds": 0.09,
+      "gain": 0.114,
+      "pan": [
+        0.2,
+        0.23
+      ],
+      "action": "A trailing glyph aligns",
+      "sourcePeakSeconds": 8.768895833333334
+    },
+    {
+      "frame": 288,
+      "seconds": 9.6,
+      "kind": "shoe",
+      "durationSeconds": 0.2,
+      "gain": 0.166,
+      "pan": [
+        -0.4,
+        -0.35
+      ],
+      "action": "Feet settle onto the I and N caps",
+      "sourcePeakSeconds": 9.601604166666666
+    },
+    {
+      "frame": 304,
+      "seconds": 10.133333333333333,
+      "kind": "scrape",
+      "durationSeconds": 0.13,
+      "gain": 0.078,
+      "pan": [
+        -0.42,
+        -0.3
+      ],
+      "action": "Deliberate final weight shift",
+      "sourcePeakSeconds": 10.19025
+    },
+    {
+      "frame": 309,
+      "seconds": 10.3,
+      "kind": "resolve",
+      "durationSeconds": 0.42,
+      "gain": 0.167,
+      "pan": [
+        -0.29,
+        0.16
+      ],
+      "action": "I reaches its seat and propagates the final lock",
+      "sourcePeakSeconds": 10.307375
+    }
+  ]
+}

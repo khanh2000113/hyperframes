@@ -1,0 +1,163 @@
+{
+  "reference": {
+    "path": "C:\\Github\\hyperframes\\references\\Typo AI with sound.mov",
+    "containerSeconds": 10.217007,
+    "pictureSeconds": 10.2,
+    "frames": 306,
+    "fps": 30,
+    "width": 1080,
+    "height": 1080,
+    "method": "Local FFprobe and verified Reanimate frames workflow. Full 306-frame Test 02 extraction and fresh 306-frame extraction checked against a 5-frame-stride overview. Positions and ease are image-derived estimates."
+  },
+  "priorTest": {
+    "source": "experiments/typography-transfer-02/motion.ts",
+    "inspected": "Source, retained frame capture, encoded checkpoints and technical JSON in .reanimate/typography-transfer-02. The former MP4 and report filenames are absent from the current out directory."
+  },
+  "sourceBeats": [
+    {
+      "sourceFrames": [
+        0,
+        32
+      ],
+      "seconds": [
+        0,
+        1.1
+      ],
+      "observation": "Up to approximately 87% screen height, glyphs slide left beneath a fixed central camera. Edges clip and speed slows before rising steeply.",
+      "transfer": "STOP x trajectory sampled from the actual conveyor. A visible halt replaces the accelerating exit."
+    },
+    {
+      "sourceFrames": [
+        33,
+        79
+      ],
+      "seconds": [
+        1.1,
+        2.6666666666666665
+      ],
+      "observation": "Vertical companion, rule descends and holds then jumps up; lower polarity field expands. Smaller independent words enter at 57/62/71 and rebound.",
+      "transfer": "Reuse original panel geometry as violet runway/inversion during fragmentation."
+    },
+    {
+      "sourceFrames": [
+        80,
+        110
+      ],
+      "seconds": [
+        2.6666666666666665,
+        3.7
+      ],
+      "observation": "Upper word arcs from steep negative tilt, connector and lower word arrive separately. Asymmetric hierarchy reads before rest.",
+      "transfer": "Uneven roles and delay spacing for the first WORD, BY and second WORD."
+    },
+    {
+      "sourceFrames": [
+        111,
+        142
+      ],
+      "seconds": [
+        3.7,
+        4.766666666666667
+      ],
+      "observation": "Graphic-match layout changes font and field. Defocus bridges to a clockwise angled display.",
+      "transfer": "Carry the role composition through physical platform tilting instead of font/field cuts."
+    },
+    {
+      "sourceFrames": [
+        143,
+        173
+      ],
+      "seconds": [
+        4.766666666666667,
+        5.8
+      ],
+      "observation": "Bright field contracts to centered square. Independent scale/turn stages produce approximately 45° tilt and late reversal. Two rows use the same geometric mask.",
+      "transfer": "Co-rotating mask translated to a deforming O counter. Camera passes through the actual opening."
+    },
+    {
+      "sourceFrames": [
+        174,
+        190
+      ],
+      "seconds": [
+        5.8,
+        6.366666666666666
+      ],
+      "observation": "A narrow overlapping glyph cluster spreads with a second delayed row, then echo/tear. Screen center acts as reference point.",
+      "transfer": "Separated glyph origins and arrival propagation become the magnetic pull and snap."
+    },
+    {
+      "sourceFrames": [
+        191,
+        220
+      ],
+      "seconds": [
+        6.366666666666666,
+        7.366666666666666
+      ],
+      "observation": "Horizontal heavy line decelerates from right crop; next thinner pair pulls back and settles.",
+      "transfer": "Both direction and articulated easing used in pull/release and settle."
+    },
+    {
+      "sourceFrames": [
+        221,
+        254
+      ],
+      "seconds": [
+        7.366666666666666,
+        8.5
+      ],
+      "observation": "Three offset heavy rows tilt clockwise through about 8–15°, lower row enters from right, then the outer rows split opposite the middle.",
+      "transfer": "The actual diagonal rotation track drives lettering while the planted foot receives the moving support position."
+    },
+    {
+      "sourceFrames": [
+        253,
+        305
+      ],
+      "seconds": [
+        8.433333333333334,
+        10.2
+      ],
+      "observation": "Short center scale surge followed by a cut to a contracting echo. Late energy concentrates around the hero.",
+      "transfer": "Final camera pullback and small elastic glyph/pose beat. End card remains readable."
+    }
+  ],
+  "plannedTarget": [
+    [
+      "Obstacle",
+      [
+        0,
+        59
+      ]
+    ],
+    [
+      "Fragmentation",
+      [
+        60,
+        119
+      ]
+    ],
+    [
+      "Counter portal",
+      [
+        120,
+        179
+      ]
+    ],
+    [
+      "Word pull",
+      [
+        180,
+        269
+      ]
+    ],
+    [
+      "Resolution",
+      [
+        270,
+        329
+      ]
+    ]
+  ]
+}

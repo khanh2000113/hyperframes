@@ -1,0 +1,92 @@
+{
+  "SEG_01": {
+    "seconds": 1.78,
+    "sampleRate": 24000,
+    "firstEnergySeconds": 0.2,
+    "lastEnergySeconds": 1.58,
+    "recommendedTrim": [
+      0.16,
+      1.645
+    ],
+    "peakDbFS": -5.56,
+    "internalValleys": []
+  },
+  "SEG_02": {
+    "seconds": 2.75,
+    "sampleRate": 24000,
+    "firstEnergySeconds": 0.21,
+    "lastEnergySeconds": 2.61,
+    "recommendedTrim": [
+      0.16999999999999998,
+      2.675
+    ],
+    "peakDbFS": -6.04,
+    "internalValleys": []
+  },
+  "SEG_03": {
+    "seconds": 3.08,
+    "sampleRate": 24000,
+    "firstEnergySeconds": 0.13,
+    "lastEnergySeconds": 2.97,
+    "recommendedTrim": [
+      0.09,
+      3.035
+    ],
+    "peakDbFS": -5.98,
+    "internalValleys": []
+  },
+  "SEG_04": {
+    "seconds": 2.44,
+    "sampleRate": 24000,
+    "firstEnergySeconds": 0.14,
+    "lastEnergySeconds": 2.32,
+    "recommendedTrim": [
+      0.1,
+      2.385
+    ],
+    "peakDbFS": -5.9,
+    "internalValleys": []
+  },
+  "SEG_05": {
+    "seconds": 2.56,
+    "sampleRate": 24000,
+    "firstEnergySeconds": 0.19,
+    "lastEnergySeconds": 2.42,
+    "recommendedTrim": [
+      0.15,
+      2.485
+    ],
+    "peakDbFS": -6.07,
+    "internalValleys": []
+  },
+  "SEG_06": {
+    "seconds": 2.01,
+    "sampleRate": 24000,
+    "firstEnergySeconds": 0.15,
+    "lastEnergySeconds": 1.77,
+    "recommendedTrim": [
+      0.10999999999999999,
+      1.835
+    ],
+    "peakDbFS": -5.94,
+    "internalValleys": [
+      {
+        "from": 0.8,
+        "to": 1.19,
+        "seconds": 0.39
+      }
+    ]
+  },
+  "SEG_07": {
+    "seconds": 1.6,
+    "sampleRate": 24000,
+    "firstEnergySeconds": 0.12,
+    "lastEnergySeconds": 1.47,
+    "recommendedTrim": [
+      0.07999999999999999,
+      1.535
+    ],
+    "peakDbFS": -5.89,
+    "internalValleys": []
+  }
+}

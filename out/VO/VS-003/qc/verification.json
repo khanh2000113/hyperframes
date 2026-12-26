@@ -1,0 +1,52 @@
+{
+  "sourcePath": "C:\\Github\\hyperframes\\out\\VO\\make_four_expressions_s2_visual.mp4",
+  "sourceSHA256": "d4921fc1c8bfd52e7cc41f07ec9bd0144ca8a3285220964aba8257fcf5707943",
+  "originalPictureStreamHash": "0,v,SHA256=4da9900aec1e3a7ad20bcd855a9545404f0799fc31685e9c0bcf9590598d55ce",
+  "originalAudio": {
+    "integratedLufs": -33.4,
+    "truePeakDbtp": -17.0,
+    "content": "25 authored stereo SFX. No music or narration."
+  },
+  "sfxSource": "C:\\Github\\hyperframes\\examples\\make-four-expressions-s2\\assets\\sfx.wav",
+  "sourceStemCorrelation": 0.98732,
+  "duckCapDb": -1.5,
+  "voGlobalGainDb": -0.5,
+  "pictureCopied": true,
+  "audioProcessing": "55 Hz high-pass, static gain matching, 8 ms tapered clip edges, bounded SFX ducking, no pitch or formant shifting.",
+  "allPublishedOutputs": {
+    "make_vs003_B0_VO_ONLY.mp4": {
+      "bytes": 5562820,
+      "videoStreamHash": "0,v,SHA256=4da9900aec1e3a7ad20bcd855a9545404f0799fc31685e9c0bcf9590598d55ce",
+      "duration": 32,
+      "decodedFrames": 960,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "channels": 1,
+      "integratedLufs": -21.0,
+      "truePeakDbtp": -2.9
+    },
+    "make_vs003_B0_FULL_MIX.mp4": {
+      "bytes": 5724301,
+      "videoStreamHash": "0,v,SHA256=4da9900aec1e3a7ad20bcd855a9545404f0799fc31685e9c0bcf9590598d55ce",
+      "duration": 32,
+      "decodedFrames": 960,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "integratedLufs": -21.4,
+      "truePeakDbtp": -5.9
+    },
+    "make_vs003_B0_VO_ONLY.wav": {
+      "bytes": 4608102,
+      "duration": 32,
+      "audioCodec": "pcm_s24le",
+      "sampleRate": 48000,
+      "channels": 1,
+      "framesOfAudio": 1536000,
+      "integratedLufs": -21.0,
+      "truePeakDbtp": -2.8
+    }
+  }
+}

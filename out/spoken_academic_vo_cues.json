@@ -1,0 +1,132 @@
+{
+  "fps": 30,
+  "frameBase": 0,
+  "status": "Editorial placements only. External ElevenLabs audio has not been supplied.",
+  "durationSeconds": 30.0,
+  "preferredDurationSeconds": 28,
+  "durationRationale": "The edit preserves the 0–24s hook and scene windows and gives the takeaway, CTA, and silent loop recovery 6 seconds.",
+  "notes": [
+    "Confirm combined Vietnamese cue timing and English articulation against the actual take. Time-stretch has not been applied.",
+    "The introduction and three formal lines have short phrase-sized slots. The longest formal line has 2.23s.",
+    "The final 29 frames remain free of VO for the book loop."
+  ],
+  "cues": [
+    {
+      "id": "hook",
+      "text": "Học IELTS xong, nói gì cũng như viết luận?",
+      "startFrameInclusive": 5,
+      "endFrameExclusive": 82,
+      "startSeconds": 0.166667,
+      "endSeconds": 2.733333,
+      "availableSeconds": 2.566667
+    },
+    {
+      "id": "reside-formal",
+      "text": "I currently reside in Hanoi.",
+      "startFrameInclusive": 105,
+      "endFrameExclusive": 171,
+      "startSeconds": 3.5,
+      "endSeconds": 5.7,
+      "availableSeconds": 2.2
+    },
+    {
+      "id": "reside-bridge",
+      "text": "Nói đơn giản:",
+      "startFrameInclusive": 190,
+      "endFrameExclusive": 216,
+      "startSeconds": 6.333333,
+      "endSeconds": 7.2,
+      "availableSeconds": 0.866667
+    },
+    {
+      "id": "reside-everyday",
+      "text": "I live in Hanoi.",
+      "startFrameInclusive": 220,
+      "endFrameExclusive": 273,
+      "startSeconds": 7.333333,
+      "endSeconds": 9.1,
+      "availableSeconds": 1.766667
+    },
+    {
+      "id": "purchase-formal",
+      "text": "I'd like to purchase this coffee.",
+      "startFrameInclusive": 315,
+      "endFrameExclusive": 382,
+      "startSeconds": 10.5,
+      "endSeconds": 12.733333,
+      "availableSeconds": 2.233333
+    },
+    {
+      "id": "purchase-bridge",
+      "text": "Tự nhiên hơn:",
+      "startFrameInclusive": 401,
+      "endFrameExclusive": 429,
+      "startSeconds": 13.366667,
+      "endSeconds": 14.3,
+      "availableSeconds": 0.933333
+    },
+    {
+      "id": "purchase-everyday",
+      "text": "I'd like to buy this coffee.",
+      "startFrameInclusive": 432,
+      "endFrameExclusive": 493,
+      "startSeconds": 14.4,
+      "endSeconds": 16.433333,
+      "availableSeconds": 2.033333
+    },
+    {
+      "id": "commence-formal",
+      "text": "Can we commence the meeting?",
+      "startFrameInclusive": 525,
+      "endFrameExclusive": 589,
+      "startSeconds": 17.5,
+      "endSeconds": 19.633333,
+      "availableSeconds": 2.133333
+    },
+    {
+      "id": "commence-bridge",
+      "text": "Trong cuộc họp thân mật:",
+      "startFrameInclusive": 602,
+      "endFrameExclusive": 644,
+      "startSeconds": 20.066667,
+      "endSeconds": 21.466667,
+      "availableSeconds": 1.4
+    },
+    {
+      "id": "commence-everyday",
+      "text": "Can we start the meeting?",
+      "startFrameInclusive": 648,
+      "endFrameExclusive": 705,
+      "startSeconds": 21.6,
+      "endSeconds": 23.5,
+      "availableSeconds": 1.9
+    },
+    {
+      "id": "takeaway-1",
+      "text": "Từ trang trọng không sai.",
+      "startFrameInclusive": 737,
+      "endFrameExclusive": 780,
+      "startSeconds": 24.566667,
+      "endSeconds": 26.0,
+      "availableSeconds": 1.433333
+    },
+    {
+      "id": "takeaway-2",
+      "text": "Nhưng phải đúng ngữ cảnh!",
+      "startFrameInclusive": 786,
+      "endFrameExclusive": 834,
+      "startSeconds": 26.2,
+      "endSeconds": 27.8,
+      "availableSeconds": 1.6
+    },
+    {
+      "id": "cta",
+      "text": "Lưu lại nhé!",
+      "startFrameInclusive": 841,
+      "endFrameExclusive": 871,
+      "startSeconds": 28.033333,
+      "endSeconds": 29.033333,
+      "availableSeconds": 1.0
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "composition": "FinancialHistoryTest07",
+  "title": "The Week the System Broke",
+  "visual_review": {
+    "method": "Reviewed sampled, ordered stills decoded from the corrected 1080 × 1920 MP4.",
+    "hero_frames": 14,
+    "boundary_frames": 55,
+    "detail_frames": 33,
+    "unique_inspected_frame_count": 100,
+    "continuous_playback_review": false
+  },
+  "verified_technical_evidence": {
+    "width": 1080,
+    "height": 1920,
+    "frame_rate": "60/1",
+    "decoded_frames": 1200,
+    "duration_seconds": 20,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "encoder_crf": 18,
+    "complete_ffmpeg_error_free_decode": true,
+    "master_sha256": "4aac4fb15f7aa943e07f8fd54469df85d673f5df2871e605e1dc53363e967a01",
+    "master_bytes": 3213069,
+    "repeated_out_of_order_frame": 477,
+    "repeated_frame_canvas_png_sha256": "e0119b5f6bee988f7c4c63e16b043485c7fbd2496d692848c9e1beef9eb2f7db",
+    "master_validation": "test07_master_validation.json",
+    "audio_match": {
+      "best_lag_samples": 0,
+      "source_decoded_stereo_correlation": [
+        0.999994,
+        0.999994
+      ]
+    },
+    "audio_integrated_lufs": -22.3,
+    "true_peak_dbfs": -5.7,
+    "luma_motion": {
+      "frame_size": [
+        144,
+        256
+      ],
+      "median_step": 0.034016927083333336,
+      "unchanged_steps_at_this_scale": 0,
+      "largest_mean_differences": [
+        {
+          "to_frame": 353,
+          "luma": 3.4376
+        },
+        {
+          "to_frame": 354,
+          "luma": 3.3833
+        },
+        {
+          "to_frame": 357,
+          "luma": 3.3512
+        },
+        {
+          "to_frame": 356,
+          "luma": 3.3465
+        },
+        {
+          "to_frame": 352,
+          "luma": 3.3427
+        },
+        {
+          "to_frame": 355,
+          "luma": 3.324
+        },
+        {
+          "to_frame": 351,
+          "luma": 3.2426
+        },
+        {
+          "to_frame": 358,
+          "luma": 3.2383
+        },
+        {
+          "to_frame": 350,
+          "luma": 3.1172
+        },
+        {
+          "to_frame": 359,
+          "luma": 3.0354
+        },
+        {
+          "to_frame": 360,
+          "luma": 2.9453
+        },
+        {
+          "to_frame": 349,
+          "luma": 2.8848
+        }
+      ]
+    },
+    "network_path_sample_count": 48,
+    "max_tested_network_sample_displacement_px_per_frame": 27.8704,
+    "hyperframes_check": "Passed. Canvas pixel changes are outside the DOM craft probe, which emitted a dead_stretch warning. DOM contrast measured zero text nodes."
+  },
+  "capability_assessments": [
+    {
+      "capability": "Table readability and row highlight",
+      "status": "PASS",
+      "evidence": "Decoded frames 116 and 344 show the aligned close ledger and the separated Lehman row. Dollar and index units stay with their columns."
+    },
+    {
+      "capability": "Numeric clarity and derived changes",
+      "status": "PASS",
+      "evidence": "Frames 462, 909 and 966 preserve readable tabular values and signed changes. The decline and rebound values match the data audit. Interpolated readouts carry replay labels."
+    },
+    {
+      "capability": "Line, sparkline and synchronized chart motion",
+      "status": "PASS",
+      "evidence": "Market traces and their frame-driven markers share the same current session. The close-ledger sparklines use row-local scales and act as miniature context traces."
+    },
+    {
+      "capability": "Semantic color and illustrative stress",
+      "status": "PASS",
+      "evidence": "Negative moves and worsening risk are red. The September 19 equity rebound and fall in VIX are green in readouts. The model trace sits outside the historical chart and is separately labeled."
+    },
+    {
+      "capability": "Shared table-to-chart and chart-to-network transition",
+      "status": "PASS",
+      "evidence": "The Lehman plate lifts from the original row. The 48-point price path becomes the first network link and its final close stays attached to the Lehman root."
+    },
+    {
+      "capability": "System-risk storytelling and closing hierarchy",
+      "status": "PASS",
+      "evidence": "The price break, Reserve Primary exposure, broader redemption pressure, market trough and rebound form a legible sequence over the sampled frames with no audio."
+    },
+    {
+      "capability": "Density and transition limitations",
+      "status": "PARTIAL",
+      "evidence": "The smallest ticks and source type are subordinate and work best at native size. The network-to-markets threshold uses a brief dark pause across two compositions."
+    },
+    {
+      "capability": "Complete master and frame determinism",
+      "status": "PASS",
+      "evidence": "Decoded all 1,200 frames without errors and confirmed exact master format. A repeated out-of-order source seek yielded a matching PNG hash."
+    },
+    {
+      "capability": "Original audio timing and level",
+      "status": "PASS",
+      "evidence": "Matched decoded AAC to the procedural PCM with zero observed lag. This is a waveform and cue-timing check. A subjective listening review was not performed."
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "fps": 30,
+  "sampleRate": 48000,
+  "durationFrames": 960,
+  "convention": "Zero-based. Scene clip starts are on frame boundaries. Cue subdivision identifies the approximate English onset from audio evidence. End bounds are exclusive.",
+  "scenes": [
+    {
+      "id": "SEG_01",
+      "approvedText": "MAKE không chỉ có nghĩa là “làm”!",
+      "anchorFrames": [
+        6
+      ],
+      "visibleAction": "MAKE is already visible at frame 0; gift emerges at 2–22 and lid opens at 15–32.",
+      "rawDurationSeconds": 1.78,
+      "sourceTrimSampleRangeAt48k": [
+        7680,
+        78960
+      ],
+      "startSample": 9600,
+      "endSampleExclusive": 80880,
+      "startFrame": 6,
+      "endFrameExclusive": 51,
+      "silenceEdit": null,
+      "tempo": 1,
+      "segmentLevelGainDb": 3,
+      "cues": [
+        {
+          "id": "VO_01",
+          "text": "MAKE không chỉ có nghĩa là “làm”!",
+          "startSample": 9600,
+          "endSampleExclusive": 80880,
+          "startFrame": 6,
+          "endFrameExclusive": 51,
+          "startSeconds": 0.2,
+          "endSeconds": 1.685,
+          "boundaryEvidence": "Scene clip placement and measured trim."
+        }
+      ]
+    },
+    {
+      "id": "SEG_02",
+      "approvedText": "Chọn quà mà phân vân? I can't make up my mind!",
+      "anchorFrames": [
+        98,
+        142
+      ],
+      "visibleAction": "Reach to first gift 101–123; locked English at frame 126 (strongly readable at 133); pick-up starts at 223.",
+      "rawDurationSeconds": 2.75,
+      "sourceTrimSampleRangeAt48k": [
+        8160,
+        128400
+      ],
+      "startSample": 171200,
+      "endSampleExclusive": 291440,
+      "startFrame": 107,
+      "endFrameExclusive": 183,
+      "silenceEdit": null,
+      "tempo": 1,
+      "segmentLevelGainDb": -0.4,
+      "cues": [
+        {
+          "id": "VO_02",
+          "text": "Chọn quà mà phân vân?",
+          "startSample": 171200,
+          "endSampleExclusive": 227120,
+          "startFrame": 107,
+          "endFrameExclusive": 142,
+          "startSeconds": 3.5667,
+          "endSeconds": 4.7317,
+          "boundaryEvidence": "Estimated from the raw waveform transition near 1.30 s and the offline English phrase screen. English follows the caption reveal."
+        },
+        {
+          "id": "VO_03",
+          "text": "I can't make up my mind!",
+          "startSample": 227120,
+          "endSampleExclusive": 291440,
+          "startFrame": 142,
+          "endFrameExclusive": 183,
+          "startSeconds": 4.7317,
+          "endSeconds": 6.0717,
+          "boundaryEvidence": "Estimated from the raw waveform transition near 1.30 s and the offline English phrase screen. English follows the caption reveal."
+        }
+      ]
+    },
+    {
+      "id": "SEG_03",
+      "approvedText": "Nhắc bạn mang bánh? Make sure you bring the cake!",
+      "anchorFrames": [
+        282,
+        338
+      ],
+      "visibleAction": "Checklist opens 280–305; English revealed at 326; cake lands at 397 and check draws through 411.",
+      "rawDurationSeconds": 3.08,
+      "sourceTrimSampleRangeAt48k": [
+        4320,
+        145680
+      ],
+      "startSample": 467200,
+      "endSampleExclusive": 608560,
+      "startFrame": 292,
+      "endFrameExclusive": 381,
+      "silenceEdit": null,
+      "tempo": 1,
+      "segmentLevelGainDb": 1.2,
+      "cues": [
+        {
+          "id": "VO_04",
+          "text": "Nhắc bạn mang bánh?",
+          "startSample": 467200,
+          "endSampleExclusive": 539440,
+          "startFrame": 292,
+          "endFrameExclusive": 338,
+          "startSeconds": 9.7333,
+          "endSeconds": 11.2383,
+          "boundaryEvidence": "Estimated from the transition back to voiced energy after the quiet consonant cluster around 1.10–1.50 s. English is placed within the cake-reminder reading hold."
+        },
+        {
+          "id": "VO_05",
+          "text": "Make sure you bring the cake!",
+          "startSample": 539440,
+          "endSampleExclusive": 608560,
+          "startFrame": 337,
+          "endFrameExclusive": 381,
+          "startSeconds": 11.2383,
+          "endSeconds": 12.6783,
+          "boundaryEvidence": "Estimated from the transition back to voiced energy after the quiet consonant cluster around 1.10–1.50 s. English is placed within the cake-reminder reading hold."
+        }
+      ]
+    },
+    {
+      "id": "SEG_04",
+      "approvedText": "Đến vừa kịp lúc? I made it just in time!",
+      "anchorFrames": [
+        497,
+        557
+      ],
+      "visibleAction": "Clock and entrance follow the travelling pan; organizer settles through frame 545, English reveals at 550, knock follows at 613.",
+      "rawDurationSeconds": 2.44,
+      "sourceTrimSampleRangeAt48k": [
+        4800,
+        114480
+      ],
+      "startSample": 844800,
+      "endSampleExclusive": 954480,
+      "startFrame": 528,
+      "endFrameExclusive": 597,
+      "silenceEdit": null,
+      "tempo": 1,
+      "segmentLevelGainDb": -1.7,
+      "cues": [
+        {
+          "id": "VO_06",
+          "text": "Đến vừa kịp lúc?",
+          "startSample": 844800,
+          "endSampleExclusive": 889200,
+          "startFrame": 528,
+          "endFrameExclusive": 556,
+          "startSeconds": 17.6,
+          "endSeconds": 18.525,
+          "boundaryEvidence": "Estimated from the rising energy after the 0.9–1.0 s valley. English meets the arrival caption near frame 556."
+        },
+        {
+          "id": "VO_07",
+          "text": "I made it just in time!",
+          "startSample": 889200,
+          "endSampleExclusive": 954480,
+          "startFrame": 556,
+          "endFrameExclusive": 597,
+          "startSeconds": 18.525,
+          "endSeconds": 19.885,
+          "boundaryEvidence": "Estimated from the rising energy after the 0.9–1.0 s valley. English meets the arrival caption near frame 556."
+        }
+      ]
+    },
+    {
+      "id": "SEG_05",
+      "approvedText": "Người nhận quà vui mừng: You made my day!",
+      "anchorFrames": [
+        670,
+        735
+      ],
+      "visibleAction": "Guest enters 653–683, opens gift 702–725, and is identified by the English caption at 728.",
+      "rawDurationSeconds": 2.56,
+      "sourceTrimSampleRangeAt48k": [
+        7200,
+        119280
+      ],
+      "startSample": 1110400,
+      "endSampleExclusive": 1222480,
+      "startFrame": 694,
+      "endFrameExclusive": 765,
+      "silenceEdit": null,
+      "tempo": 1,
+      "segmentLevelGainDb": 1.5,
+      "cues": [
+        {
+          "id": "VO_08",
+          "text": "Người nhận quà vui mừng:",
+          "startSample": 1110400,
+          "endSampleExclusive": 1175920,
+          "startFrame": 694,
+          "endFrameExclusive": 735,
+          "startSeconds": 23.1333,
+          "endSeconds": 24.4983,
+          "boundaryEvidence": "Estimated from the long low-energy area leading to the second phrase. English meets the guest caption near frame 735."
+        },
+        {
+          "id": "VO_09",
+          "text": "You made my day!",
+          "startSample": 1175920,
+          "endSampleExclusive": 1222480,
+          "startFrame": 735,
+          "endFrameExclusive": 765,
+          "startSeconds": 24.4983,
+          "endSeconds": 25.4683,
+          "boundaryEvidence": "Estimated from the long low-energy area leading to the second phrase. English meets the guest caption near frame 735."
+        }
+      ]
+    },
+    {
+      "id": "SEG_06",
+      "approvedText": "Bốn cụm MAKE, một câu chuyện!",
+      "anchorFrames": [
+        840
+      ],
+      "visibleAction": "Recap opacity is established by 850. Four rows arrive from 839 onward.",
+      "rawDurationSeconds": 2.01,
+      "sourceTrimSampleRangeAt48k": [
+        5280,
+        88080
+      ],
+      "startSample": 1337600,
+      "endSampleExclusive": 1415360,
+      "startFrame": 836,
+      "endFrameExclusive": 885,
+      "silenceEdit": {
+        "sourceSeconds": [
+          0.865,
+          1.115
+        ],
+        "finalSeconds": 0.145
+      },
+      "tempo": 1,
+      "segmentLevelGainDb": 0.3,
+      "cues": [
+        {
+          "id": "VO_10",
+          "text": "Bốn cụm MAKE, một câu chuyện!",
+          "startSample": 1337600,
+          "endSampleExclusive": 1415360,
+          "startFrame": 836,
+          "endFrameExclusive": 885,
+          "startSeconds": 27.8667,
+          "endSeconds": 29.4867,
+          "boundaryEvidence": "Scene clip placement and measured trim."
+        }
+      ]
+    },
+    {
+      "id": "SEG_07",
+      "approvedText": "Lưu lại nhé!",
+      "anchorFrames": [
+        903
+      ],
+      "visibleAction": "CTA is visible from frame 860. Bookmark lands at 908 and the visual loop begins folding at 933.",
+      "rawDurationSeconds": 1.6,
+      "sourceTrimSampleRangeAt48k": [
+        3840,
+        73680
+      ],
+      "startSample": 1420800,
+      "endSampleExclusive": 1490640,
+      "startFrame": 888,
+      "endFrameExclusive": 932,
+      "silenceEdit": null,
+      "tempo": 1,
+      "segmentLevelGainDb": -1.2,
+      "cues": [
+        {
+          "id": "VO_11",
+          "text": "Lưu lại nhé!",
+          "startSample": 1420800,
+          "endSampleExclusive": 1490640,
+          "startFrame": 888,
+          "endFrameExclusive": 932,
+          "startSeconds": 29.6,
+          "endSeconds": 31.055,
+          "boundaryEvidence": "Scene clip placement and measured trim."
+        }
+      ]
+    }
+  ]
+}

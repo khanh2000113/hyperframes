@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "font": {
+    "family": "Be Vietnam Pro",
+    "weight": 900,
+    "file": "experiments/typography-transfer-02/public/be-vietnam-pro-900.ttf",
+    "sha256": "dd0ec461782da7f4a58698b431a67c455ced7c09de9c40d7b47e61975d3ffdb",
+    "sourceGeometry": "WPF GlyphTypeface.GetGlyphOutline flattened with 0.55 font-unit tolerance. Original outlines remain editable in glyph-outlines.json."
+  },
+  "method": "For each paired outline, preserve winding direction, phase-align the perimeter correspondence, merge both arc-length vertex parameter sets, then interpolate XY values. Render with SVG even-odd fill. Split pieces share a seam at the glyph position. Unpaired holes grow from or converge to a single point.",
+  "objects": [
+    {
+      "sourceWord": "DOOR.",
+      "destination": "Hinged door",
+      "parts": [
+        {
+          "glyph": "D",
+          "sourceGeometry": "Outer contour and counter",
+          "destination": "Frame perimeter and rectangular aperture",
+          "frames": [
+            38,
+            59
+          ],
+          "method": "Local contact indentation, then two closed-contour morphs"
+        },
+        {
+          "glyph": "First O",
+          "sourceGeometry": "Outer contour and counter",
+          "destination": "Door leaf outline and inset panel border",
+          "frames": [
+            41,
+            62
+          ],
+          "method": "Two closed-contour morphs, then shared perspective projection"
+        },
+        {
+          "glyph": "Second O",
+          "sourceGeometry": "Outer contour and counter split at world y=554",
+          "destination": "Upper and lower hinge plates",
+          "frames": [
+            44,
+            64
+          ],
+          "method": "Clip into two pieces and interpolate each to a rectangle, collapsing each counter"
+        },
+        {
+          "glyph": "R",
+          "sourceGeometry": "Outer contour and counter",
+          "destination": "Lever handle",
+          "frames": [
+            46,
+            64
+          ],
+          "method": "Outer contour morph to thickened bent centerline, counter collapses at lever base"
+        }
+      ],
+      "supplementary": [
+        "Projected tinted fill inside the leaf border",
+        "Tinted aperture backing",
+        "Foreground right jamb duplicate used as an occluder",
+        "Contact marks",
+        "Period opacity follows assembly"
+      ]
+    },
+    {
+      "sourceWord": "STAIRS.",
+      "destination": "Six continuous staircase treads and risers",
+      "parts": [
+        {
+          "glyph": "S",
+          "occurrence": 1,
+          "sourceGeometry": "Outer contour",
+          "destination": "Tread and riser surface 1",
+          "frames": [
+            126,
+            138
+          ],
+          "method": "Perimeter reshapes into a rectangular step block. A and R counters collapse within their step."
+        },
+        {
+          "glyph": "T",
+          "occurrence": 2,
+          "sourceGeometry": "Outer contour",
+          "destination": "Tread and riser surface 2",
+          "frames": [
+            140,
+            149
+          ],
+          "method": "Perimeter reshapes into a rectangular step block. A and R counters collapse within their step."
+        },
+        {
+          "glyph": "A",
+          "occurrence": 3,
+          "sourceGeometry": "Outer contour and counter",
+          "destination": "Tread and riser surface 3",
+          "frames": [
+            151,
+            160
+          ],
+          "method": "Perimeter reshapes into a rectangular step block. A and R counters collapse within their step."
+        },
+        {
+          "glyph": "I",
+          "occurrence": 4,
+          "sourceGeometry": "Outer contour",
+          "destination": "Tread and riser surface 4",
+          "frames": [
+            162,
+            171
+          ],
+          "method": "Perimeter reshapes into a rectangular step block. A and R counters collapse within their step."
+        },
+        {
+          "glyph": "R",
+          "occurrence": 5,
+          "sourceGeometry": "Outer contour and counter",
+          "destination": "Tread and riser surface 5",
+          "frames": [
+            173,
+            182
+          ],
+          "method": "Perimeter reshapes into a rectangular step block. A and R counters collapse within their step."
+        },
+        {
+          "glyph": "S",
+          "occurrence": 6,
+          "sourceGeometry": "Outer contour",
+          "destination": "Tread and riser surface 6",
+          "frames": [
+            184,
+            193
+          ],
+          "method": "Perimeter reshapes into a rectangular step block. A and R counters collapse within their step."
+        }
+      ],
+      "supplementary": [
+        "Short tread highlight at every assembled top edge",
+        "Horizontal entry floor and exit deck",
+        "Dust marks from foot contacts",
+        "Period opacity follows the initial assembly"
+      ]
+    },
+    {
+      "sourceWord": "BIKE.",
+      "destination": "Rideable 2D bicycle",
+      "parts": [
+        {
+          "glyph": "B (upper)",
+          "sourceGeometry": "Upper outer portion and upper counter above y=346",
+          "destination": "Rear tire outer and inner rims",
+          "frames": [
+            228,
+            245
+          ],
+          "method": "Horizontal clipping and two closed-contour morphs"
+        },
+        {
+          "glyph": "B (lower)",
+          "sourceGeometry": "Lower outer portion and lower counter below y=346",
+          "destination": "Front tire outer and inner rims",
+          "frames": [
+            228,
+            245
+          ],
+          "method": "Horizontal clipping and two closed-contour morphs"
+        },
+        {
+          "glyph": "I",
+          "sourceGeometry": "Outer contour",
+          "destination": "Seat support",
+          "frames": [
+            231,
+            252
+          ],
+          "method": "Closed contour morph to thickened angled centerline"
+        },
+        {
+          "glyph": "K",
+          "sourceGeometry": "Outer contour",
+          "destination": "Rear frame triangle",
+          "frames": [
+            231,
+            252
+          ],
+          "method": "Closed contour morph and growing inner cutout"
+        },
+        {
+          "glyph": "E (left)",
+          "sourceGeometry": "Outer contour portion left of world x=1305",
+          "destination": "Main frame triangle",
+          "frames": [
+            234,
+            252
+          ],
+          "method": "Vertical clipping, closed contour morph, growing inner cutout"
+        },
+        {
+          "glyph": "E (right)",
+          "sourceGeometry": "Outer contour portion right of world x=1305",
+          "destination": "Fork and handlebar profile",
+          "frames": [
+            234,
+            252
+          ],
+          "method": "Vertical clipping and closed contour morph to a thickened centerline"
+        }
+      ],
+      "supplementary": [
+        "Spokes, valve marks and axle hubs",
+        "Saddle and handlebar grip line",
+        "Chain line, crank hub, crank arms and pedal pads",
+        "Triangle cutouts introduced from zero area",
+        "Period opacity follows assembly"
+      ]
+    },
+    {
+      "sourceWord": null,
+      "destination": "The O in LEARN WORDS.",
+      "parts": [
+        {
+          "glyph": "Front tire",
+          "sourceGeometry": "B-derived front tire outer and inner rings in rolling world position",
+          "destination": "Be Vietnam Pro Black O outer contour and counter",
+          "frames": [
+            318,
+            333
+          ],
+          "method": "Arc-length paired reverse morph with decreasing carry from rolling wheel and upward arc"
+        }
+      ],
+      "supplementary": [
+        "The other takeaway letters are stationary typography with animated entrance offsets and opacity",
+        "Residual bike pieces contract behind the moving character",
+        "The spokes and hub attenuate during the tire release"
+      ]
+    }
+  ]
+}

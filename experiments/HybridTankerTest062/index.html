@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hybrid Tanker A/B · Test 06.2</title>
+<style>
+html,body,main {margin:0;width:1080px;height:1920px;overflow:hidden;background:#080d16;}
+main{position:absolute;inset:0}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+</style>
+</head>
+<body>
+<main data-composition-id="HybridTankerTest062" data-width="1080" data-height="1920" data-start="0" data-duration="8" data-fps="60">
+<canvas id="scene" width="1080" height="1920" data-layout-ignore aria-label="Maritime asset comparison"></canvas>
+</main>
+<script>
+let position=0;
+window.__timelines=window.__timelines||{};
+window.__timelines.HybridTankerTest062={
+  duration:()=>8,totalDuration:()=>8,
+  seek(t){position=t;if(!window.tankerDemo?.viaRuntime)window.tankerDemo?.draw(t);return this;},
+  time(t){return t===undefined?position:this.seek(t);},
+  totalTime(t){return this.time(t);},pause(){return this;}
+};
+</script>
+<script type="module" src="composition.mjs"></script>
+</body>
+</html>

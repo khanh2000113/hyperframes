@@ -1,0 +1,20 @@
+{
+  "visual": [
+    "Four complete English examples are readable in their individual decoded QC stills. The reading holds use dark ink with coral or gold underlines. Supporting Vietnamese is smaller than the English.",
+    "The coral gift remains the focus through comparison, carry, table placement, opening and recap. The same camera pans from the shop counter to the party room and briefly reframes the entry.",
+    "The guest's party hat, shifted gaze, raised arms and placement beneath the final line identify the guest as its speaker. The cake carrier is distinct at the reveal.",
+    "The bookmark and full two-line CTA are visible at frame 916. Frames 944–959 close the box and return to the opening MAKE composition."
+  ],
+  "motion": [
+    "Carry sequence 214–335 shows alternating raised ankles, changing support and the same gift moving with the leading hand. The character settles into the placement at 332.",
+    "Arrival 508–620 shows alternating contact/swing poses, a bank into the dash, a torso counter-lean between 594 and 610 and a firm stop before the cake is placed. Sampled support strokes meet the drawn floor. No persistent one-sided limp or planted-foot sliding was apparent in the reviewed sequence.",
+    "Frames 122 and 165 show the reach changing sides. Frames 332, 405 and 620 show table placement, checklist confirmation and cake placement. The guest grasps the lid at 739 and opens the arms after it lifts. By frame 755 the guests' faces remain clear of the lid.",
+    "The revised blocking gives the guest room between the organizer and cake carrier. The helper and guest overlap briefly in depth during the guest's entry, then separate before the presentation."
+  ],
+  "issues": [
+    "The delivery evidence covers decoded frame sequences and calibrated 2D support tracks. The fore-aft gait, torque and foot geometry are stylized and no independent biomechanical analysis was performed.",
+    "HyperFrames reports SVG rotation advisories during camera/character movement. Review of the relevant decoded frames shows the dial hand centered and the gift lid moving with the opening action.",
+    "External narration is pending. Natural delivery duration, timing against the master, and voiceover quality have not been assessed.",
+    "The HyperFrames skill refresh could not reach the GitHub manifest. The checked-in local skills and installed local CLI were used."
+  ]
+}

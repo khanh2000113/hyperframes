@@ -1,0 +1,1644 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "mode": "full",
+  "modelSha256": "38b4263e04a8f9f3c08468389b3fbcac1803afccfa329f5520cddea32e1c90db",
+  "variants": {
+    "A": {
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "data": {
+        "kind": "procedural",
+        "hierarchy": [
+          {
+            "name": "Test 06.1 tanker",
+            "path": [
+              0
+            ],
+            "mesh": 0,
+            "children": []
+          }
+        ],
+        "primitives": 1,
+        "materials": [],
+        "source": {
+          "bytes": null
+        },
+        "images": [],
+        "sourceBounds": {
+          "min": [
+            -0.16300000250339508,
+            -0.008999999612569809,
+            -0.03350000083446503
+          ],
+          "max": [
+            0.16599999368190765,
+            0.06800000369548798,
+            0.03350000083446503
+          ],
+          "size": [
+            0.32899999618530273,
+            0.07700000330805779,
+            0.06700000166893005
+          ]
+        },
+        "normalizedBounds": {
+          "min": [
+            -0.16300000250339508,
+            -0.008999999612569809,
+            -0.03350000083446503
+          ],
+          "max": [
+            0.16599999368190765,
+            0.06800000369548798,
+            0.03350000083446503
+          ],
+          "size": [
+            0.32899999618530273,
+            0.07700000330805779,
+            0.06700000166893005
+          ]
+        },
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "pivotInOrientedSourceUnits": [
+          0.0014999955892562866,
+          0,
+          0
+        ],
+        "scale": 1.0000000115948247,
+        "placement": [
+          0.0015,
+          0,
+          0
+        ],
+        "anchors": {
+          "waterline": [
+            0,
+            0,
+            0
+          ],
+          "bow": [
+            0.166,
+            0,
+            0
+          ],
+          "wakeRoot": [
+            -0.153,
+            0.0018,
+            0
+          ]
+        },
+        "vertexCount": 5934,
+        "triangleCount": 1978,
+        "textureRgbaMipBytes": 0,
+        "initializationMs": 11.799999998882413
+      },
+      "initializeTotalMs": 16.799999998882413,
+      "glError": 0,
+      "preparedMs": 733.8615,
+      "determinism": [
+        {
+          "frame": 31,
+          "sha256": "c5fdfc60ebcf02e37e662652b40b93caabcffe3dbd5f3d7b2a21e34da1fe230f"
+        },
+        {
+          "frame": 195,
+          "sha256": "8f5ef044ea78dc6ecf4f51f36f9b08ece807f41e4c0e16c95613e5c186e6f240"
+        },
+        {
+          "frame": 309,
+          "sha256": "a6e0d3a4203a521e1fa1dcefeabb088ada503353b3c6592e7ccf067e6077abff"
+        },
+        {
+          "frame": 469,
+          "sha256": "ad854e175903a957022a6d9eee89e90c5c9979b752f02c75b4b9d10b047d2f88"
+        }
+      ],
+      "renderSyncMs": {
+        "samples": 30,
+        "mean": 0.17666666706403097,
+        "median": 0.19999999925494194,
+        "p95": 0.30000000074505806,
+        "max": 0.40000000037252903
+      },
+      "renderSampleFrames": [
+        0,
+        30,
+        101,
+        156,
+        198,
+        251,
+        310,
+        360,
+        419,
+        479
+      ],
+      "captureMs": {
+        "samples": 480,
+        "mean": 166.59713312499983,
+        "median": 157.21650000000045,
+        "p95": 227.10139999999956,
+        "max": 455.0253999999986
+      },
+      "fullVideoCaptureAndEncodeMs": 83382.92749999999,
+      "sampledPeakRendererJsHeapBytes": 13669368,
+      "heap": [
+        {
+          "frame": 0,
+          "jsHeapUsedBytes": 10514708
+        },
+        {
+          "frame": 30,
+          "jsHeapUsedBytes": 11331736
+        },
+        {
+          "frame": 60,
+          "jsHeapUsedBytes": 12096952
+        },
+        {
+          "frame": 90,
+          "jsHeapUsedBytes": 12902032
+        },
+        {
+          "frame": 120,
+          "jsHeapUsedBytes": 13669368
+        },
+        {
+          "frame": 150,
+          "jsHeapUsedBytes": 9439568
+        },
+        {
+          "frame": 180,
+          "jsHeapUsedBytes": 9460776
+        },
+        {
+          "frame": 210,
+          "jsHeapUsedBytes": 9449660
+        },
+        {
+          "frame": 240,
+          "jsHeapUsedBytes": 9475876
+        },
+        {
+          "frame": 270,
+          "jsHeapUsedBytes": 9538204
+        },
+        {
+          "frame": 300,
+          "jsHeapUsedBytes": 9652892
+        },
+        {
+          "frame": 330,
+          "jsHeapUsedBytes": 9742928
+        },
+        {
+          "frame": 360,
+          "jsHeapUsedBytes": 9833756
+        },
+        {
+          "frame": 390,
+          "jsHeapUsedBytes": 9894948
+        },
+        {
+          "frame": 420,
+          "jsHeapUsedBytes": 9955084
+        },
+        {
+          "frame": 450,
+          "jsHeapUsedBytes": 10028068
+        },
+        {
+          "frame": 479,
+          "jsHeapUsedBytes": 10049960
+        }
+      ],
+      "outputBytes": 9320521,
+      "errors": [],
+      "glErrors": [],
+      "browserDiagnostics": [],
+      "proceduralSourceFileBytes": 3047
+    },
+    "B": {
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "data": {
+        "kind": "gltf",
+        "hierarchy": [
+          {
+            "id": 19,
+            "name": "Oil tanker",
+            "path": [
+              19
+            ],
+            "mesh": null,
+            "children": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 0,
+            "name": "Accommodation and bridge",
+            "path": [
+              19,
+              0
+            ],
+            "mesh": 0,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 1,
+            "name": "Accommodation and bridge railings",
+            "path": [
+              19,
+              1
+            ],
+            "mesh": 1,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "name": "Aft mooring gear",
+            "path": [
+              19,
+              2
+            ],
+            "mesh": 2,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 3,
+            "name": "Anchors",
+            "path": [
+              19,
+              3
+            ],
+            "mesh": 3,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 4,
+            "name": "Cargo pipelines",
+            "path": [
+              19,
+              4
+            ],
+            "mesh": 4,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 5,
+            "name": "Catwalk",
+            "path": [
+              19,
+              5
+            ],
+            "mesh": 5,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 6,
+            "name": "Deck railings",
+            "path": [
+              19,
+              6
+            ],
+            "mesh": 6,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 7,
+            "name": "Forecastle mooring gear",
+            "path": [
+              19,
+              7
+            ],
+            "mesh": 7,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 8,
+            "name": "Foremast",
+            "path": [
+              19,
+              8
+            ],
+            "mesh": 8,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 9,
+            "name": "Free-fall lifeboat",
+            "path": [
+              19,
+              9
+            ],
+            "mesh": 9,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 10,
+            "name": "Free-fall lifeboat ramp",
+            "path": [
+              19,
+              10
+            ],
+            "mesh": 10,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 11,
+            "name": "Funnel",
+            "path": [
+              19,
+              11
+            ],
+            "mesh": 11,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 12,
+            "name": "Hose crane 1",
+            "path": [
+              19,
+              12
+            ],
+            "mesh": 12,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 13,
+            "name": "Hose crane 2",
+            "path": [
+              19,
+              13
+            ],
+            "mesh": 13,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 14,
+            "name": "Hull",
+            "path": [
+              19,
+              14
+            ],
+            "mesh": 14,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 15,
+            "name": "Propeller",
+            "path": [
+              19,
+              15
+            ],
+            "mesh": 15,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 16,
+            "name": "Radar mast",
+            "path": [
+              19,
+              16
+            ],
+            "mesh": 16,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 17,
+            "name": "Rudder",
+            "path": [
+              19,
+              17
+            ],
+            "mesh": 17,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 18,
+            "name": "Tank hatches and vents",
+            "path": [
+              19,
+              18
+            ],
+            "mesh": 18,
+            "children": [],
+            "worldMatrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "primitives": 43,
+        "materials": [
+          {
+            "index": 0,
+            "name": "White deckhouse with windows",
+            "roughness": 0.36,
+            "metallic": 0,
+            "textureSlots": [
+              0,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 1,
+            "name": "White superstructure paint",
+            "roughness": 0.41999998688697815,
+            "metallic": 0,
+            "textureSlots": [
+              2,
+              1,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 2,
+            "name": "Grey non-slip deck",
+            "roughness": 0.699999988079071,
+            "metallic": 0,
+            "textureSlots": [
+              4,
+              3,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 3,
+            "name": "White paint",
+            "roughness": 0.41999998688697815,
+            "metallic": 0,
+            "textureSlots": [
+              5,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 4,
+            "name": "Bridge front windows in white frame",
+            "roughness": 0.20000000298023224,
+            "metallic": 0,
+            "textureSlots": [
+              6,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 5,
+            "name": "Dark grey paint",
+            "roughness": 0.5,
+            "metallic": 0,
+            "textureSlots": [
+              7,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 6,
+            "name": "Steel wire rope",
+            "roughness": 0.3499999940395355,
+            "metallic": 0.8999999761581421,
+            "textureSlots": [
+              8,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 7,
+            "name": "Black paint",
+            "roughness": 0.5,
+            "metallic": 0,
+            "textureSlots": [
+              9,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 8,
+            "name": "Black anchor paint",
+            "roughness": 0.550000011920929,
+            "metallic": 0,
+            "textureSlots": [
+              10,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 9,
+            "name": "Red paint",
+            "roughness": 0.4399999976158142,
+            "metallic": 0,
+            "textureSlots": [
+              11,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 10,
+            "name": "Steel grating",
+            "roughness": 0.44999998807907104,
+            "metallic": 0.699999988079071,
+            "textureSlots": [
+              13,
+              12,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 11,
+            "name": "White navigation light",
+            "roughness": 0.20000000298023224,
+            "metallic": 0,
+            "textureSlots": [
+              14,
+              null,
+              null,
+              null,
+              14
+            ]
+          },
+          {
+            "index": 12,
+            "name": "Orange gelcoat",
+            "roughness": 0.2199999988079071,
+            "metallic": 0,
+            "textureSlots": [
+              15,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 13,
+            "name": "Blue paint",
+            "roughness": 0.44999998807907104,
+            "metallic": 0,
+            "textureSlots": [
+              16,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 14,
+            "name": "Funnel top black",
+            "roughness": 0.6000000238418579,
+            "metallic": 0,
+            "textureSlots": [
+              17,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 15,
+            "name": "Yellow paint",
+            "roughness": 0.41999998688697815,
+            "metallic": 0,
+            "textureSlots": [
+              18,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 16,
+            "name": "Antifouling red bottom paint",
+            "roughness": 0.699999988079071,
+            "metallic": 0,
+            "textureSlots": [
+              20,
+              19,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 17,
+            "name": "Red hull paint",
+            "roughness": 0.54,
+            "metallic": 0,
+            "textureSlots": [
+              21,
+              19,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 18,
+            "name": "Green deck paint",
+            "roughness": 0.6200000047683716,
+            "metallic": 0,
+            "textureSlots": [
+              22,
+              3,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 19,
+            "name": "Propeller bronze",
+            "roughness": 0.23999999463558197,
+            "metallic": 1,
+            "textureSlots": [
+              23,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "index": 20,
+            "name": "Radar scanner",
+            "roughness": 0.4000000059604645,
+            "metallic": 0,
+            "textureSlots": [
+              24,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        "images": [
+          {
+            "image": 0,
+            "name": "sh301_windows_white",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 1024,
+            "height": 1024,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 5592404
+          },
+          {
+            "image": 2,
+            "name": "sh301_house_white",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 1024,
+            "height": 1024,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 5592404
+          },
+          {
+            "image": 1,
+            "name": "sh301_house_n",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 1024,
+            "height": 1024,
+            "transfer": "linear",
+            "allocatedRgbaMipBytes": 5592404
+          },
+          {
+            "image": 4,
+            "name": "sh301_deck_grey",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 3,
+            "name": "sh301_deck_n",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 1024,
+            "height": 1024,
+            "transfer": "linear",
+            "allocatedRgbaMipBytes": 5592404
+          },
+          {
+            "image": 5,
+            "name": "fc3f48446582ba96",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 6,
+            "name": "sh301_bridge_white",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 1024,
+            "height": 1024,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 5592404
+          },
+          {
+            "image": 7,
+            "name": "a6566186c7844aee",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 8,
+            "name": "ad60cd8ba5c9d8a0",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 9,
+            "name": "725cba061efd6da7",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 10,
+            "name": "2ac8e3295f9ba6d7",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 11,
+            "name": "d70c37fcf0161fc1",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 13,
+            "name": "sh301_grating",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 12,
+            "name": "sh301_grating_n",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "linear",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 14,
+            "name": "73790ea4629026f5",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 15,
+            "name": "sh301_gelcoat_orange",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 16,
+            "name": "7a2696596a45c1f1",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 17,
+            "name": "6f2dc12cfbbdedd1",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 18,
+            "name": "0fd7421ae6fc535e",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 20,
+            "name": "sh301_antifouling",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 19,
+            "name": "sh301_hull_n",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 1024,
+            "height": 1024,
+            "transfer": "linear",
+            "allocatedRgbaMipBytes": 5592404
+          },
+          {
+            "image": 21,
+            "name": "sh301_hull_red",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 1024,
+            "height": 1024,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 5592404
+          },
+          {
+            "image": 22,
+            "name": "sh301_deck_green",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 1024,
+            "height": 1024,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 5592404
+          },
+          {
+            "image": 23,
+            "name": "a73a7206d96b5f9b",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          },
+          {
+            "image": 24,
+            "name": "bc4cf40f098ac482",
+            "originalWidth": 2048,
+            "originalHeight": 2048,
+            "width": 512,
+            "height": 512,
+            "transfer": "sRGB",
+            "allocatedRgbaMipBytes": 1398100
+          }
+        ],
+        "source": {
+          "bytes": 7400852,
+          "generator": "Khronos glTF Blender I/O v5.2.40",
+          "copyright": "Authored by Innerscene Corp (innerscene.com). Public domain: dedicated under CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/. Free to use, modify and redistribute for any purpose, with no credit required.",
+          "animations": 0,
+          "extensions": [
+            "KHR_materials_emissive_strength"
+          ]
+        },
+        "sourceBounds": {
+          "min": [
+            -1.2000000476837158,
+            0,
+            -22.200000762939453
+          ],
+          "max": [
+            246.5,
+            48.099998474121094,
+            22.200000762939453
+          ],
+          "size": [
+            247.70000004768372,
+            48.099998474121094,
+            44.400001525878906
+          ]
+        },
+        "normalizedBounds": {
+          "min": [
+            -0.16300000250339508,
+            -0.01912636309862137,
+            -0.029486477375030518
+          ],
+          "max": [
+            0.16599999368190765,
+            0.04476099833846092,
+            0.029486477375030518
+          ],
+          "size": [
+            0.32899999618530273,
+            0.06388736143708229,
+            0.058972954750061035
+          ]
+        },
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "pivotInOrientedSourceUnits": [
+          122.64999997615814,
+          14.4,
+          0
+        ],
+        "scale": 0.0013282196202529899,
+        "placement": [
+          0.0015,
+          0,
+          0
+        ],
+        "anchors": {
+          "waterline": [
+            0,
+            0,
+            0
+          ],
+          "bow": [
+            0.166,
+            0,
+            0
+          ],
+          "wakeRoot": [
+            -0.153,
+            0.0018,
+            0
+          ],
+          "paintSeam": [
+            0.0030938635759708037,
+            0,
+            0
+          ],
+          "aftAttachment": [
+            -0.15210859905059104,
+            0.011422688734175712,
+            0
+          ]
+        },
+        "vertexCount": 62538,
+        "triangleCount": 46244,
+        "textureRgbaMipBytes": 68506932,
+        "initializationMs": 1156.5999999996275
+      },
+      "initializeTotalMs": 1719.0999999996275,
+      "glError": 0,
+      "preparedMs": 2958.2825999999914,
+      "determinism": [
+        {
+          "frame": 31,
+          "sha256": "831273bb198cd33d2d99dab7f53c5099e96c9c1eae344011717158c63a001f29"
+        },
+        {
+          "frame": 195,
+          "sha256": "afed9d4926c6ccd617ce6220333a3fe75c1df06da695e426bd8425688d1e2092"
+        },
+        {
+          "frame": 309,
+          "sha256": "a38ede83906bba03b3db98a77ca0dbd8ca47c1c4f990b4b6cd19e126786414e1"
+        },
+        {
+          "frame": 469,
+          "sha256": "c2f7e393b293c269f0da4eb9b74690d5eb383edb363b55f224bde512b03574fd"
+        }
+      ],
+      "renderSyncMs": {
+        "samples": 30,
+        "mean": 0.2799999999503295,
+        "median": 0.2999999988824129,
+        "p95": 0.5,
+        "max": 0.599999999627471
+      },
+      "renderSampleFrames": [
+        0,
+        30,
+        101,
+        156,
+        198,
+        251,
+        310,
+        360,
+        419,
+        479
+      ],
+      "captureMs": {
+        "samples": 480,
+        "mean": 157.53849875000012,
+        "median": 152.85469999999623,
+        "p95": 218.1652000000031,
+        "max": 353.9514999999956
+      },
+      "fullVideoCaptureAndEncodeMs": 78441.5335,
+      "sampledPeakRendererJsHeapBytes": 68202412,
+      "heap": [
+        {
+          "frame": 0,
+          "jsHeapUsedBytes": 60870820
+        },
+        {
+          "frame": 30,
+          "jsHeapUsedBytes": 62583600
+        },
+        {
+          "frame": 60,
+          "jsHeapUsedBytes": 64244028
+        },
+        {
+          "frame": 90,
+          "jsHeapUsedBytes": 65969412
+        },
+        {
+          "frame": 120,
+          "jsHeapUsedBytes": 67126180
+        },
+        {
+          "frame": 150,
+          "jsHeapUsedBytes": 68202412
+        },
+        {
+          "frame": 180,
+          "jsHeapUsedBytes": 18931476
+        },
+        {
+          "frame": 210,
+          "jsHeapUsedBytes": 19127168
+        },
+        {
+          "frame": 240,
+          "jsHeapUsedBytes": 19499604
+        },
+        {
+          "frame": 270,
+          "jsHeapUsedBytes": 19837548
+        },
+        {
+          "frame": 300,
+          "jsHeapUsedBytes": 19443768
+        },
+        {
+          "frame": 330,
+          "jsHeapUsedBytes": 19788968
+        },
+        {
+          "frame": 360,
+          "jsHeapUsedBytes": 20074492
+        },
+        {
+          "frame": 390,
+          "jsHeapUsedBytes": 19645988
+        },
+        {
+          "frame": 420,
+          "jsHeapUsedBytes": 19919588
+        },
+        {
+          "frame": 450,
+          "jsHeapUsedBytes": 20195820
+        },
+        {
+          "frame": 479,
+          "jsHeapUsedBytes": 20466872
+        }
+      ],
+      "outputBytes": 10610544,
+      "errors": [],
+      "glErrors": [],
+      "browserDiagnostics": []
+    }
+  },
+  "identicalPoseCameraAndAnchorFrames": 480,
+  "masterProbe": {
+    "A": {
+      "file": "test06_2_procedural_tanker.mp4",
+      "bytes": 9320521,
+      "sha256": "44c826ea89f83133f0c2f312a7d89bd64b133a3c7fed7eece6a53fad1c54d32c",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "60/1",
+        "nb_read_frames": "480",
+        "duration": "8.000000"
+      }
+    },
+    "B": {
+      "file": "test06_2_detailed_tanker.mp4",
+      "bytes": 10610544,
+      "sha256": "2527101e6347afb8b5c7b6781f86673de0885ae66180f22a7e0c0a457eed6f53",
+      "stream": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "60/1",
+        "nb_read_frames": "480",
+        "duration": "8.000000"
+      }
+    }
+  },
+  "comparisonProbe": {
+    "file": "test06_2_ab_comparison.mp4",
+    "bytes": 19738127,
+    "sha256": "fcd64bc63d5549f64cd7f29a74d87becaa82ec6b5c41c68607c6501bf1770f61",
+    "stream": {
+      "codec_name": "h264",
+      "width": 2160,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "60/1",
+      "nb_read_frames": "480",
+      "duration": "8.000000"
+    }
+  },
+  "measurementScope": {
+    "assetInitialization": "Browser wall time from variant-local byte decode/procedural generation through upload and gl.finish. Excludes browser boot, Node file read and injection.",
+    "renderSyncMs": "Browser time for draw and gl.finish, three runs per representative frame before full capture.",
+    "captureMs": "Wall time for HyperFrames seek and full-resolution CDP PNG capture, excluding FFmpeg stdin backpressure.",
+    "fullVideoCaptureAndEncodeMs": "Wall time through the capture loop and FFmpeg completion, excluding loading, warm-up and audit.",
+    "peakMemory": "Sampled renderer JavaScript heap only, on frames 0,30,...,450,479. Browser process and GPU peak memory were not measured.",
+    "textureRgbaMipBytes": "Estimated model texture storage from allocated RGBA8/SRGB8_ALPHA8 image mip sizes. Driver overhead and common environment textures excluded.",
+    "assetSize": "Detailed size is original GLB on disk. Procedural source size is vessel.mjs and includes shared pose/wake definitions."
+  },
+  "platform": {
+    "node": "v26.13.1",
+    "chrome": "158.0.8127.109",
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "sequentialOrder": [
+      "A",
+      "B"
+    ]
+  },
+  "fullDecodeWithFfmpegXerror": "passed for all three videos",
+  "x264Crf": 18
+}

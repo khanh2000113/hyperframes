@@ -1,0 +1,145 @@
+{
+  "sample_rate": 48000,
+  "fps": 60,
+  "channels": 2,
+  "seed": 20607,
+  "source_peak_dbfs": -5.462,
+  "cues": [
+    {
+      "frame": 8,
+      "time_seconds": 0.133333333,
+      "start_sample": 6400,
+      "duration_seconds": 0.48,
+      "sound": "filament",
+      "visual_event": "Writing head first becomes visible"
+    },
+    {
+      "frame": 76,
+      "time_seconds": 1.266666667,
+      "start_sample": 60800,
+      "duration_seconds": 0.44,
+      "sound": "tick",
+      "visual_event": "The fourth numeral closes"
+    },
+    {
+      "frame": 120,
+      "time_seconds": 2.0,
+      "start_sample": 96000,
+      "duration_seconds": 0.78,
+      "sound": "seat",
+      "visual_event": "Zero moves toward the disc centerline"
+    },
+    {
+      "frame": 162,
+      "time_seconds": 2.7,
+      "start_sample": 129600,
+      "duration_seconds": 0.49,
+      "sound": "chip",
+      "visual_event": "Last disc groove locks"
+    },
+    {
+      "frame": 187,
+      "time_seconds": 3.116666667,
+      "start_sample": 149600,
+      "duration_seconds": 1.03,
+      "sound": "air",
+      "visual_event": "Disc releases into four waveform lanes"
+    },
+    {
+      "frame": 230,
+      "time_seconds": 3.833333333,
+      "start_sample": 184000,
+      "duration_seconds": 0.62,
+      "sound": "filament",
+      "visual_event": "Waveform clears the last groove"
+    },
+    {
+      "frame": 273,
+      "time_seconds": 4.55,
+      "start_sample": 218400,
+      "duration_seconds": 0.61,
+      "sound": "air",
+      "visual_event": "Ribbon starts to resolve into the tallest data columns"
+    },
+    {
+      "frame": 301,
+      "time_seconds": 5.016666667,
+      "start_sample": 240800,
+      "duration_seconds": 0.39,
+      "sound": "tick",
+      "visual_event": "Left column bank nears its upper register"
+    },
+    {
+      "frame": 322,
+      "time_seconds": 5.366666667,
+      "start_sample": 257600,
+      "duration_seconds": 0.72,
+      "sound": "seat",
+      "visual_event": "Last columns settle"
+    },
+    {
+      "frame": 449,
+      "time_seconds": 7.483333333,
+      "start_sample": 359200,
+      "duration_seconds": 0.7,
+      "sound": "air",
+      "visual_event": "Column strips spread into printed panels"
+    },
+    {
+      "frame": 493,
+      "time_seconds": 8.216666667,
+      "start_sample": 394400,
+      "duration_seconds": 0.53,
+      "sound": "chip",
+      "visual_event": "First face rotates toward the cube"
+    },
+    {
+      "frame": 529,
+      "time_seconds": 8.816666667,
+      "start_sample": 423200,
+      "duration_seconds": 0.6,
+      "sound": "tick",
+      "visual_event": "Middle cube faces seat along their fold edges"
+    },
+    {
+      "frame": 548,
+      "time_seconds": 9.133333333,
+      "start_sample": 438400,
+      "duration_seconds": 0.84,
+      "sound": "seat",
+      "visual_event": "Last cube face seats"
+    },
+    {
+      "frame": 603,
+      "time_seconds": 10.05,
+      "start_sample": 482400,
+      "duration_seconds": 1.45,
+      "sound": "air",
+      "visual_event": "Cube faces peel into the aperture"
+    },
+    {
+      "frame": 711,
+      "time_seconds": 11.85,
+      "start_sample": 568800,
+      "duration_seconds": 0.96,
+      "sound": "cross",
+      "visual_event": "Lens passes the aperture plane"
+    },
+    {
+      "frame": 750,
+      "time_seconds": 12.5,
+      "start_sample": 600000,
+      "duration_seconds": 0.82,
+      "sound": "filament",
+      "visual_event": "Aperture strips repack into the final year"
+    },
+    {
+      "frame": 812,
+      "time_seconds": 13.533333333,
+      "start_sample": 649600,
+      "duration_seconds": 1.46,
+      "sound": "resolve",
+      "visual_event": "2027 finishes assembling and the light clears the letterforms"
+    }
+  ]
+}

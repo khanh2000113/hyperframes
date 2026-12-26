@@ -1,0 +1,145 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 1.721,
+        "selector": "#world > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(8) > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 624.17,
+          "top": 888.8,
+          "right": 715.13,
+          "bottom": 962.88,
+          "width": 90.96,
+          "height": 74.08
+        },
+        "containerSelector": "#world > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(9) > text:nth-of-type(1)",
+        "text": "get",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {
+          "data-lesson-text": "tile-2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 624.17,
+          "y": 888.8,
+          "width": 90.96,
+          "height": 74.08
+        },
+        "firstSeen": 1.721,
+        "lastSeen": 1.721,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.721
+        ]
+      }
+    ],
+    "duration": 28,
+    "samples": [
+      0,
+      1.8,
+      4.8,
+      7.3,
+      11,
+      13.8,
+      17.6,
+      19.6,
+      22,
+      24.1,
+      27.8
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0,
+      4.8,
+      13.8,
+      19.6,
+      27.8
+    ],
+    "checked": 24,
+    "passed": 24
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 224
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "67546093-3f70-4e13-a093-3e7dd32577c0",
+    "revision": null,
+    "report": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\.hyperframes\\artifacts\\checks\\67546093-3f70-4e13-a093-3e7dd32577c0.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.9.15",
+    "updateAvailable": false
+  }
+}

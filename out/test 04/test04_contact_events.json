@@ -1,0 +1,259 @@
+{
+  "fps": 30,
+  "coordinateSpace": "720 × 1280 design units, before one camera transform",
+  "events": [
+    {
+      "id": "STOP_BRACE",
+      "startFrame": 24,
+      "contactFrame": 30,
+      "releaseFrame": 46,
+      "seconds": 1,
+      "contactWorldPosition": [
+        278.0878547067223,
+        765
+      ],
+      "limb": "Forward wrist; both ankles planted",
+      "object": "S and near ground",
+      "forceDirection": [
+        1,
+        0
+      ],
+      "characterPose": "Decelerates into a split stance. Hips sink and torso leans into S while the free arm counterbalances.",
+      "glyphResponse": "Compact outline warp peaks at F38. T, O and P receive smaller staggered reactions.",
+      "cameraResponse": "Short horizontal recoil and small pullback.",
+      "sfxFrames": [
+        26,
+        30,
+        34,
+        46
+      ],
+      "sfxSeconds": [
+        0.8666666666666667,
+        1,
+        1.1333333333333333,
+        1.5333333333333334
+      ]
+    },
+    {
+      "id": "LETTER_PLATFORM_LANDING",
+      "startFrame": 77,
+      "contactFrame": 85,
+      "releaseFrame": 108,
+      "seconds": 2.8333333333333335,
+      "contactWorldPosition": [
+        277.4998160822598,
+        823.4897335935922
+      ],
+      "limb": "Leading foot on the W upper stroke",
+      "object": "W",
+      "forceDirection": [
+        0,
+        1
+      ],
+      "characterPose": "Leading foot lands on the transformed stroke. Pelvis drops further through F88 and recovers before the transfer.",
+      "glyphResponse": "W briefly compresses downward and tips under load before recovery.",
+      "cameraResponse": "Opens framing for WORD BY WORD and reacts to the landing.",
+      "sfxFrames": [
+        85,
+        109
+      ],
+      "sfxSeconds": [
+        2.8333333333333335,
+        3.6333333333333333
+      ]
+    },
+    {
+      "id": "PORTAL_TAKEOFF",
+      "startFrame": 119,
+      "contactFrame": 131,
+      "releaseFrame": 133,
+      "seconds": 4.366666666666666,
+      "contactWorldPosition": [
+        352.3068128549912,
+        860.84
+      ],
+      "limb": "Near and far feet on the short ledge",
+      "object": "Ledge",
+      "forceDirection": [
+        0.42,
+        -0.91
+      ],
+      "characterPose": "Catches the ledge, lowers the hips, extends through the support, then tucks the legs.",
+      "glyphResponse": "The O is separated and expands out of the related WORD outlines.",
+      "cameraResponse": "Looks ahead and follows the upward arc.",
+      "sfxFrames": [
+        119,
+        128,
+        135
+      ],
+      "sfxSeconds": [
+        3.966666666666667,
+        4.266666666666667,
+        4.5
+      ]
+    },
+    {
+      "id": "PORTAL_PASSAGE",
+      "startFrame": 138,
+      "contactFrame": 151,
+      "releaseFrame": 177,
+      "seconds": 5.033333333333333,
+      "contactWorldPosition": [
+        679,
+        750.1636693453083
+      ],
+      "limb": "Whole articulated character",
+      "object": "O inner contour",
+      "forceDirection": [
+        1,
+        0
+      ],
+      "characterPose": "Passes behind the lip, through the counter, and then extends for the far-side landing.",
+      "glyphResponse": "The true contour is the live destination clip until it covers the whole screen.",
+      "cameraResponse": "Follows the actor into the counter and eases into the far world.",
+      "sfxFrames": [
+        135,
+        192
+      ],
+      "sfxSeconds": [
+        4.5,
+        6.4
+      ]
+    },
+    {
+      "id": "WORD_GROUP_GRAB",
+      "startFrame": 206,
+      "contactFrame": 215,
+      "releaseFrame": 252,
+      "seconds": 7.166666666666667,
+      "contactWorldPosition": [
+        1089.8161374379645,
+        804
+      ],
+      "limb": "Forward wrist",
+      "object": "C left outline",
+      "forceDirection": [
+        -1,
+        0
+      ],
+      "characterPose": "Front wrist seats on C. The rear arm balances the leaning torso.",
+      "glyphResponse": "C and H remain in resistance briefly, linked at one horizontal displacement.",
+      "cameraResponse": "Holds a readable diagonal view of wrist and stance.",
+      "sfxFrames": [
+        215,
+        221
+      ],
+      "sfxSeconds": [
+        7.166666666666667,
+        7.366666666666666
+      ]
+    },
+    {
+      "id": "WORD_GROUP_PULL",
+      "startFrame": 221,
+      "contactFrame": 227,
+      "releaseFrame": 252,
+      "seconds": 7.566666666666666,
+      "contactWorldPosition": [
+        1089.8161374379645,
+        804
+      ],
+      "limb": "Forward wrist and alternate planted feet",
+      "object": "Linked C and H",
+      "forceDirection": [
+        -1,
+        0
+      ],
+      "characterPose": "Hips move back before the glyph pair accelerates. Each backward step ends on a fixed ground position.",
+      "glyphResponse": "The linked pair catches at F246. Remaining glyphs settle with staggered residual movement.",
+      "cameraResponse": "Tracks the pull left and reacts at the magnetic catch.",
+      "sfxFrames": [
+        221,
+        229,
+        246,
+        254,
+        263
+      ],
+      "sfxSeconds": [
+        7.366666666666666,
+        7.633333333333334,
+        8.2,
+        8.466666666666667,
+        8.766666666666667
+      ]
+    },
+    {
+      "id": "FINAL_LOCK",
+      "startFrame": 299,
+      "contactFrame": 304,
+      "releaseFrame": 320,
+      "seconds": 10.133333333333333,
+      "contactWorldPosition": [
+        802.7676923076923,
+        726.6373539117485
+      ],
+      "limb": "Rear foot on the I cap, front foot braced on N",
+      "object": "I, then adjacent letters",
+      "forceDirection": [
+        0,
+        1
+      ],
+      "characterPose": "After landing at F288, the figure shifts weight onto I while the opposite foot stays supported by N.",
+      "glyphResponse": "A 29-unit I seat closes by F309, followed by an underline completion and staggered typographic recoil.",
+      "cameraResponse": "Brief pressure reaction, then a continuous final pullback.",
+      "sfxFrames": [
+        288,
+        304,
+        309
+      ],
+      "sfxSeconds": [
+        9.6,
+        10.133333333333333,
+        10.3
+      ]
+    }
+  ],
+  "metrics": {
+    "principalWristStop": {
+      "frame": 30,
+      "error": 0
+    },
+    "principalWristPull": {
+      "frame": 215,
+      "error": 0
+    },
+    "platformWPlant": {
+      "frame": 85,
+      "error": 0
+    },
+    "finalCapsIFootAndNFoot": {
+      "frame": 288,
+      "error": 0
+    },
+    "allAnkleTargets": {
+      "frame": 0,
+      "error": 0
+    },
+    "priorPullAnkleTargetError": {
+      "frame": 226,
+      "error": 0.004695392092521256
+    },
+    "updatedPullAnkleTargetError": {
+      "frame": 215,
+      "error": 0
+    },
+    "lastMaskedFrame": 176,
+    "screenCornersInsideCounter": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "unsupportedPullFrames": [],
+    "minimumGroundKneeClearanceIncludingStroke": 1.1740736659726418,
+    "projectedCameraCenterStep": {
+      "frame": 184,
+      "error": 13.097737287446664
+    }
+  }
+}

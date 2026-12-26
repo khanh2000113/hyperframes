@@ -1,0 +1,86 @@
+{
+  "originalMasterSha256": "3d36c7a52f60fe3bea95063712919d03c47edaf94bf3712d4a2ffede5223dca7",
+  "measurementResolution": "270\u00d7480 grayscale",
+  "loopWindow": [
+    {
+      "from": 835,
+      "to": 836,
+      "meanLumaDifference": 0.5648611111111111
+    },
+    {
+      "from": 836,
+      "to": 837,
+      "meanLumaDifference": 0.32472222222222225
+    },
+    {
+      "from": 837,
+      "to": 838,
+      "meanLumaDifference": 0.1680246913580247
+    },
+    {
+      "from": 838,
+      "to": 839,
+      "meanLumaDifference": 0.01968364197530864
+    },
+    {
+      "from": 839,
+      "to": 0,
+      "meanLumaDifference": 0.06358024691358025
+    },
+    {
+      "from": 0,
+      "to": 1,
+      "meanLumaDifference": 0.007808641975308642
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "meanLumaDifference": 0.02122685185185185
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "meanLumaDifference": 0.04399691358024691
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "meanLumaDifference": 0.09596450617283951
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "meanLumaDifference": 0.2983564814814815
+    }
+  ],
+  "approvedBEncodedSamples": [
+    {
+      "frame": 211,
+      "encodedMeanLumaDifference": 0.0876929012345679
+    },
+    {
+      "frame": 259,
+      "encodedMeanLumaDifference": 0.03895833333333333
+    },
+    {
+      "frame": 290,
+      "encodedMeanLumaDifference": 0.03517746913580247
+    },
+    {
+      "frame": 314,
+      "encodedMeanLumaDifference": 0.03973765432098766
+    },
+    {
+      "frame": 326,
+      "encodedMeanLumaDifference": 0.03348765432098765
+    },
+    {
+      "frame": 344,
+      "encodedMeanLumaDifference": 0.03225308641975309
+    },
+    {
+      "frame": 389,
+      "encodedMeanLumaDifference": 0.04388888888888889
+    }
+  ]
+}

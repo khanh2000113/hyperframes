@@ -1,0 +1,88 @@
+{
+  "selectedSource": {
+    "productionPath": "C:\\Github\\hyperframes\\examples\\core-verb-get\\src\\Art.tsx",
+    "component": "Person",
+    "revision": "54b37fedd",
+    "sha256": "EB3F9A9AE2C94C38C7AE182C482BC0E706764CCB1691001671163CA7CE2E4CA7",
+    "usage": "Series 2 Core Verb GET episode. Geometry checked against local published hook still and the source archived in core_verb_get_source.zip.",
+    "evidencePath": "C:\\Github\\hyperframes\\shared-data\\core_verb_get_stills\\beat-01-hook.png",
+    "lineage": "origin/survival-english-shotcraft at b7649b87d, examples/survival-english-shotcraft/src/Art.tsx Person. VISUAL_TEMPLATE_S2.md points to that branch; the released Core Verb GET implementation preserves the same neutral head, torso, and limb paths."
+  },
+  "identityStatus": "Production geometry validated. Faceless interpretation derived from the confirmed Series 2 full-body source, with the white head and original shirt silhouette.",
+  "candidateReview": [
+    {
+      "path": "C:\\Github\\hyperframes\\examples\\core-verb-get\\src\\Art.tsx",
+      "evidence": "Matching source in the Series 2 production release and rendered still. Strongest documented production source."
+    },
+    {
+      "path": "C:\\Github\\MOTION_GRAPHIC_V3\\pilot-01\\src\\stickman.js",
+      "evidence": "R&D pilot rig documented as using the 34-radius thin-line faceless asset. Same lineage as Test 03, with no evidence that it supersedes the template's published Series 2 Person."
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\skills\\video-shotcraft-main\\videocodex\\public\\assets\\stickman.svg",
+      "evidence": "Alternate faceless line figure with radius 34 and no torso shell. Available as a tool asset, distinct from the Series 2 production character."
+    }
+  ],
+  "geometry": {
+    "headDiameter": 124,
+    "headStroke": 8,
+    "limbStroke": 8,
+    "headFill": "#FFFFFF",
+    "originalTorsoFill": "#FFE4DE",
+    "testTorsoFill": "#E8DDF9",
+    "ink": "#141416",
+    "shellPathMatched": true,
+    "collarPathMatched": true,
+    "shoulderAnchors": [
+      [
+        -48,
+        115
+      ],
+      [
+        43,
+        115
+      ]
+    ],
+    "hipAnchors": [
+      [
+        -11,
+        210
+      ],
+      [
+        14,
+        210
+      ]
+    ],
+    "neutralAnkleY": 318,
+    "neutralVerticalHipToAnkle": 108,
+    "legs": [
+      [
+        64.88451279,
+        58.52349955
+      ],
+      [
+        69.07966416,
+        51.62363799
+      ]
+    ],
+    "arms": [
+      [
+        44.45011249,
+        49.25761362
+      ],
+      [
+        50.63718989,
+        49.10320763
+      ]
+    ],
+    "armMethod": "Quadratic midpoints from the source neutral arms provide the elbow sites and exact neutral curves. Articulated poses solve two fixed links and reconstruct each curve through the elbow."
+  },
+  "adaptations": [
+    "Head marks removed for the requested faceless version. White fill and circular outline use the production values.",
+    "Original rounded shirt retained with a tint of the required violet accent.",
+    "New IK and contact tracking preserve the neutral anatomical anchors while changing poses."
+  ],
+  "sheet": "C:\\Github\\hyperframes\\out\\test04_character_identity_sheet.png",
+  "reviewEvidence": "Pose sheet was rendered and visually inspected before the full animation render. It includes same-scale source and adapted anatomy, four action poses, and a baseline rig comparison normalized by body height.",
+  "limitation": "The local history verifies the Series 2 released production model. No distinct production-approved faceless master with this full-body geometry or separate approval record was found."
+}

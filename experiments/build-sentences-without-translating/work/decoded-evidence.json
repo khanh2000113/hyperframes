@@ -1,0 +1,108 @@
+{
+  "master": "C:\\Github\\hyperframes\\out\\build_sentences_without_translating.mp4",
+  "sizeBytes": 5840019,
+  "sha256": "1ef070034dfdfc2897d27bc888c0cadfbecf053163cce22dffe2f7afc646c42b",
+  "ffprobe": {
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "pixelFormat": "yuv420p",
+    "reportedFps": "30/1",
+    "decodedFrames": 900,
+    "durationSeconds": 30.0,
+    "audioCodec": "aac",
+    "channels": 2,
+    "sampleRate": 48000,
+    "audioDurationSeconds": 30.0
+  },
+  "encoderCrfFromH264Sei": 18.0,
+  "fullDecodePassed": true,
+  "stills": [
+    {
+      "path": "C:\\Github\\hyperframes\\out\\build_sentences_qc_01.png",
+      "frame": 250,
+      "seconds": 8.333333333333334,
+      "shows": "coffee sentence",
+      "copy": "I'd like a coffee, please."
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\build_sentences_qc_02.png",
+      "frame": 450,
+      "seconds": 15.0,
+      "shows": "station sentence",
+      "copy": "I'm looking for the station."
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\build_sentences_qc_03.png",
+      "frame": 674,
+      "seconds": 22.466666666666665,
+      "shows": "help sentence and pointing",
+      "copy": "Could you help me find it?"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\build_sentences_qc_04.png",
+      "frame": 829,
+      "seconds": 27.633333333333333,
+      "shows": "bookmark and takeaway",
+      "copy": "SAVE THIS SPEAKING TRICK!"
+    }
+  ],
+  "decodedReviewFrameMap": [
+    0,
+    54,
+    74,
+    79,
+    90,
+    120,
+    147,
+    168,
+    181,
+    198,
+    209,
+    250,
+    289,
+    303,
+    332,
+    382,
+    394,
+    408,
+    418,
+    450,
+    500,
+    510,
+    526,
+    552,
+    570,
+    586,
+    598,
+    607,
+    618,
+    647,
+    652,
+    674,
+    746,
+    767,
+    786,
+    807,
+    823,
+    829,
+    851,
+    869,
+    884,
+    899
+  ],
+  "loop": {
+    "framesCompared": [
+      0,
+      899
+    ],
+    "meanAbsoluteRgbChannelErrorOn255Scale": 0.160453,
+    "percentChannelSamplesDifferingByMoreThan8Levels": 0.076646
+  },
+  "audio": {
+    "samplePeakDbfs": -16.3,
+    "sourcePeakDbfs": -16.055483191737835,
+    "cues": 25,
+    "quietFramesOutsideCueMargins": 685
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "path": "C:\\Github\\hyperframes\\out\\test 05.3\\reanimate_character_cross_engine_test_05_3.mp4",
+  "fileBytes": 776365,
+  "durationSeconds": 6.0,
+  "picture": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "nb_read_frames": "180",
+    "duration": "6.000000",
+    "pix_fmt": "yuv420p"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "profile": "LC",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "duration": "6.000000"
+  },
+  "x264CrfFromSei": 18.0,
+  "blankFrameDetection": {
+    "decodedFrames": 180,
+    "threshold": "Fewer than 8 downsampled 54\u00d796 luma pixels below 112.",
+    "minimumForegroundPixels": 308,
+    "blankFrameIndexes": [],
+    "ffmpegBlackIntervals": []
+  },
+  "decodedAudio": {
+    "decodedSamplesPerChannel": 288000,
+    "rmsDbfs": -36.78216579104732,
+    "samplePeakDbfs": -15.814975951303127,
+    "oversampledPeakDbtp": -15.672365128063229,
+    "clippedSamples": 0,
+    "minimumCueCorrelation": 0.97987,
+    "maximumAbsoluteLagSamples": 0,
+    "cueMatches": [
+      {
+        "event": "step1",
+        "frame": 10,
+        "startSample": 16000,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99838
+      },
+      {
+        "event": "step2",
+        "frame": 19,
+        "startSample": 30400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99882
+      },
+      {
+        "event": "step3",
+        "frame": 28,
+        "startSample": 44800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99838
+      },
+      {
+        "event": "brake",
+        "frame": 34,
+        "startSample": 54400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.97987
+      },
+      {
+        "event": "braceFoot",
+        "frame": 41,
+        "startSample": 65600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99867
+      },
+      {
+        "event": "contact",
+        "frame": 48,
+        "startSample": 76800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99999
+      },
+      {
+        "event": "transform",
+        "frame": 51,
+        "startSample": 81600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99946
+      },
+      {
+        "event": "release",
+        "frame": 69,
+        "startSample": 110400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99569
+      },
+      {
+        "event": "cardReady",
+        "frame": 102,
+        "startSample": 163200,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99791
+      },
+      {
+        "event": "recover1",
+        "frame": 103,
+        "startSample": 164800,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.9985
+      },
+      {
+        "event": "activate",
+        "frame": 106,
+        "startSample": 169600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.98797
+      },
+      {
+        "event": "recover2",
+        "frame": 119,
+        "startSample": 190400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99834
+      },
+      {
+        "event": "closed",
+        "frame": 121,
+        "startSample": 193600,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99303
+      },
+      {
+        "event": "glow",
+        "frame": 124,
+        "startSample": 198400,
+        "bestLagSamples": 0,
+        "waveformCorrelation": 0.99975
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "run1": {
+    "frame": 10,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.105,
+      -0.12
+    ]
+  },
+  "run2": {
+    "frame": 19,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.105,
+      -0.12
+    ]
+  },
+  "run3": {
+    "frame": 28,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.105,
+      -0.12
+    ]
+  },
+  "brake": {
+    "frame": 37,
+    "sfx": [
+      "scrape",
+      0.18,
+      0.17,
+      -0.22
+    ]
+  },
+  "brace-foot": {
+    "frame": 42,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.12,
+      -0.12
+    ]
+  },
+  "box-morph": {
+    "frame": 44,
+    "sfx": [
+      "rubber",
+      0.28,
+      0.13,
+      0.14
+    ]
+  },
+  "box-ready": {
+    "frame": 64,
+    "sfx": [
+      "snap",
+      0.16,
+      0.16,
+      0.16
+    ]
+  },
+  "grip": {
+    "frame": 77,
+    "sfx": [
+      "click.wav",
+      0.1,
+      0.16,
+      0.14
+    ]
+  },
+  "lift": {
+    "frame": 81,
+    "sfx": [
+      "tension",
+      0.28,
+      0.11,
+      0.08
+    ]
+  },
+  "type-pull": {
+    "frame": 86,
+    "sfx": [
+      "rubber",
+      0.18,
+      0.07,
+      -0.12
+    ]
+  },
+  "carry": {
+    "frame": 111,
+    "sfx": [
+      "chit",
+      0.09,
+      0.09,
+      0.08
+    ]
+  },
+  "carry-step-0": {
+    "frame": 120,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.1,
+      -0.12
+    ]
+  },
+  "carry-step-1": {
+    "frame": 132,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.1,
+      -0.12
+    ]
+  },
+  "carry-step-2": {
+    "frame": 144,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.1,
+      -0.12
+    ]
+  },
+  "carry-step-3": {
+    "frame": 156,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.1,
+      -0.12
+    ]
+  },
+  "carry-step-4": {
+    "frame": 168,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.1,
+      -0.12
+    ]
+  },
+  "carry-step-5": {
+    "frame": 180,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.1,
+      -0.12
+    ]
+  },
+  "lower": {
+    "frame": 184,
+    "sfx": [
+      "rubber",
+      0.27,
+      0.11,
+      0.08
+    ]
+  },
+  "carry-step-6": {
+    "frame": 192,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.1,
+      -0.12
+    ]
+  },
+  "carry-step-7": {
+    "frame": 203,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.12,
+      -0.12
+    ]
+  },
+  "ground": {
+    "frame": 219,
+    "sfx": [
+      "thud",
+      0.22,
+      0.23,
+      0.14
+    ]
+  },
+  "type-impact": {
+    "frame": 221,
+    "sfx": [
+      "chit",
+      0.09,
+      0.079,
+      0.19
+    ]
+  },
+  "release": {
+    "frame": 227,
+    "sfx": [
+      "click.wav",
+      0.1,
+      0.11,
+      0.1
+    ]
+  },
+  "chair-word": {
+    "frame": 235,
+    "sfx": [
+      "rubber",
+      0.24,
+      0.14,
+      0.13
+    ]
+  },
+  "seat-step-0": {
+    "frame": 252,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.105,
+      -0.12
+    ]
+  },
+  "chair-letters": {
+    "frame": 254,
+    "sfx": [
+      "chit",
+      0.1,
+      0.14,
+      0.14
+    ]
+  },
+  "seat-step-1": {
+    "frame": 265,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.105,
+      -0.12
+    ]
+  },
+  "chair-morph": {
+    "frame": 270,
+    "sfx": [
+      "tension",
+      0.3,
+      0.13,
+      0.12
+    ]
+  },
+  "seat-step-2": {
+    "frame": 278,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.105,
+      -0.12
+    ]
+  },
+  "seat-step-3": {
+    "frame": 291,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.105,
+      -0.12
+    ]
+  },
+  "chair-ready": {
+    "frame": 294,
+    "sfx": [
+      "snap",
+      0.17,
+      0.19,
+      0.14
+    ]
+  },
+  "seat-step-4": {
+    "frame": 304,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.105,
+      -0.12
+    ]
+  },
+  "seat-step-5": {
+    "frame": 314,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.105,
+      -0.12
+    ]
+  },
+  "sit": {
+    "frame": 315,
+    "sfx": [
+      "scrape",
+      0.15,
+      0.075,
+      -0.04
+    ]
+  },
+  "seated": {
+    "frame": 339,
+    "sfx": [
+      "thud",
+      0.16,
+      0.16,
+      0.08
+    ]
+  },
+  "settle": {
+    "frame": 348,
+    "sfx": [
+      "resolve",
+      0.32,
+      0.15,
+      0.04
+    ]
+  }
+}

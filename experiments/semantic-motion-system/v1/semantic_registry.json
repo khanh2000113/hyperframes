@@ -1,0 +1,248 @@
+{
+  "id": "series2.semantic-motion",
+  "version": "1.0.0",
+  "scope": "R&D",
+  "entry": "index.ts",
+  "character": "Character System V1.0",
+  "components": [
+    {
+      "id": "glyph-atlas",
+      "implementation": "geometry.ts#readGlyphAtlas and extract-glyphs.ps1",
+      "sourceExperiment": "TEST 05",
+      "source": [
+        "experiments/typography-object-morphing-05/extract-glyphs.ps1",
+        "experiments/typography-object-morphing-05/glyph-outlines.json"
+      ],
+      "reuse": "adapted extraction, direct outline data reuse",
+      "input": "WPF-supported font or decoded closed contour point pairs with advance",
+      "parameters": "Font path, glyph set, flatten tolerance, custom atlas, metrics and output box",
+      "mapping": "One atlas record per supported character",
+      "contacts": "None",
+      "events": "None",
+      "engines": "Windows WPF extraction. TypeScript runtime in Node, HyperFrames and Remotion",
+      "compatibility": "BOX extraction equals archived vectors. strict tuple validation",
+      "limitations": "WPF single BMP glyph extraction and explicit layout. no shaping, arbitrary SVG parser or adaptive flattening",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "contours",
+      "implementation": "geometry.ts",
+      "sourceExperiment": "TEST 03 and TEST 05",
+      "source": [
+        "experiments/character-typography-03/geometry.ts",
+        "experiments/typography-object-morphing-05/geometry.ts"
+      ],
+      "reuse": "direct SVG serializer import, adapted clipping and new transform wrapper",
+      "input": "Closed polygon contours with optional counters",
+      "parameters": "Half-plane axis, seam, side, world translation, origin, uniform scale and rotation",
+      "mapping": "Author semantic region and maintain intended contour winding",
+      "contacts": "Boundary sampler handles horizontal contact scan",
+      "events": "Frame supplied by host if used for animated transforms",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "DOOR and BIKE split and intermediate parity",
+      "limitations": "Clip may connect disconnected pieces of a concave loop. planar polygons only",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "contour-morph",
+      "implementation": "morphing.ts#morph",
+      "sourceExperiment": "TEST 05",
+      "source": [
+        "experiments/typography-object-morphing-05/geometry.ts"
+      ],
+      "reuse": "adapted extraction",
+      "input": "Paired polygon contours, optional unmatched entries collapse or emerge",
+      "parameters": "Progress, carry vector, lift and collapse point",
+      "mapping": "Author all target geometry and split source regions",
+      "contacts": "Anchor must sample rendered output if using it as a contact surface",
+      "events": "Assembly or reverse clock caller supplies progress",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "17-part parity across both TEST 05 editions",
+      "limitations": "Absolute-area pairing and cyclic phase search. no universal topology, curve handles or intersection repair",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "pressure",
+      "implementation": "interactions.ts#pressX and edgeHand",
+      "sourceExperiment": "TEST 05 and TEST 05.1",
+      "source": [
+        "experiments/typography-object-morphing-05/world.ts",
+        "experiments/typography-object-morphing-05-1/world.ts"
+      ],
+      "reuse": "adapted point-deformation formula and new rendered-edge binding",
+      "input": "Sampled polygon contours in world coordinates",
+      "parameters": "Pressure strength, falloff, sample height, contact side and wrist radius",
+      "mapping": "Select the actual interacting contour",
+      "contacts": "Character hand window consumes the sampled painted edge",
+      "events": "Approach, contact, release and free IDs",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "Zero resolved wrist offset to rendered glyph edge",
+      "limitations": "Horizontal contact scan needs an intersection. actual painted edge differs from legacy analytical target",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "door",
+      "implementation": "mappings.ts#doorMapping",
+      "sourceExperiment": "TEST 05 and TEST 05.1",
+      "source": [
+        "experiments/typography-object-morphing-05-1/index.tsx",
+        "experiments/typography-object-morphing-05/world.ts"
+      ],
+      "reuse": "adapted mapping and direct Character V1 hinge reuse",
+      "input": "Positioned D/O/O/R outlines",
+      "parameters": "Frame dimensions, hinge split, hinge offsets, local handle and projection",
+      "mapping": "D frame, O leaf, split O hinges, R lever",
+      "contacts": "Share projected handle from V1 createDoor. host supplies passage",
+      "events": "Author lock gates before grip/open, then clearance before release",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "Door parity and F072\u2013F093 zero hand error",
+      "limitations": "2.5D hinge, no automatic traversal collision",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "stairs",
+      "implementation": "mappings.ts#stairMapping and interactions.ts#treadFoot",
+      "sourceExperiment": "TEST 05 and TEST 05.1",
+      "source": [
+        "experiments/typography-object-morphing-05-1/index.tsx",
+        "experiments/typography-object-morphing-05-1/world.ts"
+      ],
+      "reuse": "adapted mapping and direct V1 surface attachment",
+      "input": "Six positioned S/T/A/I/R/S glyphs",
+      "parameters": "Origin, tread, rise, block depth, sole offset and ankle placement",
+      "mapping": "One authored role per letter with counter collapse",
+      "contacts": "World or platform-local repaired plant from shared tread surface. caller sets footfalls",
+      "events": "Each tread locks before landing; same landing event can start next tread",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "Six tread fits and benchmark contour parity",
+      "limitations": "No gait planning or riser collision solver",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "bike",
+      "implementation": "mappings.ts#bikeMapping and object-svg.ts#bikeHardware",
+      "sourceExperiment": "TEST 05 and TEST 05.1",
+      "source": [
+        "experiments/typography-object-morphing-05-1/index.tsx",
+        "experiments/character-system/v1/interactions.ts"
+      ],
+      "reuse": "adapted mapping and SVG hardware; direct cycle/ride reuse",
+      "input": "Positioned B/I/K/E contours",
+      "parameters": "Axles, tire radius, seat, crank, bars, steering and source seams",
+      "mapping": "B lobes to tires, I post, K rear triangle, E halves to front triangle and fork. Frame voids and hardware documented",
+      "contacts": "Cycle sampler shared by hands, pedals, saddle and wheel spin",
+      "events": "Assembly and tire lock before mount, release before reverse morph",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "Both bike editions preserve contour output. V1 contact checks through F307",
+      "limitations": "Side-view, dimensions and reachable mount path authored. no autonomous dismount",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "assembly",
+      "implementation": "assembly.ts#prepareAssembly",
+      "sourceExperiment": "TEST 05 and TEST 05.1",
+      "source": [
+        "experiments/typography-object-morphing-05-1/index.tsx"
+      ],
+      "reuse": "new reusable scheduler around extracted sampler",
+      "input": "Manually authored SemanticMapping with per-component contours",
+      "parameters": "Start, lock, activation, carry, projection and rotation/scale transform",
+      "mapping": "Part IDs, source/destination geometry and supplementary hardware attribution",
+      "contacts": "Expose same sampled geometry or part-local attachment to the caller",
+      "events": "Causal Clock, per-part lock flags, ready, and optional activation",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "All 17 parts and independent rotating BOX lid",
+      "limitations": "Clock is seekable and caller-authored. no physics or distance-based event generation",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "reverse",
+      "implementation": "reverse.ts#prepareReverseMorph",
+      "sourceExperiment": "TEST 05",
+      "source": [
+        "experiments/typography-object-morphing-05/index.tsx"
+      ],
+      "reuse": "adapted reverse contour carry and lift",
+      "input": "Current object contours plus final placed glyph contours",
+      "parameters": "Release and lock events, travel sampler, lift, optional collapse point",
+      "mapping": "Match object and glyph rings/counters explicitly",
+      "contacts": "Release character constraints before handing object to reverse sampler",
+      "events": "Release starts reverse motion; glyph lock commits following state",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "Exact vertex parity F318\u2013F333, endpoint silhouettes match source tire and target O",
+      "limitations": "Each additional object-to-letter pairing requires authoring",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "clock",
+      "implementation": "events.ts",
+      "sourceExperiment": "Character System V1 and TEST 05.3",
+      "source": [
+        "experiments/character-system/v1/events.ts",
+        "out/test 05.3/ACCEPTANCE_REPORT.md"
+      ],
+      "reuse": "direct motion/SFX interfaces and new semantic dependency assertion",
+      "input": "Integer frame event definitions and Sound Design V2+ cue tuples",
+      "parameters": "FPS, event graph and per-part lock relationships",
+      "mapping": "Link contact, deformation, lock and activation IDs",
+      "contacts": "Shares contact start/grip/release with V1",
+      "events": "createMotionClock, requires, soundCues and series2CueMap",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "Causal checks and verified existing encoded SFX pipeline. TEST 06 previews are stills",
+      "limitations": "Frontend choreography supplies authored events",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    },
+    {
+      "id": "validation-fixture",
+      "implementation": "validation/fixtures.ts; validation/native.ts; validation/sheet-remotion.tsx",
+      "sourceExperiment": "TEST 06",
+      "source": [
+        "experiments/character-cross-engine-05-3/hyperframes.ts",
+        "experiments/character-system/v1/validation/render.mjs"
+      ],
+      "reuse": "new BOX fixture and shared SVG sheet, adapted native/Remotion hosts",
+      "input": "Same sampled components in both engines",
+      "parameters": "Sample frame and fixture placement",
+      "mapping": "Manual B body, O lid and X latch driven by lock and activation",
+      "contacts": "Fixed BOX hinge. Character V1 rider on BIKE",
+      "events": "Uses shared MotionClock and mixed authored event IDs",
+      "engines": "Node geometry audit, native HyperFrames 0.9.15 and local Remotion still fixture",
+      "compatibility": "Cross-engine and native repeat decoded RGBA parity, distinct BOX state at later frame",
+      "limitations": "Only compact seekable validation stills, no timed audio or full sequence export",
+      "evidence": [
+        "validation/validation_results.json",
+        "validation/rendering_validation.json"
+      ]
+    }
+  ]
+}

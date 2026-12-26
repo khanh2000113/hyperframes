@@ -1,0 +1,816 @@
+{
+  "sourceStartInclusive": 211,
+  "sourceEndExclusive": 390,
+  "fps": 30,
+  "frames": 179,
+  "scaleValues": [
+    0.5015
+  ],
+  "maxLockedFootError": 0,
+  "maxLockedHandError": 0,
+  "worstHandError": {
+    "id": "jacket-grip-0",
+    "endpoint": "leftHand",
+    "target": [
+      375,
+      529
+    ],
+    "error": 0,
+    "frame": 290
+  },
+  "maxAnchorMismatch": 0,
+  "feetSamples": 255,
+  "handSamples": 84,
+  "plantedTargetParity": true,
+  "baselineHandoffs": 13,
+  "revisedHandoffs": [
+    {
+      "from": "recline",
+      "to": "stretch",
+      "check": {
+        "frame": 110,
+        "positionDelta": 0,
+        "velocityDelta": 0,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "stretch",
+      "to": "rise",
+      "check": {
+        "frame": 128,
+        "positionDelta": 0,
+        "velocityDelta": 0.003672607264547878,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "rise",
+      "to": "walk-to-jacket",
+      "check": {
+        "frame": 156,
+        "positionDelta": 0,
+        "velocityDelta": 0.02484108314399691,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "walk-to-jacket",
+      "to": "reach",
+      "check": {
+        "frame": 273,
+        "positionDelta": 0,
+        "velocityDelta": 0.05459996163859737,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "reach",
+      "to": "hold-garment",
+      "check": {
+        "frame": 290,
+        "positionDelta": 0,
+        "velocityDelta": 0.24592562103329815,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "hold-garment",
+      "to": "dress",
+      "check": {
+        "frame": 293,
+        "positionDelta": 0,
+        "velocityDelta": 0.0976938353593196,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "dress",
+      "to": "release",
+      "check": {
+        "frame": 331,
+        "positionDelta": 0,
+        "velocityDelta": 0.12251944239895882,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "release",
+      "to": "head-out",
+      "check": {
+        "frame": 390,
+        "positionDelta": 0,
+        "velocityDelta": 0.4743275850413153,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "head-out",
+      "to": "portal-cross",
+      "check": {
+        "frame": 475,
+        "positionDelta": 0,
+        "velocityDelta": 1.232758215931548,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "portal-cross",
+      "to": "turn",
+      "check": {
+        "frame": 581,
+        "positionDelta": 0,
+        "velocityDelta": 1.129352967625896,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "turn",
+      "to": "come-back",
+      "check": {
+        "frame": 594,
+        "positionDelta": 0,
+        "velocityDelta": 0.10793858063893076,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "come-back",
+      "to": "enter",
+      "check": {
+        "frame": 768,
+        "positionDelta": 0,
+        "velocityDelta": 2.350620724231554,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "enter",
+      "to": "settle",
+      "check": {
+        "frame": 811,
+        "positionDelta": 0,
+        "velocityDelta": 1.5924865951118814,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    }
+  ],
+  "exactBoundaries": [
+    {
+      "frame": 210,
+      "svg": true,
+      "state": true,
+      "camera": true,
+      "objects": true
+    },
+    {
+      "frame": 211,
+      "svg": true,
+      "state": true,
+      "camera": true,
+      "objects": true
+    },
+    {
+      "frame": 212,
+      "svg": true,
+      "state": true,
+      "camera": true,
+      "objects": true
+    },
+    {
+      "frame": 388,
+      "svg": true,
+      "state": true,
+      "camera": true,
+      "objects": true
+    },
+    {
+      "frame": 389,
+      "svg": true,
+      "state": true,
+      "camera": true,
+      "objects": true
+    },
+    {
+      "frame": 390,
+      "svg": true,
+      "state": true,
+      "camera": true,
+      "objects": true
+    },
+    {
+      "frame": 391,
+      "svg": true,
+      "state": true,
+      "camera": true,
+      "objects": true
+    }
+  ],
+  "trace": [
+    {
+      "frame": 239,
+      "baseJacket": [
+        421,
+        500
+      ],
+      "revisedJacket": [
+        421,
+        500
+      ],
+      "grips": [
+        [
+          375,
+          529
+        ],
+        [
+          419,
+          534
+        ]
+      ],
+      "lean": [
+        0.6628649635035686,
+        0.6628649635035686
+      ],
+      "head": [
+        -0.19885948905107056,
+        -0.19885948905107056
+      ],
+      "scale": [
+        1.0510618804829115,
+        1.0510618804829115
+      ],
+      "partProgress": [
+        0.05182664315880109,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 249,
+      "baseJacket": [
+        421,
+        500
+      ],
+      "revisedJacket": [
+        421,
+        500
+      ],
+      "grips": [
+        [
+          375,
+          529
+        ],
+        [
+          419,
+          534
+        ]
+      ],
+      "lean": [
+        7.673861546209083e-14,
+        7.673861546209083e-14
+      ],
+      "head": [
+        -2.3021584638627248e-14,
+        -2.3021584638627248e-14
+      ],
+      "scale": [
+        1.0627903571126733,
+        1.0627903571126733
+      ],
+      "partProgress": [
+        0.47414818155725946,
+        0.36089223016017774,
+        0.030602966945959036,
+        0.28174999999999994,
+        0.030908295669922727,
+        0
+      ]
+    },
+    {
+      "frame": 259,
+      "baseJacket": [
+        421,
+        500
+      ],
+      "revisedJacket": [
+        421,
+        500
+      ],
+      "grips": [
+        [
+          375,
+          529
+        ],
+        [
+          419,
+          534
+        ]
+      ],
+      "lean": [
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0
+      ],
+      "scale": [
+        1.0696946781148435,
+        1.0696946781148435
+      ],
+      "partProgress": [
+        0.9210709746197057,
+        0.8532076158083913,
+        0.5184871514740095,
+        0.9392499999999999,
+        0.6928123633182679,
+        0.46056276425134857
+      ]
+    },
+    {
+      "frame": 269,
+      "baseJacket": [
+        421,
+        500
+      ],
+      "revisedJacket": [
+        421,
+        500
+      ],
+      "grips": [
+        [
+          375,
+          529
+        ],
+        [
+          419,
+          534
+        ]
+      ],
+      "lean": [
+        0,
+        2.5655976676384844
+      ],
+      "head": [
+        0,
+        2.915451895043732
+      ],
+      "scale": [
+        1.0722899154948027,
+        1.073594254341628
+      ],
+      "partProgress": [
+        1,
+        1,
+        0.9653320281882799,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "frame": 280,
+      "baseJacket": [
+        421,
+        500
+      ],
+      "revisedJacket": [
+        421,
+        500
+      ],
+      "grips": [
+        [
+          375,
+          529
+        ],
+        [
+          419,
+          534
+        ]
+      ],
+      "lean": [
+        0,
+        8.8
+      ],
+      "head": [
+        0,
+        10
+      ],
+      "scale": [
+        1.074794603913312,
+        1.0858812334826007
+      ],
+      "partProgress": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "frame": 290,
+      "baseJacket": [
+        421,
+        500
+      ],
+      "revisedJacket": [
+        421,
+        500
+      ],
+      "grips": [
+        [
+          375,
+          529
+        ],
+        [
+          419,
+          534
+        ]
+      ],
+      "lean": [
+        0,
+        8.330503411501372
+      ],
+      "head": [
+        0,
+        9.396079537521622
+      ],
+      "scale": [
+        1.0767265935769144,
+        1.10052121589584
+      ],
+      "partProgress": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "frame": 299,
+      "baseJacket": [
+        416.7531431405695,
+        498.6603000842701
+      ],
+      "revisedJacket": [
+        415.0215549391842,
+        496.46284937249754
+      ],
+      "grips": [
+        [
+          371.3551087948897,
+          528.8636565577411
+        ],
+        [
+          415.6132791244262,
+          530.5398946915967
+        ]
+      ],
+      "lean": [
+        0,
+        -3.052445198596832
+      ],
+      "head": [
+        0,
+        -6.421013386493737
+      ],
+      "scale": [
+        1.0781319857356824,
+        1.112270542829008
+      ],
+      "partProgress": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "frame": 309,
+      "baseJacket": [
+        382.1660301672002,
+        496.98534282925687
+      ],
+      "revisedJacket": [
+        386.0926352526662,
+        497.5165394958966
+      ],
+      "grips": [
+        [
+          352.0710219906954,
+          540.0922303381972
+        ],
+        [
+          395.9643835107702,
+          531.923039338026
+        ]
+      ],
+      "lean": [
+        0,
+        -5.7
+      ],
+      "head": [
+        0,
+        -9.5
+      ],
+      "scale": [
+        1.0792667647846905,
+        1.1191438399970648
+      ],
+      "partProgress": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "frame": 319,
+      "baseJacket": [
+        365.3249163966965,
+        534.4776812317366
+      ],
+      "revisedJacket": [
+        360.3179122661659,
+        530.9925581230797
+      ],
+      "grips": [
+        [
+          323.2063664079917,
+          566.3095219702889
+        ],
+        [
+          366.1120100738938,
+          571.6998861953649
+        ]
+      ],
+      "lean": [
+        0,
+        -5.158373825720765
+      ],
+      "head": [
+        0,
+        -8.597289709534609
+      ],
+      "scale": [
+        1.079893279014174,
+        1.1198493303376984
+      ],
+      "partProgress": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "frame": 326,
+      "baseJacket": [
+        364,
+        542.1831256917044
+      ],
+      "revisedJacket": [
+        358.5558739484037,
+        542.2646016794322
+      ],
+      "grips": [
+        [
+          327.4673343770684,
+          562.7219403949523
+        ],
+        [
+          369.02387907635983,
+          573.8148927817514
+        ]
+      ],
+      "lean": [
+        0,
+        -2.6465824425008098
+      ],
+      "head": [
+        0,
+        -4.41097073750135
+      ],
+      "scale": [
+        1.0799397584335597,
+        1.1194750136204983
+      ],
+      "partProgress": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "frame": 334,
+      "baseJacket": [
+        364.84201680672277,
+        541.9710730848644
+      ],
+      "revisedJacket": [
+        369.3130226361065,
+        541.1060435214267
+      ],
+      "grips": [
+        [
+          336.02068148494345,
+          557.7379412085392
+        ],
+        [
+          375.97119488717306,
+          573.6739532221602
+        ]
+      ],
+      "lean": [
+        1.0933298319327436,
+        4.154325539739676
+      ],
+      "head": [
+        -0.32799894957982306,
+        2.2986605634317314
+      ],
+      "scale": [
+        1.0755404520118539,
+        1.1065873486132143
+      ],
+      "partProgress": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "frame": 344,
+      "baseJacket": [
+        372.46176470588233,
+        541.5977849838506
+      ],
+      "revisedJacket": [
+        379.4657849452549,
+        540.7083083109571
+      ],
+      "grips": [
+        [
+          345.5391111966611,
+          556.0047395403802
+        ],
+        [
+          384.82513492331316,
+          573.5149748257478
+        ]
+      ],
+      "lean": [
+        2.7609768907562913,
+        6.43066139007042
+      ],
+      "head": [
+        -0.8282930672268873,
+        2.45510885321207
+      ],
+      "scale": [
+        1.0625158971899866,
+        1.0760118920998125
+      ],
+      "partProgress": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "frame": 357,
+      "baseJacket": [
+        389.15521033432896,
+        541.6775109779143
+      ],
+      "revisedJacket": [
+        392.76534127034466,
+        540.9502606341125
+      ],
+      "grips": [
+        [
+          359.3088164487209,
+          557.2493694091368
+        ],
+        [
+          399.0984438286366,
+          573.5829407567466
+        ]
+      ],
+      "lean": [
+        4.725638381368274,
+        4.725638381368274
+      ],
+      "head": [
+        -1.417691514410482,
+        -1.417691514410482
+      ],
+      "scale": [
+        1.0392304845413265,
+        1.0392304845413265
+      ],
+      "partProgress": []
+    }
+  ],
+  "deterministicResampling": true
+}

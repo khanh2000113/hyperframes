@@ -1,0 +1,14 @@
+{
+  "width": 1320,
+  "height": 1010,
+  "encoding": "PNG",
+  "native": "HyperFrames CLI 0.9.15 snapshot with frame-source adapter",
+  "comparison": "Remotion companion renderStill, frame 0",
+  "nativeRgba": "22a39062d1f29f64e510833d5c5e295c4cc2426602a1309633c0227ab0d837d1",
+  "nativeAlternateRgba": "4d7be4244519720a6a92747746bdf0c314b67fc0a41a1f77bcb51ea1be0305c9",
+  "nativeRepeatedRgba": "22a39062d1f29f64e510833d5c5e295c4cc2426602a1309633c0227ab0d837d1",
+  "remotionRgba": "22a39062d1f29f64e510833d5c5e295c4cc2426602a1309633c0227ab0d837d1",
+  "repeatIdentical": true,
+  "alternateDistinct": true,
+  "crossEnginePixelsIdentical": true
+}

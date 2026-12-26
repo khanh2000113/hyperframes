@@ -1,0 +1,340 @@
+{
+  "status": "Rendered, decoded, visually reviewed and independently rechecked after fixes.",
+  "referenceComparison": {
+    "method": "Six phase-matched actual decoded frame pairs at equal picture width with original aspect ratios. Similarity was judged by mechanics, including edge crop, rule expansion, baseline pitch, geometric aperture and glyph spacing.",
+    "pairs": [
+      [
+        5,
+        17
+      ],
+      [
+        58,
+        86
+      ],
+      [
+        231,
+        101
+      ],
+      [
+        164,
+        150
+      ],
+      [
+        183,
+        234
+      ],
+      [
+        268,
+        314
+      ]
+    ],
+    "findings": "The target preserves the lateral edge crop, rule expansion and rising diagonal force. The square source mask is replaced by the O counter and carries a continuous follow camera. The character-driven hold, portal traversal and letter pull require retiming and earlier diagonal pitch. The final target lockup pulls out, while source hero artwork expands sharply toward the source edge."
+  },
+  "quality": {
+    "character": "The original articulated joint solver and 34-unit blank head remain in use. The final layer order keeps limbs behind the opaque paper-colored head. Stance anchors are analytically planted, with an intentional braking scuff. The later N arrival leaves the C pull silhouette clear. No persistent loss of silhouette was found.",
+    "typography": "STOP reads in the brace. WORD BY WORD reads by F85 and remains readable through the main W hold. THINK IN CHUNKS is fully framed by F288 and readable through F329. Deliberate crops are used during the obstruction entry, fragments, aperture and depth push.",
+    "camera": "One camera transforms the same SVG world throughout. The viewport is fully inside the O counter at F176. At F177, the same destination geometry is rendered with its clip removed. The final encoded poses at either side retain the same body and horizon.",
+    "interactions": "Seven world events are exported with exact frame indices and explicit contact, character response, glyph response, camera and SFX fields. The audit exercises both hands and the real rig SVG endpoints in the major contact windows.",
+    "audio": "The encoded track carries 24 seeded synthetic cues in 48 kHz stereo. The opening places shoes, brake, soft letter impact and elasticity separately. The portal uses a panning sweep, the far pad gets a soft thud, and the pull resolves via tension and short assembly clicks. Cue windows were checked in decoded PCM. No source sound, voice or music was used.",
+    "independentReview": "The independent first pass identified transient arm/head overlaps and IN crowding the C pull. The revised encoded recheck verified F30 and F150 head clearance, the F240–260 grip silhouette, clean pull release, and full framing at F288, F314 and F329.",
+    "technical": "Video and AAC streams decode without errors. H.264 payload contains the CRF 18 encoder settings. There are zero uniform frames and zero clipped samples. Both streams start at zero and last exactly 11 seconds."
+  },
+  "stills": [
+    {
+      "frame": 30,
+      "seconds": 1,
+      "pose": "STOP brace"
+    },
+    {
+      "frame": 90,
+      "seconds": 3,
+      "pose": "WORD BY WORD and W stance"
+    },
+    {
+      "frame": 150,
+      "seconds": 5,
+      "pose": "O counter jump"
+    },
+    {
+      "frame": 240,
+      "seconds": 8,
+      "pose": "C pull"
+    }
+  ],
+  "limitations": [
+    "Collision and force are authored with constrained kinematics. The W slip plays as an off-balance step to a nearby ledge.",
+    "Portal depth uses 2D mask geometry, camera scale and an articulated trajectory. It does not model a 3D tunnel.",
+    "Alternate glyphs need new outline data, compatible counter topology, and tuned contact anchors. The prior Test 02 MP4 was absent from out, so prior visual review used retained encoded frame captures and render evidence.",
+    "Audio review measured encoded loudness, clipping and cue windows. A human listening pass was outside this run."
+  ],
+  "technical": {
+    "metadata": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 330,
+      "durationSeconds": 11,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "sampleRateHz": 48000,
+      "channels": 2,
+      "encoder": "rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpste",
+      "fileBytes": 1907000
+    },
+    "audio": {
+      "integratedLufs": -30.9,
+      "truePeakDbtp": -12.2,
+      "clippedSamples": 0,
+      "measuredCues": [
+        {
+          "frame": 5,
+          "kind": "shoe",
+          "nearCuePeakDbfs": -20.23
+        },
+        {
+          "frame": 12,
+          "kind": "shoe",
+          "nearCuePeakDbfs": -21.4
+        },
+        {
+          "frame": 19,
+          "kind": "shoe",
+          "nearCuePeakDbfs": -20.14
+        },
+        {
+          "frame": 26,
+          "kind": "scrape",
+          "nearCuePeakDbfs": -18.91
+        },
+        {
+          "frame": 30,
+          "kind": "thud",
+          "nearCuePeakDbfs": -12.4
+        },
+        {
+          "frame": 32,
+          "kind": "rubber",
+          "nearCuePeakDbfs": -18.43
+        },
+        {
+          "frame": 38,
+          "kind": "chit",
+          "nearCuePeakDbfs": -17.62
+        },
+        {
+          "frame": 63,
+          "kind": "chit",
+          "nearCuePeakDbfs": -18.83
+        },
+        {
+          "frame": 72,
+          "kind": "chit",
+          "nearCuePeakDbfs": -20.31
+        },
+        {
+          "frame": 85,
+          "kind": "shoe",
+          "nearCuePeakDbfs": -15.2
+        },
+        {
+          "frame": 108,
+          "kind": "scrape",
+          "nearCuePeakDbfs": -18.25
+        },
+        {
+          "frame": 127,
+          "kind": "rubber",
+          "nearCuePeakDbfs": -19.33
+        },
+        {
+          "frame": 136,
+          "kind": "sweep",
+          "nearCuePeakDbfs": -16.74
+        },
+        {
+          "frame": 174,
+          "kind": "sweep",
+          "nearCuePeakDbfs": -19.34
+        },
+        {
+          "frame": 192,
+          "kind": "thud",
+          "nearCuePeakDbfs": -14.77
+        },
+        {
+          "frame": 200,
+          "kind": "shoe",
+          "nearCuePeakDbfs": -21.47
+        },
+        {
+          "frame": 215,
+          "kind": "chit",
+          "nearCuePeakDbfs": -20
+        },
+        {
+          "frame": 221,
+          "kind": "tension",
+          "nearCuePeakDbfs": -19.13
+        },
+        {
+          "frame": 246,
+          "kind": "snap",
+          "nearCuePeakDbfs": -13.79
+        },
+        {
+          "frame": 253,
+          "kind": "chit",
+          "nearCuePeakDbfs": -18.58
+        },
+        {
+          "frame": 261,
+          "kind": "chit",
+          "nearCuePeakDbfs": -19.6
+        },
+        {
+          "frame": 277,
+          "kind": "chit",
+          "nearCuePeakDbfs": -18.77
+        },
+        {
+          "frame": 288,
+          "kind": "shoe",
+          "nearCuePeakDbfs": -15.66
+        },
+        {
+          "frame": 310,
+          "kind": "resolve",
+          "nearCuePeakDbfs": -16.68
+        }
+      ]
+    },
+    "fullDecode": "passed",
+    "flatFrameIndices": [],
+    "largestFrameLumaDeltas": [
+      {
+        "frame": 161,
+        "mean8BitDelta": 37.21
+      },
+      {
+        "frame": 160,
+        "mean8BitDelta": 37.04
+      },
+      {
+        "frame": 162,
+        "mean8BitDelta": 35.9
+      },
+      {
+        "frame": 159,
+        "mean8BitDelta": 35.22
+      },
+      {
+        "frame": 157,
+        "mean8BitDelta": 30.6
+      },
+      {
+        "frame": 158,
+        "mean8BitDelta": 30.51
+      },
+      {
+        "frame": 163,
+        "mean8BitDelta": 28.84
+      },
+      {
+        "frame": 156,
+        "mean8BitDelta": 26.06
+      },
+      {
+        "frame": 65,
+        "mean8BitDelta": 22.39
+      },
+      {
+        "frame": 66,
+        "mean8BitDelta": 22.18
+      }
+    ]
+  },
+  "contactVerification": {
+    "units": "World design pixels. Delivered scale is 1.5 times camera magnification.",
+    "contourCheck": "128 unique ray intersections per boundary. Radius ordering is validated at module evaluation.",
+    "lastMaskedFrame": 176,
+    "screenCornersInsideCounter": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "errors": {
+      "push": {
+        "frame": 44,
+        "delta": 0.003939543120722247
+      },
+      "pushRear": {
+        "frame": 43,
+        "delta": 0.8703142013174471
+      },
+      "pull": {
+        "frame": 225,
+        "delta": 0.004100675361355913
+      },
+      "pullRear": {
+        "frame": 241,
+        "delta": 0.4854104218520675
+      },
+      "runningStance": {
+        "frame": 7,
+        "delta": 0.0037999999999982492
+      },
+      "wPlant": {
+        "frame": 107,
+        "delta": 0.003756068860752748
+      },
+      "finalPlant": {
+        "frame": 296,
+        "delta": 0.0037100244783232483
+      }
+    }
+  },
+  "outputFiles": [
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_comparison.png",
+      "bytes": 1054260
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_effect_manifest.json",
+      "bytes": 7385
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_interactions.json",
+      "bytes": 5518
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_motion_map.json",
+      "bytes": 4719
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_qc_01.png",
+      "bytes": 101489
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_qc_02.png",
+      "bytes": 176763
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_qc_03.png",
+      "bytes": 213195
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_qc_04.png",
+      "bytes": 171532
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_sfx_cues.json",
+      "bytes": 7006
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_typography_test_03.mp4",
+      "bytes": 1907000
+    }
+  ]
+}

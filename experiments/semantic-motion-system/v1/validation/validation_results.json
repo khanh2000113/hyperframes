@@ -1,0 +1,207 @@
+{
+  "versions": [
+    {
+      "edition": "05",
+      "partCount": 17,
+      "sampledFrames": 210,
+      "assemblyMaxDelta": 0,
+      "reverseMaxDelta": 0
+    },
+    {
+      "edition": "05.1",
+      "partCount": 17,
+      "sampledFrames": 210,
+      "assemblyMaxDelta": 0,
+      "reverseMaxDelta": 0
+    }
+  ],
+  "contacts": {
+    "handleError": 0,
+    "treadError": 2.7977620220553945e-14,
+    "bikeError": 2.2737367544323206e-13,
+    "glyphError": 0,
+    "legacyGlyphAnchorDelta": 2.4748488753642164
+  },
+  "causality": {
+    "doorReady": 64,
+    "doorOpen": 74,
+    "firstTreadReady": 138,
+    "firstPlant": 140,
+    "tireLock": 245,
+    "bikeReady": 252,
+    "mount": 270,
+    "reverseStart": 318,
+    "letterReady": 333,
+    "boxReady": 44,
+    "boxOpen": 50
+  },
+  "box": {
+    "mappedParts": 3,
+    "hinge": [
+      88,
+      214
+    ],
+    "lidMove": 123.81081057609269,
+    "bodyStationary": true
+  },
+  "sfx": [
+    {
+      "event": "door-touch",
+      "frame": 36,
+      "seconds": 1.2,
+      "startSample": 57600,
+      "sfx": [
+        "thud",
+        0.14,
+        0.18,
+        0
+      ]
+    },
+    {
+      "event": "door-ready",
+      "frame": 64,
+      "seconds": 2.1333333333333333,
+      "startSample": 102400,
+      "sfx": [
+        "snap",
+        0.14,
+        0.16,
+        0.06
+      ]
+    },
+    {
+      "event": "step-land-0",
+      "frame": 140,
+      "seconds": 4.666666666666667,
+      "startSample": 224000,
+      "sfx": [
+        "shoe",
+        0.12,
+        0.14,
+        0
+      ]
+    },
+    {
+      "event": "step-land-1",
+      "frame": 151,
+      "seconds": 5.033333333333333,
+      "startSample": 241600,
+      "sfx": [
+        "shoe",
+        0.12,
+        0.14,
+        0
+      ]
+    },
+    {
+      "event": "step-land-2",
+      "frame": 162,
+      "seconds": 5.4,
+      "startSample": 259200,
+      "sfx": [
+        "shoe",
+        0.12,
+        0.14,
+        0
+      ]
+    },
+    {
+      "event": "step-land-3",
+      "frame": 173,
+      "seconds": 5.766666666666667,
+      "startSample": 276800,
+      "sfx": [
+        "shoe",
+        0.12,
+        0.14,
+        0
+      ]
+    },
+    {
+      "event": "step-land-4",
+      "frame": 184,
+      "seconds": 6.133333333333334,
+      "startSample": 294400,
+      "sfx": [
+        "shoe",
+        0.12,
+        0.14,
+        0
+      ]
+    },
+    {
+      "event": "step-land-5",
+      "frame": 195,
+      "seconds": 6.5,
+      "startSample": 312000,
+      "sfx": [
+        "shoe",
+        0.12,
+        0.14,
+        0
+      ]
+    },
+    {
+      "event": "word-ready",
+      "frame": 333,
+      "seconds": 11.1,
+      "startSample": 532800,
+      "sfx": [
+        "resolve",
+        0.31,
+        0.17,
+        0
+      ]
+    }
+  ],
+  "deterministicPointSamples": [
+    {
+      "frame": 38,
+      "hash": "44c80ed55f1d9e85535d9a1eba5f0a5e1d0672baa0f6c16f4aa8884bf9e06a0d"
+    },
+    {
+      "frame": 333,
+      "hash": "2f486e8bc4b440c8817bc7f0d6c3c5a34c3451d34a63f6ba5e3c88e4d54b1ae1"
+    },
+    {
+      "frame": 64,
+      "hash": "87c38d8f808c38ced96839dd93798e4b74c5eb08680f812705eed89c192f7c04"
+    },
+    {
+      "frame": 0,
+      "hash": "2a58927de31a10200e3ba3b908fef4565b60f6adb6f4472a57eb1f3ae85dc4c9"
+    },
+    {
+      "frame": 195,
+      "hash": "4dde255a01341408879c2031815f71e9e42d73bc4289f43b01cead59ae21ca08"
+    },
+    {
+      "frame": 264,
+      "hash": "d5fbb34f2286c427e845cb6ff5e0ac5f21db72e4abe252d2e28354b0a0ae96af"
+    },
+    {
+      "frame": 38,
+      "hash": "44c80ed55f1d9e85535d9a1eba5f0a5e1d0672baa0f6c16f4aa8884bf9e06a0d"
+    },
+    {
+      "frame": 333,
+      "hash": "2f486e8bc4b440c8817bc7f0d6c3c5a34c3451d34a63f6ba5e3c88e4d54b1ae1"
+    },
+    {
+      "frame": 64,
+      "hash": "87c38d8f808c38ced96839dd93798e4b74c5eb08680f812705eed89c192f7c04"
+    },
+    {
+      "frame": 0,
+      "hash": "2a58927de31a10200e3ba3b908fef4565b60f6adb6f4472a57eb1f3ae85dc4c9"
+    },
+    {
+      "frame": 195,
+      "hash": "4dde255a01341408879c2031815f71e9e42d73bc4289f43b01cead59ae21ca08"
+    },
+    {
+      "frame": 264,
+      "hash": "d5fbb34f2286c427e845cb6ff5e0ac5f21db72e4abe252d2e28354b0a0ae96af"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "scope": "HybridTankerTest062",
+  "score": 90,
+  "maxScore": 100,
+  "evidenceMethod": "Decoded frames from both encoded masters and their side-by-side export, weighed separately from machine measurements.",
+  "scores": [
+    {
+      "criterion": "Asset loading and reproducibility",
+      "points": 15,
+      "max": 15,
+      "evidence": "Published local GLB loaded in the browser. The same file's geometry and hierarchy matched its local-resource JSON glTF test. Asset SHA-256, render commands and both masters are delivered."
+    },
+    {
+      "criterion": "Visual detail improvement",
+      "points": 18,
+      "max": 20,
+      "evidence": "Matched decoded bow and deck frames show curved hull sides, railings, catwalk, painted fittings, pipework, cranes, bridge and lifeboat. Thin features still resolve imperfectly in the wide view."
+    },
+    {
+      "criterion": "Material and lighting quality",
+      "points": 12,
+      "max": 15,
+      "evidence": "Red coating, deck paint, glazing and fittings remain differentiated under shared light. Reflections and contact shading are analytic and the simplified renderer does not reproduce an IBL-based PBR pipeline."
+    },
+    {
+      "criterion": "Transform and coordinate normalization",
+      "points": 15,
+      "max": 15,
+      "evidence": "Both normalized longitudinal extents match 0.329 km to float precision. The GLB's 14.4 m paint seam aligns to Y=0, and the axis and nested transform checks passed."
+    },
+    {
+      "criterion": "Ocean and wake alignment",
+      "points": 13,
+      "max": 15,
+      "evidence": "Decoded near and wide views show the hull meeting the ocean and the wake following the same stern attachment. Wave and hull contact remain an approximation; early close views emphasize silhouette over foam detail."
+    },
+    {
+      "criterion": "Camera compatibility",
+      "points": 9,
+      "max": 10,
+      "evidence": "One eight-second camera drives both variants, from bow to deck to a final complete ship and wake. Close framing deliberately crops some of the long deck."
+    },
+    {
+      "criterion": "Performance and stability",
+      "points": 8,
+      "max": 10,
+      "evidence": "Both 480-frame clips encoded and decoded. The asset has a larger load budget and more draw calls. Texture dimensions were reduced before final capture."
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "A01",
+      "capability": "External asset loading",
+      "status": "PASS",
+      "evidence": "46,244 triangles, 20 nodes and 25 local images rendered from the CC0 GLB; local-resource JSON glTF verified with the same geometry in the executable audit."
+    },
+    {
+      "id": "A02",
+      "capability": "Coordinate normalization",
+      "status": "PASS",
+      "evidence": "Verified source +Y up and +X bow and an independent alternate-axis check. Hierarchy transforms use inverse-transpose normals."
+    },
+    {
+      "id": "A03",
+      "capability": "Scale and pivot normalization",
+      "status": "PASS",
+      "evidence": "Uniform scale gives the same 329 m overall length and canonical midpoint. Source-space paint seam maps to Y=0."
+    },
+    {
+      "id": "A04",
+      "capability": "Material compatibility",
+      "status": "PARTIAL",
+      "evidence": "The tested opaque deck, hull and bridge materials use their maps and scalar roughness in the shared WebGL renderer. Full PBR parity and blended materials were outside the current profile."
+    },
+    {
+      "id": "A05",
+      "capability": "Mesh-independent pose control",
+      "status": "PASS",
+      "evidence": "All 480 frame records match for camera, pose, bow and wake anchor."
+    },
+    {
+      "id": "A06",
+      "capability": "Environmental interaction",
+      "status": "PASS",
+      "evidence": "Shared depth-tested sea/wake and matched world-space wake anchor retain ocean contact in the decoded clips."
+    },
+    {
+      "id": "A07",
+      "capability": "Camera compatibility",
+      "status": "PASS",
+      "evidence": "Same tracked bow reveal, midship pass, elevated deck pass and final wide framing."
+    },
+    {
+      "id": "A08",
+      "capability": "Deterministic rendering",
+      "status": "PASS",
+      "evidence": "Four out-of-order repeat PNG hashes per variant matched under the same browser and renderer."
+    },
+    {
+      "id": "A09",
+      "capability": "License and provenance",
+      "status": "PASS",
+      "evidence": "Provider page and original GLB identify Innerscene Corp and CC0 1.0. Original file hash is recorded."
+    },
+    {
+      "id": "A10",
+      "capability": "Reusable adapter architecture",
+      "status": "PASS",
+      "evidence": "Procedural mesh and GLB/JSON glTF share one draw and anchor interface. Axis, pivot, scale and material settings are caller input."
+    }
+  ],
+  "evidenceFiles": {
+    "visual": "test06_2_contact_sheet.png",
+    "performance": "test06_2_performance_report.json",
+    "asset": "test06_2_asset_manifest.json"
+  },
+  "limitations": [
+    "The shared visual waterline is a placement datum and is not a buoyancy simulation.",
+    "Per-variant mesh profile changes beam and freeboard under uniform length matching.",
+    "The render path supports rigid static glTF, explicit normals and TEXCOORD_0. Texture compression, skinning, morph animation, and transparent blending are outside the tested profile.",
+    "Timing is a sequential A/B run on one renderer. Peak samples cover renderer JS heap, while texture storage is estimated from the allocated formats. GPU process peak was not measured."
+  ],
+  "verifiedEvidence": {
+    "decodedFramesPerClip": 480,
+    "fps": 60,
+    "secondsPerClip": 8,
+    "testedMasterFormats": {
+      "A": {
+        "file": "test06_2_procedural_tanker.mp4",
+        "bytes": 9320521,
+        "sha256": "44c826ea89f83133f0c2f312a7d89bd64b133a3c7fed7eece6a53fad1c54d32c",
+        "stream": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "60/1",
+          "nb_read_frames": "480",
+          "duration": "8.000000"
+        }
+      },
+      "B": {
+        "file": "test06_2_detailed_tanker.mp4",
+        "bytes": 10610544,
+        "sha256": "2527101e6347afb8b5c7b6781f86673de0885ae66180f22a7e0c0a457eed6f53",
+        "stream": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "60/1",
+          "nb_read_frames": "480",
+          "duration": "8.000000"
+        }
+      }
+    },
+    "sideBySideFormat": {
+      "file": "test06_2_ab_comparison.mp4",
+      "bytes": 19738127,
+      "sha256": "fcd64bc63d5549f64cd7f29a74d87becaa82ec6b5c41c68607c6501bf1770f61",
+      "stream": {
+        "codec_name": "h264",
+        "width": 2160,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "60/1",
+        "nb_read_frames": "480",
+        "duration": "8.000000"
+      }
+    },
+    "sharedStateFrames": 480,
+    "decodedComparisonFrameNumbers": [
+      30,
+      101,
+      198,
+      310,
+      390,
+      479
+    ],
+    "assetTriangleCounts": {
+      "A": 1978,
+      "B": 46244
+    },
+    "estimatedModelTextureBytes": 68506932,
+    "checks": {
+      "executableAdapterAudit": "passed",
+      "hyperframesLint": "0 errors, 0 warnings",
+      "fullDecode": "all three videos passed",
+      "frozenFilesRechecked": 91
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "run0": {
+    "frame": 4,
+    "sfx": [
+      "shoe",
+      0.1,
+      0.09,
+      -0.35
+    ]
+  },
+  "run1": {
+    "frame": 15,
+    "sfx": [
+      "shoe",
+      0.105,
+      0.1,
+      -0.27
+    ]
+  },
+  "brake": {
+    "frame": 27,
+    "sfx": [
+      "scrape",
+      0.17,
+      0.14,
+      -0.17
+    ]
+  },
+  "glyphTouch": {
+    "frame": 36,
+    "after": "brake",
+    "sfx": [
+      "thud",
+      0.13,
+      0.17,
+      -0.12
+    ]
+  },
+  "doorDeform": {
+    "frame": 38,
+    "after": "glyphTouch",
+    "sfx": [
+      "rubber",
+      0.28,
+      0.13,
+      0
+    ]
+  },
+  "doorAssemble": {
+    "frame": 64,
+    "after": "doorDeform",
+    "sfx": [
+      "snap",
+      0.14,
+      0.18,
+      0.14
+    ]
+  },
+  "handleGrab": {
+    "frame": 72,
+    "after": "doorAssemble",
+    "sfx": [
+      "click.wav",
+      0.105,
+      0.13,
+      0.07
+    ]
+  },
+  "hingeOpen": {
+    "frame": 74,
+    "after": "handleGrab",
+    "sfx": [
+      "tension",
+      0.42,
+      0.13,
+      0.1
+    ]
+  },
+  "doorClear": {
+    "frame": 91,
+    "after": "hingeOpen",
+    "sfx": [
+      "chit",
+      0.1,
+      0.11,
+      0.15
+    ]
+  },
+  "handleRelease": {
+    "frame": 93,
+    "after": "doorClear"
+  },
+  "passage": {
+    "frame": 98,
+    "after": "handleRelease",
+    "sfx": [
+      "shoe",
+      0.12,
+      0.11,
+      -0.06
+    ]
+  },
+  "threshold": {
+    "frame": 107,
+    "after": "passage",
+    "sfx": [
+      "shoe",
+      0.11,
+      0.105,
+      0.04
+    ]
+  },
+  "stairsRead": {
+    "frame": 111,
+    "after": "passage"
+  },
+  "stairsDeform": {
+    "frame": 126,
+    "after": "stairsRead",
+    "sfx": [
+      "rubber",
+      0.26,
+      0.12,
+      -0.05
+    ]
+  },
+  "stair1": {
+    "frame": 140,
+    "after": "stairsDeform",
+    "sfx": [
+      "shoe",
+      0.14,
+      0.16,
+      -0.19
+    ]
+  },
+  "stair2": {
+    "frame": 151,
+    "after": "stair1",
+    "sfx": [
+      "shoe",
+      0.12,
+      0.14,
+      -0.1
+    ]
+  },
+  "stair3": {
+    "frame": 162,
+    "after": "stair2",
+    "sfx": [
+      "shoe",
+      0.13,
+      0.15,
+      0
+    ]
+  },
+  "stair4": {
+    "frame": 173,
+    "after": "stair3",
+    "sfx": [
+      "shoe",
+      0.12,
+      0.14,
+      0.08
+    ]
+  },
+  "stair5": {
+    "frame": 184,
+    "after": "stair4",
+    "sfx": [
+      "shoe",
+      0.13,
+      0.15,
+      0.17
+    ]
+  },
+  "stair6": {
+    "frame": 195,
+    "after": "stair5",
+    "sfx": [
+      "shoe",
+      0.12,
+      0.15,
+      0.22
+    ]
+  },
+  "topLand": {
+    "frame": 206,
+    "after": "stair6",
+    "sfx": [
+      "thud",
+      0.12,
+      0.13,
+      -0.08
+    ]
+  },
+  "bikeRead": {
+    "frame": 198,
+    "after": "stair6"
+  },
+  "bikeTouch": {
+    "frame": 225,
+    "after": "topLand",
+    "sfx": [
+      "chit",
+      0.1,
+      0.14,
+      -0.1
+    ]
+  },
+  "bikeDeform": {
+    "frame": 228,
+    "after": "bikeTouch",
+    "sfx": [
+      "tension",
+      0.37,
+      0.11,
+      0
+    ]
+  },
+  "wheelSeat": {
+    "frame": 245,
+    "after": "bikeDeform",
+    "sfx": [
+      "snap",
+      0.13,
+      0.15,
+      -0.09
+    ]
+  },
+  "bikeAssemble": {
+    "frame": 252,
+    "after": "wheelSeat",
+    "sfx": [
+      "snap.wav",
+      0.15,
+      0.15,
+      0.1
+    ]
+  },
+  "barGrab": {
+    "frame": 265,
+    "after": "bikeAssemble",
+    "sfx": [
+      "click.wav",
+      0.09,
+      0.1,
+      0.13
+    ]
+  },
+  "mount": {
+    "frame": 270,
+    "after": "barGrab",
+    "sfx": [
+      "thud",
+      0.15,
+      0.15,
+      -0.03
+    ]
+  },
+  "ride": {
+    "frame": 272,
+    "after": "mount",
+    "sfx": [
+      "scrape",
+      0.23,
+      0.11,
+      0.05
+    ]
+  },
+  "pedal1": {
+    "frame": 282,
+    "after": "ride",
+    "sfx": [
+      "chit",
+      0.072,
+      0.065,
+      -0.04
+    ]
+  },
+  "pedal2": {
+    "frame": 294,
+    "after": "pedal1",
+    "sfx": [
+      "chit",
+      0.08,
+      0.08,
+      0.06
+    ]
+  },
+  "pedal3": {
+    "frame": 306,
+    "after": "pedal2",
+    "sfx": [
+      "chit",
+      0.072,
+      0.072,
+      0.13
+    ]
+  },
+  "dismount": {
+    "frame": 307,
+    "after": "pedal2"
+  },
+  "exitLanding": {
+    "frame": 317,
+    "after": "dismount",
+    "sfx": [
+      "shoe",
+      0.13,
+      0.15,
+      -0.03
+    ]
+  },
+  "wheelRelease": {
+    "frame": 318,
+    "after": "exitLanding",
+    "sfx": [
+      "rubber",
+      0.24,
+      0.12,
+      0.13
+    ]
+  },
+  "letterSeat": {
+    "frame": 333,
+    "after": "wheelRelease",
+    "sfx": [
+      "resolve",
+      0.32,
+      0.17,
+      0
+    ]
+  },
+  "finalPlant": {
+    "frame": 349,
+    "after": "letterSeat",
+    "sfx": [
+      "shoe",
+      0.12,
+      0.095,
+      -0.16
+    ]
+  }
+}

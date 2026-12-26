@@ -1,0 +1,39 @@
+{
+  "title": "Build Sentences Without Translating",
+  "category": "Speaking Reflex",
+  "reviewStatus": "Approved brief copy and contextual meanings checked",
+  "method": {
+    "steps": ["See a situation", "Choose a familiar chunk", "Complete the sentence"],
+    "scope": "A practical speaking exercise built around noticing language in everyday situations and practising useful phrases.",
+    "source": "https://learnenglish.britishcouncil.org/free-resources/speaking"
+  },
+  "examples": [
+    {
+      "context": "Ordering coffee",
+      "chunk": "I'd like...",
+      "renderedSentence": "I'd like a coffee, please.",
+      "meaningVi": "Cho mình một ly cà phê nhé.",
+      "finding": "I'd expands to I would. Would like plus a noun phrase is a polite way to order. A coffee means one serving in this café context.",
+      "source": "https://dictionary.cambridge.org/grammar/british-grammar/like-verb"
+    },
+    {
+      "context": "Looking for a station",
+      "chunk": "I'm looking for...",
+      "renderedSentence": "I'm looking for the station.",
+      "meaningVi": "Mình đang tìm nhà ga.",
+      "finding": "Looking for means trying to find. The definite article is appropriate for the station in the specific local situation.",
+      "source": "https://dictionary.cambridge.org/dictionary/english/look-for"
+    },
+    {
+      "context": "Asking for assistance finding the same station",
+      "chunk": "Could you help me...?",
+      "renderedSentence": "Could you help me find it?",
+      "meaningVi": "Bạn có thể giúp mình tìm nhà ga đó được không?",
+      "finding": "Could you makes a polite request. Help takes an object (me) followed here by the bare infinitive find. It refers to the station in the previous scene.",
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/requests",
+        "https://dictionary.cambridge.org/grammar/british-grammar/pronouns-personal-i-me-you-him-it-we-us-they-them"
+      ]
+    }
+  ]
+}

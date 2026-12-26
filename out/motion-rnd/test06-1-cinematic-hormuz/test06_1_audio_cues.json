@@ -1,0 +1,105 @@
+{
+  "fps": 60,
+  "sample_rate": 48000,
+  "channels": 2,
+  "seed": 39061,
+  "source_peak_dbfs": -8.25,
+  "cues": [
+    {
+      "frame": 0,
+      "time_seconds": 0.0,
+      "start_sample": 0,
+      "synthesis": "bed",
+      "duration_seconds": 20.0,
+      "visual_event": "Quiet orbital drone spanning the film"
+    },
+    {
+      "frame": 78,
+      "time_seconds": 1.3,
+      "start_sample": 62400,
+      "synthesis": "pulse",
+      "duration_seconds": 2.1,
+      "visual_event": "Hormuz marker enters"
+    },
+    {
+      "frame": 173,
+      "time_seconds": 2.883333333,
+      "start_sample": 138400,
+      "synthesis": "air",
+      "duration_seconds": 2.12,
+      "visual_event": "Atlas descent starts to resolve"
+    },
+    {
+      "frame": 233,
+      "time_seconds": 3.883333333,
+      "start_sample": 186400,
+      "synthesis": "plate",
+      "duration_seconds": 0.93,
+      "visual_event": "Width gauge draws across the strait"
+    },
+    {
+      "frame": 386,
+      "time_seconds": 6.433333333,
+      "start_sample": 308800,
+      "synthesis": "water",
+      "duration_seconds": 3.72,
+      "visual_event": "Camera descends from chart scale to sea level"
+    },
+    {
+      "frame": 458,
+      "time_seconds": 7.633333333,
+      "start_sample": 366400,
+      "synthesis": "engine",
+      "duration_seconds": 2.91,
+      "visual_event": "Commercial tanker comes abreast"
+    },
+    {
+      "frame": 595,
+      "time_seconds": 9.916666667,
+      "start_sample": 476000,
+      "synthesis": "oil",
+      "duration_seconds": 1.63,
+      "visual_event": "Light catches the hull and matches to macro oil"
+    },
+    {
+      "frame": 703,
+      "time_seconds": 11.716666667,
+      "start_sample": 562400,
+      "synthesis": "pulse",
+      "duration_seconds": 1.87,
+      "visual_event": "Twenty takes shape"
+    },
+    {
+      "frame": 802,
+      "time_seconds": 13.366666667,
+      "start_sample": 641600,
+      "synthesis": "air",
+      "duration_seconds": 2.22,
+      "visual_event": "Oil filaments transfer into geographic arcs"
+    },
+    {
+      "frame": 934,
+      "time_seconds": 15.566666667,
+      "start_sample": 747200,
+      "synthesis": "plate",
+      "duration_seconds": 1.82,
+      "visual_event": "The outward energy links become readable"
+    },
+    {
+      "frame": 1031,
+      "time_seconds": 17.183333333,
+      "start_sample": 824800,
+      "synthesis": "oil",
+      "duration_seconds": 1.68,
+      "visual_event": "Camera leaves the orbit and descends"
+    },
+    {
+      "frame": 1121,
+      "time_seconds": 18.683333333,
+      "start_sample": 896800,
+      "synthesis": "end",
+      "duration_seconds": 1.31,
+      "visual_event": "The final headline and source settle"
+    }
+  ]
+}

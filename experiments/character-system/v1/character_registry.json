@@ -1,0 +1,352 @@
+{
+  "id": "series2.character",
+  "version": "1.0.0",
+  "scope": "R&D",
+  "entryPoint": "index.ts",
+  "visualBaseline": "../../../out/test 05.1/reanimate_typography_object_morphing_test_05_1.mp4",
+  "scale": 0.5015,
+  "variants": [
+    {
+      "id": "face-v1",
+      "default": true
+    },
+    {
+      "id": "faceless-historical",
+      "default": false,
+      "option": "renderCharacterSvg(pose, \"faceless\")"
+    }
+  ],
+  "layers": [
+    [
+      "geometry",
+      "geometry.ts",
+      "VERIFIED"
+    ],
+    [
+      "scale",
+      "scale.ts",
+      "VERIFIED"
+    ],
+    [
+      "expressions",
+      "expressions.ts",
+      "VERIFIED"
+    ],
+    [
+      "locomotion",
+      "locomotion.ts",
+      "PARTIAL"
+    ],
+    [
+      "context-interaction",
+      "contacts.ts + interactions.ts",
+      "PARTIAL"
+    ]
+  ],
+  "supportModules": [
+    [
+      "events",
+      "events.ts",
+      "VERIFIED"
+    ],
+    [
+      "transitions",
+      "transitions.ts",
+      "VERIFIED"
+    ],
+    [
+      "svg",
+      "svg.ts",
+      "VERIFIED"
+    ]
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "implementation": "locomotion.ts#createGroundedController",
+      "source": "TEST 05.1 world.ts departing stance",
+      "inputs": "Two initial foot anchors, fixed root X, pelvis and lean",
+      "startPose": "Supported neutral stance",
+      "endPose": "Same stance and locks",
+      "rootMotion": "Stationary",
+      "contacts": "Both feet planted",
+      "timing": "Caller-chosen hold",
+      "expressions": "All presets; neutral or satisfied",
+      "sfx": "Optional settle",
+      "limits": "Standing pose only; breathing and balance dynamics are authored",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "walk",
+      "implementation": "locomotion.ts#createGroundedController",
+      "source": "TEST 05.1 world.ts foot and walking",
+      "inputs": "Route, two placement tracks, pelvis preference, lean, arm swing",
+      "startPose": "Standing or terminal gait pose at current root",
+      "endPose": "Next stance or matched handoff",
+      "rootMotion": "Caller route; no route reset",
+      "contacts": "Alternating surface-relative locks",
+      "timing": "Land and lift-off per placement",
+      "expressions": "All presets; neutral or focus",
+      "sfx": "footPlant, pushOff",
+      "limits": "Route and stride authored; arbitrary terrain and stride ranges unverified",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "run",
+      "implementation": "locomotion.ts#createGroundedController",
+      "source": "TEST 04 world.ts gait; TEST 05.1 world.ts walkingTracks",
+      "inputs": "Faster root route, footfalls, swing clearance, lean",
+      "startPose": "Stance or incoming running phase",
+      "endPose": "Stance or incoming brake phase",
+      "rootMotion": "Caller supplies forward velocity",
+      "contacts": "Planted intervals plus swing; brief flight may be authored",
+      "timing": "Land and lift-off per placement",
+      "expressions": "Neutral, focus",
+      "sfx": "footPlant, pushOff",
+      "limits": "No automatic gait planner or collision detection",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "brake",
+      "implementation": "locomotion.ts#createGroundedController",
+      "source": "TEST 05.1 world.ts walking; TEST 04.1 brace",
+      "inputs": "Decelerating path, existing anchors, pelvis and lean curves",
+      "startPose": "Matches run pose and locks",
+      "endPose": "Stable staggered plant",
+      "rootMotion": "Route decelerates to hold",
+      "contacts": "Incoming foot locks retained",
+      "timing": "Brake event and final plant",
+      "expressions": "Surprised, effort, focus",
+      "sfx": "brake, footPlant",
+      "limits": "No traction or automatic stop distance model",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "jump",
+      "implementation": "locomotion.ts#flightArc",
+      "source": "TEST 03 geometry.ts jump; TEST 04 world.ts aerial",
+      "inputs": "Takeoff/landing points, arc height and progress; articulated targets still required",
+      "startPose": "Authored takeoff",
+      "endPose": "Authored approach to landing",
+      "rootMotion": "Parabolic XY arc primitive",
+      "contacts": "Launch/landing constraints authored",
+      "timing": "Normalized progress; events caller supplied",
+      "expressions": "Focus, surprised, effort",
+      "sfx": "pushOff, takeoff",
+      "limits": "Reusable arc only; authored jump action remains a candidate",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "land",
+      "implementation": "locomotion.ts#createGroundedController",
+      "source": "TEST 04.1 world.ts wPose and ledge recovery",
+      "inputs": "Landing foot anchor, incoming pose, pelvis compression curve",
+      "startPose": "Authored descent",
+      "endPose": "Stable stance or running pose",
+      "rootMotion": "Authored impact and recovery",
+      "contacts": "Impact handoff keeps platform-relative anchor",
+      "timing": "Landing and recovery frames",
+      "expressions": "Effort, satisfied",
+      "sfx": "landing, footPlant",
+      "limits": "No standalone impact/recovery action or validated flight handoffs",
+      "status": "NOT IMPLEMENTED"
+    },
+    {
+      "id": "climb",
+      "implementation": "locomotion.ts#createGroundedController",
+      "source": "TEST 05.1 world.ts stairAnchor, walkingTracks and reach envelope",
+      "inputs": "Tread anchors, lift-offs, route, pelvis and reach envelope",
+      "startPose": "Supported approach at first tread",
+      "endPose": "Deck stance with active locks",
+      "rootMotion": "Authored ascent route and weight transfer",
+      "contacts": "Tread-local supports",
+      "timing": "Morph complete before land; lift-off per tread",
+      "expressions": "Focus, effort",
+      "sfx": "stairLand, pushOff",
+      "limits": "No auto stair generation or collision; caller checks rise, toe clearance and reach",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "hand-grip-release",
+      "implementation": "contacts.ts#applyHandContact",
+      "source": "TEST 04.1 grip/release; TEST 05.1 grip window",
+      "inputs": "Base pose, limb index, anchor and four frame boundaries",
+      "startPose": "Hand in free pose",
+      "endPose": "Returns to caller's free pose",
+      "rootMotion": "Inherits input trajectory",
+      "contacts": "Shared wrist anchor while lock active",
+      "timing": "Approach, lock, release-start and release-end",
+      "expressions": "Any preset",
+      "sfx": "contact, grip, release",
+      "limits": "One constraint per hand; caller evaluates reach and load posture",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "push",
+      "implementation": "contacts.ts#applyHandContact",
+      "source": "TEST 04.1 stopAnchor and pressure; TEST 05.1 D contact",
+      "inputs": "Surface anchor, pose/root and object response track",
+      "startPose": "Free approach",
+      "endPose": "Loaded contact pose or release",
+      "rootMotion": "Storyboard supplies lean and force illusion",
+      "contacts": "Shared limb-to-surface anchor",
+      "timing": "Contact precedes deformation",
+      "expressions": "Focus, effort",
+      "sfx": "contact, glyphResponse",
+      "limits": "Physical glyph contact verified; no generic force or object solver",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "pull",
+      "implementation": "contacts.ts#applyHandContact",
+      "source": "TEST 04.1 pullAnchor; TEST 05.1 lever grip",
+      "inputs": "Moving anchor, authored counterweight and root route",
+      "startPose": "Gripped pose",
+      "endPose": "Releasable pose with active grip",
+      "rootMotion": "Follows supplied counter-movement",
+      "contacts": "Lock persists until release event",
+      "timing": "Grab, load/pull and release",
+      "expressions": "Effort, happy",
+      "sfx": "grip, pull, release",
+      "limits": "Verified grip/pull handoffs with baseline poses; body-load choreography remains authored",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "brace",
+      "implementation": "contacts.ts + locomotion.ts",
+      "source": "TEST 04 original brace; TEST 04.1 world.ts provides contact correction",
+      "inputs": "Stable foot anchors, loaded pose, hand window",
+      "startPose": "Approach or stationary support",
+      "endPose": "Loaded support pose",
+      "rootMotion": "Caller chooses lean and root",
+      "contacts": "One or more contacts can be supplied",
+      "timing": "Caller chooses brace and unload frames",
+      "expressions": "Effort, focus",
+      "sfx": "brace, thud",
+      "limits": "No standalone brace controller; combine verified primitives",
+      "status": "NOT IMPLEMENTED"
+    },
+    {
+      "id": "platform-attach",
+      "implementation": "contacts.ts#surfaceFoot",
+      "source": "TEST 04.1 world.ts platform-local W attachment",
+      "inputs": "Surface origin/rotation sampler, local point and sole radius",
+      "startPose": "Contact acquisition",
+      "endPose": "Stable lock or controlled swing",
+      "rootMotion": "Caller follows platform with root path",
+      "contacts": "Local shoe attachment",
+      "timing": "Called each planted frame",
+      "expressions": "Any preset",
+      "sfx": "footPlant, platformTransfer",
+      "limits": "Verified rigid 2D transform; scaling/deforming anchors supplied by caller",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "door-handle",
+      "implementation": "interactions.ts#createDoor + contacts.ts#applyHandContact",
+      "source": "TEST 05 world.ts doorProject; TEST 05.1 grip timing",
+      "inputs": "Hinge, top, leaf position, angle, shared handle and grip frames",
+      "startPose": "Approach or closed-door grip",
+      "endPose": "Release beside open door",
+      "rootMotion": "Authored world trajectory",
+      "contacts": "Grip follows projected lever",
+      "timing": "Grab before swing; release after clear frame",
+      "expressions": "Focus, effort, happy",
+      "sfx": "grip, hingeOpen, release",
+      "limits": "Side-on projection; clearance and doorway traversal path authored",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "door-traversal",
+      "implementation": "locomotion.ts#createGroundedController",
+      "source": "TEST 05.1 world.ts passage; TEST 05 door aperture",
+      "inputs": "Open event, aperture geometry and route",
+      "startPose": "Door visibly clear; hand released",
+      "endPose": "Grounded beyond threshold",
+      "rootMotion": "Supplied passage route and camera",
+      "contacts": "Stable step and threshold timing",
+      "timing": "Clear before entry; traversal and exit",
+      "expressions": "Happy, neutral",
+      "sfx": "passage, threshold",
+      "limits": "Composition recipe; reusable clearance/camera solver unavailable",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "bike-mount",
+      "implementation": "interactions.ts#createMount",
+      "source": "TEST 05.1 world.ts mounting",
+      "inputs": "Entry sample, cycle and ride controller, lift offsets, grip timing and pelvis arc",
+      "startPose": "Approach planted stance",
+      "endPose": "Saddle, bars and pedals aligned",
+      "rootMotion": "Blends onto authored saddle position",
+      "contacts": "Grip reaches before mounting; feet transfer to pedals",
+      "timing": "Lift, bar grab and seated frame",
+      "expressions": "Focus, excited",
+      "sfx": "barGrab, mount",
+      "limits": "Stationary setup and side-on mount tested; moving or opposite-side mount unverified",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "bike-ride",
+      "implementation": "interactions.ts#createCycle + createRide",
+      "source": "TEST 05.1 world.ts riding and TEST 05 world.ts bikeTravel",
+      "inputs": "Saddle, grips, crank, travel and crank-angle tracks",
+      "startPose": "Mounted pose",
+      "endPose": "Seated pose at exit boundary",
+      "rootMotion": "Travel drives pelvis and wheel rotation",
+      "contacts": "Both hands, both pedals and saddle held",
+      "timing": "Continuous frame sample; authored crank cadence",
+      "expressions": "Happy, focus",
+      "sfx": "pedal, roll",
+      "limits": "Side-on linkage; dismount and physical gear ratio remain authored",
+      "status": "VERIFIED"
+    }
+  ],
+  "handoffs": [
+    {
+      "transition": "run → brake",
+      "status": "VERIFIED",
+      "evidence": "Independent grounded route keeps foot locks"
+    },
+    {
+      "transition": "run → jump",
+      "status": "UNVERIFIED",
+      "evidence": "Flight arc candidate only"
+    },
+    {
+      "transition": "jump → land",
+      "status": "UNVERIFIED",
+      "evidence": "Flight arc and grounded support have separate inputs"
+    },
+    {
+      "transition": "land → run",
+      "status": "UNVERIFIED",
+      "evidence": "No reusable landing action"
+    },
+    {
+      "transition": "grab → pull",
+      "status": "VERIFIED",
+      "evidence": "TEST 05.1 lever and opening frame"
+    },
+    {
+      "transition": "pull → release",
+      "status": "VERIFIED",
+      "evidence": "Actual hand window releases to free target"
+    },
+    {
+      "transition": "door opening → traversal",
+      "status": "PARTIAL",
+      "evidence": "Source choreography observed; general clearance and traversal adapter unavailable"
+    },
+    {
+      "transition": "stair ascent → walking",
+      "status": "VERIFIED",
+      "evidence": "TEST 05.1 route and tread/deck tracks, with a separate walking arm profile"
+    },
+    {
+      "transition": "mounting → riding",
+      "status": "VERIFIED",
+      "evidence": "TEST 05.1 fixture matches pose, locks and adjacent pelvis velocities"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "geometry": "Two ink ellipses and one quadratic mouth in the solved head's local coordinate system.",
+  "transform": "Solved head center, pose lean plus local head rotation, uniform scale.",
+  "expressions": {
+    "NEUTRAL": {
+      "eyeWidth": 3.7,
+      "eyeHeight": 5.2,
+      "spread": 16,
+      "gaze": 4,
+      "mouthWidth": 10,
+      "curve": 0,
+      "opening": 0
+    },
+    "HAPPY": {
+      "eyeWidth": 3.8,
+      "eyeHeight": 4.9,
+      "spread": 16,
+      "gaze": 5,
+      "mouthWidth": 14,
+      "curve": 9,
+      "opening": 0
+    },
+    "SURPRISED": {
+      "eyeWidth": 4.4,
+      "eyeHeight": 7.2,
+      "spread": 16.5,
+      "gaze": 6,
+      "mouthWidth": 8,
+      "curve": 0,
+      "opening": 8.5
+    },
+    "FOCUS": {
+      "eyeWidth": 4.1,
+      "eyeHeight": 4,
+      "spread": 16,
+      "gaze": 7,
+      "mouthWidth": 10,
+      "curve": -1.8,
+      "opening": 0
+    },
+    "EFFORT": {
+      "eyeWidth": 4.2,
+      "eyeHeight": 3.5,
+      "spread": 15.5,
+      "gaze": 6,
+      "mouthWidth": 11,
+      "curve": -3.5,
+      "opening": 1.2
+    },
+    "EXCITED": {
+      "eyeWidth": 4.2,
+      "eyeHeight": 6,
+      "spread": 16,
+      "gaze": 5,
+      "mouthWidth": 16,
+      "curve": 10,
+      "opening": 4.5
+    },
+    "SATISFIED": {
+      "eyeWidth": 3.9,
+      "eyeHeight": 4.7,
+      "spread": 16,
+      "gaze": 1.5,
+      "mouthWidth": 13,
+      "curve": 7.5,
+      "opening": 0
+    }
+  },
+  "sequence": [
+    {
+      "frame": 0,
+      "name": "NEUTRAL",
+      "transitionFrames": 0,
+      "reason": "Approach"
+    },
+    {
+      "frame": 26,
+      "name": "SURPRISED",
+      "transitionFrames": 5,
+      "reason": "Brakes at DOOR"
+    },
+    {
+      "frame": 36,
+      "name": "FOCUS",
+      "transitionFrames": 6,
+      "reason": "Touches D"
+    },
+    {
+      "frame": 74,
+      "name": "EFFORT",
+      "transitionFrames": 5,
+      "reason": "Loads the lever"
+    },
+    {
+      "frame": 91,
+      "name": "HAPPY",
+      "transitionFrames": 6,
+      "reason": "Aperture clears"
+    },
+    {
+      "frame": 126,
+      "name": "FOCUS",
+      "transitionFrames": 7,
+      "reason": "Prepares the first step"
+    },
+    {
+      "frame": 173,
+      "name": "EFFORT",
+      "transitionFrames": 7,
+      "reason": "Transfers weight on the stair"
+    },
+    {
+      "frame": 198,
+      "name": "NEUTRAL",
+      "transitionFrames": 7,
+      "reason": "Looks toward BIKE"
+    },
+    {
+      "frame": 228,
+      "name": "SURPRISED",
+      "transitionFrames": 6,
+      "reason": "The tire lobes separate"
+    },
+    {
+      "frame": 245,
+      "name": "EXCITED",
+      "transitionFrames": 7,
+      "reason": "The tires resolve"
+    },
+    {
+      "frame": 256,
+      "name": "FOCUS",
+      "transitionFrames": 6,
+      "reason": "Prepares to mount"
+    },
+    {
+      "frame": 272,
+      "name": "HAPPY",
+      "transitionFrames": 8,
+      "reason": "Cycling forward"
+    },
+    {
+      "frame": 333,
+      "name": "SATISFIED",
+      "transitionFrames": 7,
+      "reason": "The tire resolves into O"
+    }
+  ],
+  "blinks": [
+    61,
+    214,
+    351
+  ],
+  "sheet": [
+    {
+      "label": "NEUTRAL",
+      "frame": 12,
+      "parameters": {
+        "eyeWidth": 3.7,
+        "eyeHeight": 5.2,
+        "spread": 16,
+        "gaze": 4,
+        "mouthWidth": 10,
+        "curve": 0,
+        "opening": 0
+      },
+      "headPixels": [
+        220.72527462004626,
+        1046.9714050146913
+      ],
+      "headDiameterPixels": 124.91658580751164
+    },
+    {
+      "label": "SURPRISED",
+      "frame": 31,
+      "parameters": {
+        "eyeWidth": 4.4,
+        "eyeHeight": 7.2,
+        "spread": 16.5,
+        "gaze": 6,
+        "mouthWidth": 8,
+        "curve": 0,
+        "opening": 8.5
+      },
+      "headPixels": [
+        397.230034155213,
+        1044.4789251907685
+      ],
+      "headDiameterPixels": 127.31999312631172
+    },
+    {
+      "label": "FOCUS",
+      "frame": 51,
+      "parameters": {
+        "eyeWidth": 4.1,
+        "eyeHeight": 4,
+        "spread": 16,
+        "gaze": 7,
+        "mouthWidth": 10,
+        "curve": -1.8,
+        "opening": 0
+      },
+      "headPixels": [
+        408.3383310014279,
+        1037.5624861953909
+      ],
+      "headDiameterPixels": 133.27726301775763
+    },
+    {
+      "label": "EFFORT",
+      "frame": 83,
+      "parameters": {
+        "eyeWidth": 4.2,
+        "eyeHeight": 3.5,
+        "spread": 15.5,
+        "gaze": 6,
+        "mouthWidth": 11,
+        "curve": -3.5,
+        "opening": 1.2
+      },
+      "headPixels": [
+        384.7063120670241,
+        1020.1075991715659
+      ],
+      "headDiameterPixels": 139.17079509438418
+    },
+    {
+      "label": "EXCITED",
+      "frame": 253,
+      "parameters": {
+        "eyeWidth": 4.2,
+        "eyeHeight": 6,
+        "spread": 16,
+        "gaze": 5,
+        "mouthWidth": 16,
+        "curve": 10,
+        "opening": 4.5
+      },
+      "headPixels": [
+        532.038316905983,
+        886.2643348465318
+      ],
+      "headDiameterPixels": 136.8092
+    },
+    {
+      "label": "HAPPY",
+      "frame": 293,
+      "parameters": {
+        "eyeWidth": 3.8,
+        "eyeHeight": 4.9,
+        "spread": 16,
+        "gaze": 5,
+        "mouthWidth": 14,
+        "curve": 9,
+        "opening": 0
+      },
+      "headPixels": [
+        572.0817302700502,
+        809.56603551298
+      ],
+      "headDiameterPixels": 130.5967143252828
+    },
+    {
+      "label": "SATISFIED",
+      "frame": 344,
+      "parameters": {
+        "eyeWidth": 3.9,
+        "eyeHeight": 4.7,
+        "spread": 16,
+        "gaze": 1.5,
+        "mouthWidth": 13,
+        "curve": 7.5,
+        "opening": 0
+      },
+      "headPixels": [
+        321.09713754585863,
+        864.930395202172
+      ],
+      "headDiameterPixels": 139.29664
+    }
+  ]
+}

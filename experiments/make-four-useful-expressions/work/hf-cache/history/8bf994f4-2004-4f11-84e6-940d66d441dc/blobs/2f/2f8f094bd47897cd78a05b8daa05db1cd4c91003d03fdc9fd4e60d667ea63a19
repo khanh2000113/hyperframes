@@ -1,0 +1,7 @@
+from pathlib import Path
+p=Path("review.py")
+s=p.read_text(encoding="utf-8-sig")
+s=s.replace('save("make_four_character_motion_qc.json",{','arrival=[{"frame":event["frame"],"side":event["id"].split("-")[1]} for event in motion["events"] if event["id"].startswith("arrival-")]\narrival_intervals=[b["frame"]-a["frame"] for a,b in zip(arrival,arrival[1:])]\nsave("make_four_character_motion_qc.json",{')
+s=s.replace('"canonicalArmRatio":.88,','"canonicalArmRatio":.88,"arrivalLandings":arrival,"arrivalLandingIntervalsFrames":arrival_intervals,')
+s=s.replace('"issuesAndReviewLimits":findings["issues"],','"issuesAndReviewLimits":findings["issues"],')
+p.write_text(s,encoding="utf-8")

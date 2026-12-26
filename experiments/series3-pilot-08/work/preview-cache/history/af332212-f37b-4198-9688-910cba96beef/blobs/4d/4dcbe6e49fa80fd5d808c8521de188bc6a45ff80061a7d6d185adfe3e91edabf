@@ -1,0 +1,241 @@
+{
+  "frames": 840,
+  "scales": [
+    0.5015
+  ],
+  "actualFootContactChecks": 628,
+  "maxPlantedTargetDrift": 5.684341886080802e-14,
+  "maxLockedFootResidual": 0,
+  "maxLockedHandResidual": 0,
+  "maxFreeHandTargetResidual": 16.35143348869812,
+  "largestContactResiduals": [],
+  "maxRootDelta": 7.520519055262482,
+  "maxCameraDelta": 4.25947905322204,
+  "maxWorldHeadDelta": 9.01398646462799,
+  "averageKneeDegrees": {
+    "wakeToJacket": {
+      "minimum": 82.65748581408714,
+      "mean": 138.979847185614
+    },
+    "outgoing": {
+      "minimum": 85.6949152139885,
+      "mean": 139.87173421121446
+    },
+    "returning": {
+      "minimum": 68.5592386348936,
+      "mean": 133.90844192049295
+    }
+  },
+  "actionHandoffs": [
+    {
+      "from": "recline",
+      "to": "stretch",
+      "check": {
+        "frame": 110,
+        "positionDelta": 0,
+        "velocityDelta": 0,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "stretch",
+      "to": "rise",
+      "check": {
+        "frame": 128,
+        "positionDelta": 0,
+        "velocityDelta": 0.003672607264547878,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "rise",
+      "to": "walk-to-jacket",
+      "check": {
+        "frame": 156,
+        "positionDelta": 0,
+        "velocityDelta": 0.02484108314399691,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "walk-to-jacket",
+      "to": "reach",
+      "check": {
+        "frame": 273,
+        "positionDelta": 0,
+        "velocityDelta": 0,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "reach",
+      "to": "hold-garment",
+      "check": {
+        "frame": 290,
+        "positionDelta": 0,
+        "velocityDelta": 0,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "hold-garment",
+      "to": "dress",
+      "check": {
+        "frame": 293,
+        "positionDelta": 0,
+        "velocityDelta": 0,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "dress",
+      "to": "release",
+      "check": {
+        "frame": 331,
+        "positionDelta": 0,
+        "velocityDelta": 0.10863688046534162,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "release",
+      "to": "head-out",
+      "check": {
+        "frame": 390,
+        "positionDelta": 0,
+        "velocityDelta": 0.4743275850413153,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "head-out",
+      "to": "portal-cross",
+      "check": {
+        "frame": 475,
+        "positionDelta": 0,
+        "velocityDelta": 1.232758215931548,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "portal-cross",
+      "to": "turn",
+      "check": {
+        "frame": 581,
+        "positionDelta": 0,
+        "velocityDelta": 1.129352967625896,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "turn",
+      "to": "come-back",
+      "check": {
+        "frame": 594,
+        "positionDelta": 0,
+        "velocityDelta": 0.10793858063893076,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "come-back",
+      "to": "enter",
+      "check": {
+        "frame": 768,
+        "positionDelta": 0,
+        "velocityDelta": 2.350620724231554,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    },
+    {
+      "from": "enter",
+      "to": "settle",
+      "check": {
+        "frame": 811,
+        "positionDelta": 0,
+        "velocityDelta": 1.5924865951118814,
+        "lean": 0,
+        "headRotation": 0,
+        "tilt": 0,
+        "changed": [],
+        "lockError": 0,
+        "scaleMatches": true,
+        "ok": true
+      }
+    }
+  ],
+  "deterministicReSeek": true,
+  "portalCrossingOffset": 0
+}

@@ -1,0 +1,49 @@
+from pathlib import Path
+
+p=Path("motion.ts")
+s=p.read_text()
+s=s.replace("const guestX = (f:number) => -(929 - 158*ease(f,653,711));","const guestX = (f:number) => -(891 - 120*ease(f,657,713));")
+s=s.replace("const friendBack = (f:number) => -(1078 - 259*ease(f,507,602));","const friendBack = (f:number) => -(1078 - 259*ease(f,507,602) + 98*ease(f,622,676));")
+s=s.replace("const guestSteps = [668,683,698,713];","const guestSteps = [676,689,702,715];\nconst giveSpaceSteps = [637,651,664,678];")
+s=s.replace("land:number[]; running?:boolean","land:number[]; running?:boolean; firstStop?:{lastStep:number;frame:number}")
+s=s.replace("function feet({start,end,root,land,running=false}:RouteOptions)","function feet({start,end,root,land,running=false,firstStop}:RouteOptions)")
+s=s.replace("const x=lastForSide?root(end)+(side?13:-13):root(frame+(running?6:8));","const midStop=firstStop&&i>=firstStop.lastStep-1&&i<=firstStop.lastStep;\n      const x=lastForSide?root(end)+(side?13:-13):midStop?root(firstStop.frame)+(side?13:-13):root(frame+(running?6:8));")
+s=s.replace("const liftOff=i===0?start: i===1?start+8:land[i-1]+(running?1:2);","const liftOff=i===0?start: i===1?start+8:firstStop&&i===firstStop.lastStep+1?625:land[i-1]+(running?1:2);")
+s=s.replace("...feetCues(\"guest\",guestSteps,.065,.30),","...feetCues(\"guest\",guestSteps,.065,.30),")
+s=s.replace('ev("cake-land",620,"table-contact",["ceramic",.23,.17,.22],["check"]),','ev("cake-land",620,"table-contact",["ceramic",.23,.17,.22],["check"]),\n  ...feetCues("make-room",giveSpaceSteps,.052,.35),')
+s=s.replace("return floor-79-","return floor-81-")
+s=s.replace("[647,555],confirm","[651,535],confirm")
+s=s.replace("start:507,end:603,root:friendBack,land:arrivalSteps,running:true","start:507,end:678,root:friendBack,land:[...arrivalSteps,...giveSpaceSteps],running:true,firstStop:{lastStep:arrivalSteps.length-1,frame:603}")
+s=s.replace("+5*during(f,607,617,622,631),","+5*during(f,607,617,622,631)-6*during(f,625,641,660,677),")
+s=s.replace("start:653,end:714,root:guestX","start:658,end:715,root:guestX")
+s=s.replace('const unwrap=during(f,732,at("unwrap"),747,753);','const unwrap=during(f,732,at("unwrap"),742,748);')
+s=s.replace('[-giftState(f).x-32,585-32*giftState(f).open],unwrap','[-lidGrip(f)[0],lidGrip(f)[1]],unwrap')
+s=s.replace("export const cakeAnchor", """export function lidPose(openness:number) {
+  const lift=Math.sin(Math.PI*openness)*17;
+  return {x:-10*openness,y:-70-lift+47*openness,angle:26*openness};
+}
+export function lidGrip(f:number):Point {
+  const gift=giftState(f), lid=lidPose(gift.open);
+  const angle=lid.angle*Math.PI/180;
+  return [gift.x+lid.x+44*Math.cos(angle)-7*Math.sin(angle),gift.y+lid.y+44*Math.sin(angle)+7*Math.cos(angle)];
+}
+export const cakeAnchor""")
+p.write_text(s,encoding="utf-8")
+
+p=Path("scene.ts")
+s=p.read_text()
+s=s.replace('giftState, mix,','giftState, lidPose, mix,')
+s=s.replace('  const lid=group(tie+', '  const pose=lidPose(opening);\n  const lid=group(tie+')
+s=s.replace('xy(0,-70-35*opening)+" rotate("+num(-19*opening)+" -43 6)"','xy(pose.x,pose.y)+" rotate("+num(pose.angle)+")"')
+s=s.replace('xy(0,-56-41*opening)+" rotate(-9)"','xy(0,-68-39*opening)+" rotate(-9) scale(.75)"')
+s=s.replace('const guestAlpha=ease(f,651,670);','const guestAlpha=ease(f,658,674);')
+s=s.replace('xy(670,541+(1-show)*14)','xy(670,521+(1-show)*14)')
+s=s.replace('+goldBox+checkSheet(f);','+goldBox;')
+s=s.replace('world+=group(character(cast[2],f),"",guestAlpha);','world+=group(character(cast[2],f),"",guestAlpha);\n  world+=checkSheet(f);')
+s=s.replace('label("SURPRISE!",0,0,18,coralInk,"middle",3),xy(666,525)','label("SURPRISE!",0,0,17,coralInk,"middle",3),xy(727,422)')
+s=s.replace('[390,336,294,398]','[390,336,294,398]')
+p.write_text(s,encoding="utf-8")
+
+p=Path("build.mjs")
+s=p.read_text(encoding="utf-8-sig").replace("cakeAnchor,checklistPress","cakeAnchor,checklistPress,lidGrip").replace("[647,555]","[651,535]").replace("[g.x+32,585]","lidGrip(f)").replace("cake:cameraStub(c)","cake:c").replace("function cameraStub(c){return c;}\n","")
+p.write_text(s,encoding="utf-8")

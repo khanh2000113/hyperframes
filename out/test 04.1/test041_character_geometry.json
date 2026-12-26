@@ -1,0 +1,82 @@
+{
+  "title": "Test 04.1 character source and geometry",
+  "source": "C:\\Github\\hyperframes\\examples\\core-verb-get\\src\\Art.tsx",
+  "productionComponent": "Person, commit 54b37fedd; production lineage from Survival English origin/survival-english-shotcraft b7649b87d",
+  "sourceEvidence": "C:\\Github\\hyperframes\\shared-data\\core_verb_get_stills\\beat-01-hook.png",
+  "baselineManifest": "C:\\Github\\hyperframes\\out\\test 04\\test04_character_source_manifest.json",
+  "rigImplementation": "C:\\Github\\hyperframes\\experiments\\character-typography-04\\rig.ts",
+  "sheet": "C:/Github/hyperframes/out/test 04.1/test041_character_identity_sheet.png",
+  "geometry": {
+    "headShape": "circle",
+    "headCenter": [
+      0,
+      13
+    ],
+    "headDiameter": 124,
+    "headFill": "#FFFFFF",
+    "headToNeutralDesignHeight": "124:367, excluding outline",
+    "strokeWidth": 8,
+    "mainOutline": "#141416",
+    "caps": "round",
+    "joins": "round",
+    "collarStrokeWidth": 5,
+    "torsoFill": "#E8DDF9",
+    "shoulders": [
+      [
+        -48,
+        115
+      ],
+      [
+        43,
+        115
+      ]
+    ],
+    "hips": [
+      [
+        -11,
+        210
+      ],
+      [
+        14,
+        210
+      ]
+    ],
+    "neutralAnkles": [
+      [
+        -70,
+        318
+      ],
+      [
+        67,
+        318
+      ]
+    ],
+    "armSegments": [
+      [
+        44.4501,
+        49.2576
+      ],
+      [
+        50.6372,
+        49.1032
+      ]
+    ],
+    "legSegments": [
+      [
+        64.8845,
+        58.5235
+      ],
+      [
+        69.0797,
+        51.6236
+      ]
+    ]
+  },
+  "adaptations": [
+    "Inherited Test 04 blank face and existing shirt shape retinted violet.",
+    "Inherited articulated limbs derived from the production neutral geometry. The source contains pose paths and the deterministic two-link motion rig is local.",
+    "Revised inputs use the same solver and geometry module; no new character geometry."
+  ],
+  "remainingIdentityDeviation": "Faceless treatment removes the production source facial marks and retints the original shirt. No separate approved full-body faceless source was located.",
+  "status": "PARTIAL"
+}

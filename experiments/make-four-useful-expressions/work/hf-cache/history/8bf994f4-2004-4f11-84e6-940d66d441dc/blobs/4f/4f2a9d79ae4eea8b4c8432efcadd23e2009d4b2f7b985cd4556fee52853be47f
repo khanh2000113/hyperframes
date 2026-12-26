@@ -1,0 +1,46 @@
+[
+  {
+    "key": "MAKE UP YOUR MIND",
+    "lead": "I can't",
+    "hit": "make up my mind!",
+    "english": "I can't make up my mind!",
+    "vi": "Mình không biết chọn quà nào!",
+    "meaning": "I cannot decide between the gifts.",
+    "start": 132,
+    "end": 251,
+    "role": "organizer"
+  },
+  {
+    "key": "MAKE SURE",
+    "lead": "you bring the cake!",
+    "hit": "Make sure",
+    "english": "Make sure you bring the cake!",
+    "vi": "Nhớ mang bánh kem nhé!",
+    "meaning": "Ensure the cake is brought to the party.",
+    "start": 347,
+    "end": 443,
+    "role": "organizer"
+  },
+  {
+    "key": "MAKE IT",
+    "lead": "just in time!",
+    "hit": "I made it",
+    "english": "I made it just in time!",
+    "vi": "Mình đến vừa kịp giờ!",
+    "meaning": "I successfully arrived at the party at the last possible moment.",
+    "start": 592,
+    "end": 660,
+    "role": "friend"
+  },
+  {
+    "key": "MAKE SOMEONE'S DAY",
+    "lead": "You",
+    "hit": "made my day!",
+    "english": "You made my day!",
+    "vi": "Bạn làm mình vui quá!",
+    "meaning": "Your surprise made me very happy.",
+    "start": 757,
+    "end": 839,
+    "role": "guest"
+  }
+]

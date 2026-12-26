@@ -1,0 +1,52 @@
+{
+  "test": "05.3",
+  "composition": "C:/Github/hyperframes/experiments/character-cross-engine-05-3/index.html",
+  "character": {
+    "registry": "C:/Github/hyperframes/experiments/character-system/v1/character_registry.json",
+    "entry": "C:/Github/hyperframes/experiments/character-system/v1/index.ts",
+    "integrationGuide": "C:/Github/hyperframes/experiments/character-system/v1/CHARACTER_SYSTEM_INDEX.md",
+    "baselineValidation": "C:/Github/hyperframes/experiments/character-system/v1/validation/validation_results.json",
+    "rig": "C:/Github/hyperframes/experiments/character-typography-04/rig.ts",
+    "scale": 0.5015,
+    "reuse": "Direct geometry, pose solver, grounded controller, gait tracks, hand windows, expression presets, motion clock and SVG rendering",
+    "localChoreography": "Authored placement, floor, root path, run/brake boundary, release and recovery. Existing Action Library preserved."
+  },
+  "effectsRegistry": "C:/Github/REANIMATE/effect_library/registry.json",
+  "effects": [
+    {
+      "id": "reanimate.canvas.rotating-knockout-card",
+      "version": "1.0.0",
+      "registryStatus": "standalone-verified",
+      "registryApproval": "pending",
+      "source": "C:\\Github\\REANIMATE\\effect_library\\catalog\\rotating-knockout-card\\1.0.0\\index.mjs",
+      "sha256": "C266D25B95AAD3322FEAB4F950251C72BEE90537AF99BE4F5FF97FC88D2D4E23",
+      "reuse": "Direct catalog source with parameter overrides and host adaptation",
+      "purpose": "Native card render, shared matrix for physical wrist target and UI output port, native fitText for pre-contact lettering"
+    },
+    {
+      "id": "reanimate.canvas.lock-halo-morph",
+      "version": "1.0.0",
+      "registryStatus": "standalone-verified",
+      "registryApproval": "pending",
+      "source": "C:\\Github\\REANIMATE\\effect_library\\catalog\\lock-halo-morph\\1.0.0\\index.mjs",
+      "sha256": "2152373C99F010ED584F8BE607EFD96305474795F4333A50BCDC2C911F1E4A17",
+      "reuse": "Direct catalog source with parameter overrides and host adaptation",
+      "purpose": "Native lock and violet halo rendered after card activation, registered to the measured card output port"
+    }
+  ],
+  "engine": {
+    "name": "HyperFrames",
+    "version": "0.9.15",
+    "kind": "Native HTML composition and CLI renderer through registerFrameSource",
+    "adapter": "hyperframes.ts"
+  },
+  "sound": {
+    "source": "experiments/typography-object-morphing-05-1/sound.py",
+    "adapter": "Character System V1 series2CueMap",
+    "cueCount": 14
+  },
+  "typeCorrection": {
+    "source": "experiments/character-typography-03/geometry.ts",
+    "change": "Validated glyph JSON boundary; numeric data preserved"
+  }
+}

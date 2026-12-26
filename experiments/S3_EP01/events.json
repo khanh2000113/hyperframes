@@ -1,0 +1,119 @@
+{
+  "freeze": {
+    "frame": 32,
+    "sfx": [
+      "tension",
+      0.24,
+      0.13,
+      -0.15
+    ]
+  },
+  "scatter": {
+    "frame": 73,
+    "sfx": [
+      "sweep",
+      0.28,
+      0.16,
+      -0.2
+    ]
+  },
+  "collision": {
+    "frame": 104,
+    "sfx": [
+      "click.wav",
+      0.1,
+      0.17,
+      0.25
+    ]
+  },
+  "interrupt": {
+    "frame": 124,
+    "sfx": [
+      "thud",
+      0.15,
+      0.13,
+      0.12
+    ]
+  },
+  "starter": {
+    "frame": 150,
+    "sfx": [
+      "snap.wav",
+      0.15,
+      0.17,
+      0
+    ]
+  },
+  "reach": {
+    "frame": 213,
+    "sfx": [
+      "pop.wav",
+      0.12,
+      0.14,
+      -0.19
+    ]
+  },
+  "case-click": {
+    "frame": 269,
+    "sfx": [
+      "click.wav",
+      0.16,
+      0.15,
+      -0.18
+    ]
+  },
+  "set-case": {
+    "frame": 325,
+    "sfx": [
+      "thud",
+      0.18,
+      0.16,
+      0.05
+    ]
+  },
+  "roof-close": {
+    "frame": 396,
+    "sfx": [
+      "rubber",
+      0.25,
+      0.15,
+      -0.23
+    ]
+  },
+  "door-shut": {
+    "frame": 431,
+    "sfx": [
+      "thud",
+      0.16,
+      0.13,
+      -0.26
+    ]
+  },
+  "meet": {
+    "frame": 540,
+    "sfx": [
+      "snap.wav",
+      0.14,
+      0.15,
+      0.05
+    ]
+  },
+  "release": {
+    "frame": 572,
+    "sfx": [
+      "sweep",
+      0.36,
+      0.11,
+      0.04
+    ]
+  },
+  "recap": {
+    "frame": 603,
+    "sfx": [
+      "chime.wav",
+      0.63,
+      0.14,
+      -0.05
+    ]
+  }
+}

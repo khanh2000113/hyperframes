@@ -1,0 +1,270 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 4,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 3.212,
+        "selector": "#line-stuck-reply",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 686.67,
+          "top": 695.11,
+          "right": 702.48,
+          "bottom": 766.15,
+          "width": 15.81,
+          "height": 71.04
+        },
+        "containerSelector": "#line-work",
+        "text": "I",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 686.67,
+          "y": 695.11,
+          "width": 15.81,
+          "height": 71.04
+        },
+        "firstSeen": 3.212,
+        "lastSeen": 3.212,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.212
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 3.212,
+        "selector": "#line-work",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 684.74,
+          "top": 707.34,
+          "right": 826.2,
+          "bottom": 798.33,
+          "width": 141.46,
+          "height": 90.99
+        },
+        "containerSelector": "#line-to",
+        "text": "work",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 684.74,
+          "y": 707.34,
+          "width": 141.46,
+          "height": 90.99
+        },
+        "firstSeen": 3.212,
+        "lastSeen": 3.212,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.212
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 4.167,
+        "selector": "#line-work",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 626.66,
+          "top": 804.57,
+          "right": 769.01,
+          "bottom": 903.7,
+          "width": 142.35,
+          "height": 99.13
+        },
+        "containerSelector": "#world > svg:nth-of-type(1) > g:nth-of-type(1) > circle:nth-of-type(1)",
+        "text": "work",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 427.7,
+          "top": 696.34,
+          "right": 660.16,
+          "bottom": 928.29,
+          "width": 232.46,
+          "height": 231.94
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 25
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 626.66,
+          "y": 804.57,
+          "width": 142.35,
+          "height": 99.13
+        },
+        "firstSeen": 4.167,
+        "lastSeen": 4.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.167
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 4.167,
+        "selector": "#line-went",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 464.63,
+          "top": 560.92,
+          "right": 603.41,
+          "bottom": 653.14,
+          "width": 138.78,
+          "height": 92.22
+        },
+        "containerSelector": "#world > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(7) > rect:nth-of-type(1)",
+        "text": "went",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 446.17,
+          "top": 547.53,
+          "right": 622.77,
+          "bottom": 670.54,
+          "width": 176.6,
+          "height": 123.01
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 25
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 464.63,
+          "y": 560.92,
+          "width": 138.78,
+          "height": 92.22
+        },
+        "firstSeen": 4.167,
+        "lastSeen": 4.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.167
+        ]
+      }
+    ],
+    "duration": 25,
+    "samples": [
+      1.389,
+      4.167,
+      6.944,
+      9.722,
+      12.5,
+      15.278,
+      18.056,
+      20.833,
+      23.611,
+      24.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.389,
+      6.944,
+      12.5,
+      18.056,
+      23.611
+    ],
+    "checked": 16,
+    "passed": 16
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 200
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "f404e7db-6b04-4aeb-bf36-951a97a723f0",
+    "revision": null,
+    "report": "C:\\Github\\hyperframes\\experiments\\S3_EP01\\.hyperframes\\artifacts\\checks\\f404e7db-6b04-4aeb-bf36-951a97a723f0.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.45",
+    "updateAvailable": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "errorCount": 0,
+  "warningCount": 0,
+  "infoCount": 0,
+  "findings": [],
+  "filesScanned": 1,
+  "_meta": {
+    "version": "0.9.15",
+    "latestVersion": "0.10.45",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-15T05:59:43.378Z"
+  }
+}

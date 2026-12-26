@@ -1,0 +1,276 @@
+{
+  "fps": 30,
+  "frames": 840,
+  "events": [
+    {
+      "id": "open",
+      "kind": "composition",
+      "frame": 0
+    },
+    {
+      "id": "word-slip",
+      "kind": "release",
+      "frame": 11,
+      "sfx": [
+        "sweep",
+        0.24,
+        0.15,
+        -0.23
+      ]
+    },
+    {
+      "id": "word-clack",
+      "kind": "impact",
+      "frame": 35,
+      "after": [
+        "word-slip"
+      ],
+      "sfx": [
+        "click.wav",
+        0.12,
+        0.17,
+        -0.17
+      ]
+    },
+    {
+      "id": "jam",
+      "kind": "obstruction",
+      "frame": 64,
+      "after": [
+        "word-clack"
+      ],
+      "sfx": [
+        "thud",
+        0.18,
+        0.29,
+        -0.17
+      ]
+    },
+    {
+      "id": "notice",
+      "kind": "gaze",
+      "frame": 99,
+      "after": [
+        "jam"
+      ]
+    },
+    {
+      "id": "scoop",
+      "kind": "anticipation",
+      "frame": 123,
+      "after": [
+        "notice"
+      ]
+    },
+    {
+      "id": "tile-touch",
+      "kind": "hand-contact",
+      "frame": 141,
+      "after": [
+        "scoop"
+      ],
+      "sfx": [
+        "chit",
+        0.12,
+        0.16,
+        -0.15
+      ]
+    },
+    {
+      "id": "gather",
+      "kind": "assembly",
+      "frame": 150,
+      "after": [
+        "tile-touch"
+      ],
+      "sfx": [
+        "whoosh_soft.wav",
+        0.52,
+        0.19,
+        0
+      ]
+    },
+    {
+      "id": "order-lock",
+      "kind": "reading",
+      "frame": 182,
+      "after": [
+        "gather"
+      ],
+      "sfx": [
+        "snap.wav",
+        0.16,
+        0.15,
+        0.1
+      ]
+    },
+    {
+      "id": "order-blink",
+      "kind": "blink",
+      "frame": 273
+    },
+    {
+      "id": "cup-set",
+      "kind": "impact",
+      "frame": 322,
+      "after": [
+        "order-lock"
+      ],
+      "sfx": [
+        "snap",
+        0.22,
+        0.25,
+        0.32
+      ]
+    },
+    {
+      "id": "cup-lift",
+      "kind": "object-activation",
+      "frame": 341,
+      "after": [
+        "cup-set"
+      ],
+      "sfx": [
+        "sweep",
+        0.31,
+        0.16,
+        0.25
+      ]
+    },
+    {
+      "id": "bag-open",
+      "kind": "object-activation",
+      "frame": 363,
+      "after": [
+        "cup-lift"
+      ],
+      "sfx": [
+        "sweep",
+        0.36,
+        0.26,
+        0.18
+      ]
+    },
+    {
+      "id": "bag-reading",
+      "kind": "reading",
+      "frame": 380,
+      "after": [
+        "bag-open"
+      ]
+    },
+    {
+      "id": "takeaway-blink",
+      "kind": "blink",
+      "frame": 467
+    },
+    {
+      "id": "pack",
+      "kind": "object-activation",
+      "frame": 500,
+      "after": [
+        "bag-reading"
+      ],
+      "sfx": [
+        "sweep",
+        0.37,
+        0.26,
+        0.19
+      ]
+    },
+    {
+      "id": "bag-land",
+      "kind": "impact",
+      "frame": 523,
+      "after": [
+        "pack"
+      ],
+      "sfx": [
+        "thud",
+        0.21,
+        0.22,
+        0.18
+      ]
+    },
+    {
+      "id": "print",
+      "kind": "object-activation",
+      "frame": 536,
+      "after": [
+        "bag-land"
+      ],
+      "sfx": [
+        "scrape",
+        0.37,
+        0.17,
+        0.27
+      ]
+    },
+    {
+      "id": "receipt-stop",
+      "kind": "reading",
+      "frame": 554,
+      "after": [
+        "print"
+      ],
+      "sfx": [
+        "click.wav",
+        0.14,
+        0.16,
+        0.27
+      ]
+    },
+    {
+      "id": "close-blink",
+      "kind": "blink",
+      "frame": 642
+    },
+    {
+      "id": "bag-grip",
+      "kind": "hand-contact",
+      "frame": 658,
+      "after": [
+        "receipt-stop"
+      ],
+      "sfx": [
+        "sweep",
+        0.29,
+        0.22,
+        -0.11
+      ]
+    },
+    {
+      "id": "practice",
+      "kind": "recap",
+      "frame": 688,
+      "after": [
+        "bag-grip"
+      ],
+      "sfx": [
+        "whoosh_soft.wav",
+        0.47,
+        0.13,
+        0
+      ]
+    },
+    {
+      "id": "practice-ready",
+      "kind": "reading",
+      "frame": 711,
+      "after": [
+        "practice"
+      ],
+      "sfx": [
+        "ding.wav",
+        0.4,
+        0.11,
+        0
+      ]
+    },
+    {
+      "id": "end-blink",
+      "kind": "blink",
+      "frame": 803
+    }
+  ]
+}

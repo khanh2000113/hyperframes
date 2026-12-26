@@ -1,0 +1,341 @@
+{
+  "title": "Test 04.1 six-criterion acceptance report",
+  "governingSpecification": "Test 04.1 chat brief, confirmed by the user on 2026-12-07 after the named handover could not be located.",
+  "baseline": {
+    "path": "C:\\Github\\hyperframes\\out\\test 04\\reanimate_character_typography_test_04.mp4",
+    "sha256": "2D221E4DF1417EE997BC43DCCE1A3A08AAABB7D15ABE9C89A353A5FCC4C80262",
+    "verifiedUnchanged": true
+  },
+  "technical": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 330,
+      "seconds": 11,
+      "codec": "H.264",
+      "pixelFormat": "yuv420p",
+      "encoderOptions": "rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpste",
+      "audioCodec": "AAC",
+      "sampleRateHz": 48000,
+      "channels": 2,
+      "bytes": 1921857
+    },
+    "fullDecode": "passed",
+    "blankFrameIndices": [],
+    "portalUnmaskMean8BitLumaDelta": 5.896,
+    "audio": {
+      "integratedLufs": -29.6,
+      "truePeakDbtp": -13.4,
+      "clippedSamples": 0,
+      "checks": [
+        {
+          "event": "stopApproach",
+          "frame": 26,
+          "kind": "scrape",
+          "decodedPeakDbfs": -20.15,
+          "correlation": 0.9732,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "brace",
+          "frame": 30,
+          "kind": "thud",
+          "decodedPeakDbfs": -14,
+          "correlation": 0.9997,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "bend",
+          "frame": 34,
+          "kind": "rubber",
+          "decodedPeakDbfs": -17.77,
+          "correlation": 0.9982,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "rebound",
+          "frame": 49,
+          "kind": "chit",
+          "decodedPeakDbfs": -19.01,
+          "correlation": 0.9931,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "landW",
+          "frame": 85,
+          "kind": "shoe",
+          "decodedPeakDbfs": -15.44,
+          "correlation": 0.9987,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "pushW",
+          "frame": 109,
+          "kind": "scrape",
+          "decodedPeakDbfs": -18.94,
+          "correlation": 0.9785,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "ledge",
+          "frame": 119,
+          "kind": "shoe",
+          "decodedPeakDbfs": -19.58,
+          "correlation": 0.9985,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "takeoff",
+          "frame": 128,
+          "kind": "rubber",
+          "decodedPeakDbfs": -20.98,
+          "correlation": 0.9983,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "passage",
+          "frame": 135,
+          "kind": "sweep",
+          "decodedPeakDbfs": -15.8,
+          "correlation": 0.9752,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "landFar",
+          "frame": 192,
+          "kind": "thud",
+          "decodedPeakDbfs": -14.69,
+          "correlation": 1,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "grab",
+          "frame": 215,
+          "kind": "chit",
+          "decodedPeakDbfs": -20.27,
+          "correlation": 0.9925,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "tension",
+          "frame": 221,
+          "kind": "tension",
+          "decodedPeakDbfs": -17.13,
+          "correlation": 0.996,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "pull",
+          "frame": 229,
+          "kind": "scrape",
+          "decodedPeakDbfs": -17.54,
+          "correlation": 0.9921,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "catch",
+          "frame": 246,
+          "kind": "snap",
+          "decodedPeakDbfs": -13.66,
+          "correlation": 0.9972,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "chain",
+          "frame": 249,
+          "kind": "chit",
+          "decodedPeakDbfs": -18.07,
+          "correlation": 0.9918,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "chain",
+          "frame": 255,
+          "kind": "chit",
+          "decodedPeakDbfs": -18.54,
+          "correlation": 0.9912,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "landI",
+          "frame": 288,
+          "kind": "shoe",
+          "decodedPeakDbfs": -14.83,
+          "correlation": 0.9981,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "lock",
+          "frame": 304,
+          "kind": "scrape",
+          "decodedPeakDbfs": -21.8,
+          "correlation": 0.9747,
+          "lagSamples": 0,
+          "lagMs": 0
+        },
+        {
+          "event": "finalSeat",
+          "frame": 309,
+          "kind": "resolve",
+          "decodedPeakDbfs": -15.6,
+          "correlation": 0.9996,
+          "lagSamples": 0,
+          "lagMs": 0
+        }
+      ]
+    },
+    "blackFramesDetected": 0
+  },
+  "criteria": [
+    {
+      "name": "Character Identity",
+      "baseline": "PARTIAL",
+      "revision": "PARTIAL",
+      "observableImprovement": "Existing production-derived silhouette preserved at matching poses.",
+      "implementation": "Directly reuse the Test 04 geometry and IK definitions. Revise motion targets only.",
+      "evidence": [
+        "test041_character_identity_sheet.png",
+        "test041_character_geometry.json"
+      ],
+      "remaining": "Original Core Verb GET anatomy, dimensions and strokes are verifiable. An independently approved blank-face production master was not located."
+    },
+    {
+      "name": "STOP Contact",
+      "baseline": "PARTIAL",
+      "revision": "PASS",
+      "observableImprovement": "Wrist stays on the returning S through F48; the rebound reads after the main pressure unloads.",
+      "implementation": "Identical drawn SVG contour supplies the wrist anchor. Force ramps through F38, unloads before release, and then recoils at F49.",
+      "evidence": [
+        "test041_contact_evidence.json",
+        "test041_qc_01.png",
+        "test041_vs_test04_comparison.png"
+      ],
+      "remaining": "Contact is a stylized single front wrist; the rear arm counterbalances."
+    },
+    {
+      "name": "Platform Landing",
+      "baseline": "PARTIAL",
+      "revision": "PASS",
+      "observableImprovement": "Support carries continuously through F112. Measured leading-foot error versus the moving W over F85–112 fell from 2.104 design units to zero in the solver.",
+      "implementation": "Platform-local shoe attachment, compressed F89 pose, smooth root blend, and a lift-off arc to the ledge.",
+      "evidence": [
+        "test041_contact_evidence.json",
+        "test041_platform_portal_sequence.png",
+        "test041_qc_02.png"
+      ],
+      "remaining": "The second foot is a swing/balance limb over W."
+    },
+    {
+      "name": "Portal Camera",
+      "baseline": "PARTIAL",
+      "revision": "PASS",
+      "observableImprovement": "Peak projected root displacement in F170–184 fell from 47.84 to 43.23 viewbox units/frame. Adjacent encoded frames show a continuous trajectory.",
+      "implementation": "Ease camera toward the existing counter with a log-scale track. The underlying actor follows the same world path. All four corners sit inside the counter at F176 prior to unclipping.",
+      "evidence": [
+        "test041_camera_trajectory.json",
+        "test041_platform_portal_sequence.png",
+        "test041_qc_03.png"
+      ],
+      "remaining": "The single F176→177 projected step rises slightly from 20.24 to 20.39 viewbox units. 2D occlusion provides depth."
+    },
+    {
+      "name": "Word Pull",
+      "baseline": "PARTIAL",
+      "revision": "PASS",
+      "observableImprovement": "Secondary glyphs hold until after target contact. The previous max pre-latch secondary position drift was 172.18 units; revised drift is zero.",
+      "implementation": "Grip F215, tension F221, drag F227, target contact F246, derived chain F249/251/253/255, release F252, final seat F309. One foot stays down through the pull.",
+      "evidence": [
+        "test041_contact_evidence.json",
+        "test041_qc_04.png",
+        "test041_vs_test04_comparison.png"
+      ],
+      "remaining": "The resistance curve is authored and deterministic."
+    },
+    {
+      "name": "SFX Synchronization",
+      "baseline": "PARTIAL",
+      "revision": "PASS",
+      "observableImprovement": "Materials from the defined events align to the STOP release, W push-off, portal, linked-letter catch and final seat. Decoded peak-window correlation is 0.9732–1.0000 with zero measured sample lag for all 19 cues.",
+      "implementation": "Motion event file provides audio frame numbers. Intentional leads and waveform seeds are recorded and encoding is verified against the mix.",
+      "evidence": [
+        "test041_sfx_cues.json",
+        "test041_acceptance_report.json"
+      ],
+      "remaining": "Waveform QC verifies timing and headroom. Human listening review remains unverified."
+    }
+  ],
+  "finalResolution": "Both support feet remain attached while I seats and the character's head and torso gradually settle. The existing 11-second message remains legible.",
+  "productionReady": false,
+  "files": [
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\reanimate_character_typography_test_04_1.mp4",
+      "bytes": 1921857
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_camera_trajectory.json",
+      "bytes": 23395
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_character_geometry.json",
+      "bytes": 2161
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_character_identity_sheet.png",
+      "bytes": 231708
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_contact_evidence.json",
+      "bytes": 25040
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_effect_provenance.json",
+      "bytes": 2897
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_platform_portal_sequence.png",
+      "bytes": 200075
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_qc_01.png",
+      "bytes": 122575
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_qc_02.png",
+      "bytes": 171593
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_qc_03.png",
+      "bytes": 222621
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_qc_04.png",
+      "bytes": 167845
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_sfx_cues.json",
+      "bytes": 5722
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test 04.1\\test041_vs_test04_comparison.png",
+      "bytes": 367678
+    }
+  ]
+}

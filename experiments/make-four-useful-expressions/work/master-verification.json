@@ -1,0 +1,513 @@
+{
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640028",
+    "width": 1080,
+    "height": 1920,
+    "coded_width": 1088,
+    "coded_height": 1920,
+    "has_b_frames": 0,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "9:16",
+    "pix_fmt": "yuv420p",
+    "level": 40,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 3,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 491520,
+    "duration": "32.000000",
+    "bit_rate": "1413209",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "960",
+    "nb_read_frames": "960",
+    "extradata_size": 50,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.1.102 libx264"
+    }
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "mime_codec_string": "mp4a.40.2",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bits_per_sample": 0,
+    "initial_padding": 1024,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 1536000,
+    "duration": "32.000000",
+    "bit_rate": "56203",
+    "nb_frames": "1501",
+    "nb_read_frames": "1500",
+    "extradata_size": 2,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler"
+    }
+  },
+  "container": {
+    "filename": "C:\\Github\\hyperframes\\out\\make_four_useful_expressions.mp4",
+    "nb_streams": 2,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long_name": "QuickTime / MOV",
+    "start_time": "0.000000",
+    "duration": "32.000000",
+    "size": "5907161",
+    "bit_rate": "1476790",
+    "probe_score": 100,
+    "tags": {
+      "minor_version": "512;512",
+      "major_brand": "isom;isom",
+      "compatible_brands": "isomiso2avc1mp41;isomiso2avc1mp41",
+      "hyperframes_version": "0.9.15",
+      "hyperframes_renderer": "hyperframes",
+      "encoder": "Lavf63.1.102"
+    }
+  },
+  "crf": 18.0,
+  "decodeAllStreams": true,
+  "decodedPeakDbfs": -17.074252162155496,
+  "eventWindowPeaks": [
+    {
+      "frame": 30,
+      "event": "fold-in",
+      "maxDecodedAmplitude": 0.08480826765298843
+    },
+    {
+      "frame": 122,
+      "event": "gold-touch",
+      "maxDecodedAmplitude": 0.10065875947475433
+    },
+    {
+      "frame": 165,
+      "event": "coral-touch",
+      "maxDecodedAmplitude": 0.10656276345252991
+    },
+    {
+      "frame": 209,
+      "event": "choose",
+      "maxDecodedAmplitude": 0.11603615432977676
+    },
+    {
+      "frame": 223,
+      "event": "carry-left-0",
+      "maxDecodedAmplitude": 0.057232990860939026
+    },
+    {
+      "frame": 236,
+      "event": "carry-right-1",
+      "maxDecodedAmplitude": 0.04993559792637825
+    },
+    {
+      "frame": 248,
+      "event": "carry-left-2",
+      "maxDecodedAmplitude": 0.0562162846326828
+    },
+    {
+      "frame": 260,
+      "event": "carry-right-3",
+      "maxDecodedAmplitude": 0.04990686848759651
+    },
+    {
+      "frame": 272,
+      "event": "carry-left-4",
+      "maxDecodedAmplitude": 0.056041136384010315
+    },
+    {
+      "frame": 284,
+      "event": "carry-right-5",
+      "maxDecodedAmplitude": 0.05008036643266678
+    },
+    {
+      "frame": 296,
+      "event": "carry-left-6",
+      "maxDecodedAmplitude": 0.05535042658448219
+    },
+    {
+      "frame": 308,
+      "event": "carry-right-7",
+      "maxDecodedAmplitude": 0.05297650769352913
+    },
+    {
+      "frame": 321,
+      "event": "carry-left-8",
+      "maxDecodedAmplitude": 0.056796006858348846
+    },
+    {
+      "frame": 332,
+      "event": "gift-down",
+      "maxDecodedAmplitude": 0.14005137979984283
+    },
+    {
+      "frame": 335,
+      "event": "carry-right-9",
+      "maxDecodedAmplitude": 0.051502078771591187
+    },
+    {
+      "frame": 343,
+      "event": "checklist",
+      "maxDecodedAmplitude": 0.11250602453947067
+    },
+    {
+      "frame": 405,
+      "event": "check",
+      "maxDecodedAmplitude": 0.12135376036167145
+    },
+    {
+      "frame": 422,
+      "event": "exit-left-0",
+      "maxDecodedAmplitude": 0.04311145842075348
+    },
+    {
+      "frame": 436,
+      "event": "exit-right-1",
+      "maxDecodedAmplitude": 0.03916861489415169
+    },
+    {
+      "frame": 450,
+      "event": "exit-left-2",
+      "maxDecodedAmplitude": 0.043160755187273026
+    },
+    {
+      "frame": 464,
+      "event": "exit-right-3",
+      "maxDecodedAmplitude": 0.03908417001366615
+    },
+    {
+      "frame": 474,
+      "event": "clock-tick",
+      "maxDecodedAmplitude": 0.06790488958358765
+    },
+    {
+      "frame": 480,
+      "event": "exit-left-4",
+      "maxDecodedAmplitude": 0.04315217211842537
+    },
+    {
+      "frame": 497,
+      "event": "exit-right-5",
+      "maxDecodedAmplitude": 0.039831019937992096
+    },
+    {
+      "frame": 500,
+      "event": "clock-tock",
+      "maxDecodedAmplitude": 0.06909480690956116
+    },
+    {
+      "frame": 509,
+      "event": "accelerate",
+      "maxDecodedAmplitude": 0.08444036543369293
+    },
+    {
+      "frame": 518,
+      "event": "arrival-left-0",
+      "maxDecodedAmplitude": 0.08779497444629669
+    },
+    {
+      "frame": 530,
+      "event": "arrival-right-1",
+      "maxDecodedAmplitude": 0.08148163557052612
+    },
+    {
+      "frame": 541,
+      "event": "arrival-left-2",
+      "maxDecodedAmplitude": 0.08959289640188217
+    },
+    {
+      "frame": 552,
+      "event": "arrival-right-3",
+      "maxDecodedAmplitude": 0.07948967814445496
+    },
+    {
+      "frame": 563,
+      "event": "arrival-left-4",
+      "maxDecodedAmplitude": 0.08802182972431183
+    },
+    {
+      "frame": 575,
+      "event": "arrival-right-5",
+      "maxDecodedAmplitude": 0.08090262115001678
+    },
+    {
+      "frame": 588,
+      "event": "arrival-left-6",
+      "maxDecodedAmplitude": 0.09015045315027237
+    },
+    {
+      "frame": 597,
+      "event": "brake",
+      "maxDecodedAmplitude": 0.10176244378089905
+    },
+    {
+      "frame": 603,
+      "event": "arrival-right-7",
+      "maxDecodedAmplitude": 0.08394613116979599
+    },
+    {
+      "frame": 620,
+      "event": "cake-land",
+      "maxDecodedAmplitude": 0.13182036578655243
+    },
+    {
+      "frame": 637,
+      "event": "make-room-left-0",
+      "maxDecodedAmplitude": 0.04314042627811432
+    },
+    {
+      "frame": 651,
+      "event": "make-room-right-1",
+      "maxDecodedAmplitude": 0.03829235956072807
+    },
+    {
+      "frame": 664,
+      "event": "make-room-left-2",
+      "maxDecodedAmplitude": 0.04252096638083458
+    },
+    {
+      "frame": 676,
+      "event": "guest-left-0",
+      "maxDecodedAmplitude": 0.052736055105924606
+    },
+    {
+      "frame": 678,
+      "event": "make-room-right-3",
+      "maxDecodedAmplitude": 0.04033471643924713
+    },
+    {
+      "frame": 689,
+      "event": "guest-right-1",
+      "maxDecodedAmplitude": 0.04773225262761116
+    },
+    {
+      "frame": 702,
+      "event": "guest-left-2",
+      "maxDecodedAmplitude": 0.05167832225561142
+    },
+    {
+      "frame": 715,
+      "event": "guest-right-3",
+      "maxDecodedAmplitude": 0.04671493545174599
+    },
+    {
+      "frame": 729,
+      "event": "present",
+      "maxDecodedAmplitude": 0.07523920387029648
+    },
+    {
+      "frame": 739,
+      "event": "unwrap",
+      "maxDecodedAmplitude": 0.11596325039863586
+    },
+    {
+      "frame": 755,
+      "event": "reveal",
+      "maxDecodedAmplitude": 0.10877735167741776
+    },
+    {
+      "frame": 916,
+      "event": "bookmark",
+      "maxDecodedAmplitude": 0.11047987639904022
+    },
+    {
+      "frame": 945,
+      "event": "fold-out",
+      "maxDecodedAmplitude": 0.08928811550140381
+    }
+  ],
+  "sampleAlignment": [
+    {
+      "event": "gold-touch",
+      "frame": 122,
+      "decodedCorrelationAtDeclaredTime": 0.9969,
+      "bestOneFrameShiftCorrelation": -0.1856
+    },
+    {
+      "event": "check",
+      "frame": 405,
+      "decodedCorrelationAtDeclaredTime": 0.9959,
+      "bestOneFrameShiftCorrelation": 0.1378
+    },
+    {
+      "event": "arrival-left-2",
+      "frame": 541,
+      "decodedCorrelationAtDeclaredTime": 0.9979,
+      "bestOneFrameShiftCorrelation": -0.2298
+    },
+    {
+      "event": "cake-land",
+      "frame": 620,
+      "decodedCorrelationAtDeclaredTime": 0.9992,
+      "bestOneFrameShiftCorrelation": -0.181
+    },
+    {
+      "event": "unwrap",
+      "frame": 739,
+      "decodedCorrelationAtDeclaredTime": 0.976,
+      "bestOneFrameShiftCorrelation": -0.2899
+    },
+    {
+      "event": "bookmark",
+      "frame": 916,
+      "decodedCorrelationAtDeclaredTime": 0.9943,
+      "bestOneFrameShiftCorrelation": 0.1435
+    }
+  ],
+  "loop": {
+    "firstFrame": 0,
+    "lastFrame": 959,
+    "meanAbsoluteRgbDifference": 0.06773341049382715,
+    "identicalChannelSamplesFraction": 0.9720294817386831,
+    "first20msPeak": 0.0,
+    "last20msPeak": 0.0
+  },
+  "frames": [
+    0,
+    1,
+    8,
+    17,
+    23,
+    30,
+    59,
+    93,
+    122,
+    165,
+    173,
+    209,
+    214,
+    223,
+    236,
+    238,
+    248,
+    260,
+    272,
+    284,
+    296,
+    308,
+    321,
+    332,
+    335,
+    405,
+    476,
+    508,
+    514,
+    518,
+    520,
+    525,
+    530,
+    535,
+    541,
+    548,
+    552,
+    557,
+    563,
+    568,
+    570,
+    575,
+    581,
+    588,
+    594,
+    597,
+    603,
+    610,
+    620,
+    629,
+    656,
+    668,
+    683,
+    696,
+    710,
+    713,
+    729,
+    739,
+    747,
+    755,
+    780,
+    793,
+    840,
+    871,
+    916,
+    944,
+    945,
+    949,
+    952,
+    955,
+    958,
+    959
+  ]
+}

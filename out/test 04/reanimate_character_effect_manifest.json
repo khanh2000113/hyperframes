@@ -1,0 +1,111 @@
+{
+  "renderStack": {
+    "workspace": "C:/Github/hyperframes",
+    "remotionVersion": "4.0.544",
+    "browser": "Installed desktop Chrome, used for frame capture",
+    "encoder": "Installed standalone FFmpeg libx264",
+    "hyperframes": "Series 2 specification, existing Remotion companion stack and source rig reference under skills/video-shotcraft-main. The HyperFrames HTML timeline engine and native renderer were outside this render path."
+  },
+  "reanimateWorkflow": {
+    "runner": "C:/Github/REANIMATE/windows/reanimate.ps1",
+    "runnerStagedFrom": "C:/Github/hyperframes/.reanimate/typography-transfer-02/tools/run.ts",
+    "workflow": "FFmpeg-backed Reanimate frames command sampled all 306 picture frames at 30 fps. A local Bun build imported the real shared Canvas functions into an isolated project. Source/target comparison is phase-based because the character, timings and aspect ratios differ.",
+    "knownLimitations": "The workflow reused existing reconstructed functions. It did not generate a new vendor reconstruction automatically."
+  },
+  "effects": [
+    {
+      "name": "Oversized Glyph Conveyor",
+      "classification": "REANIMATE_REUSED",
+      "actualSourcePath": "C:/Github/REANIMATE/effect_library/families/typography/v1/layout.mjs",
+      "sourceExport": "conveyor",
+      "catalogEntry": "C:/Github/REANIMATE/effect_library/catalog/oversized-glyph-conveyor/1.0.0/index.mjs",
+      "originalFormat": "Canvas 2D ES module",
+      "reusedBehavior": "Its measured first-glyph translation is sampled across source frames 0–8 to move the SVG STOP obstacle left into the running path.",
+      "targetFrames": [
+        0,
+        30
+      ],
+      "adapter": "C:/Github/hyperframes/experiments/character-typography-03/source-tracks.ts",
+      "integration": "The unmodified, locally bundled drawing function issues Canvas commands to a recorder. The specific coordinate, rectangle, or angle becomes world-space SVG geometry. No source pixels enter the target.",
+      "dependencies": [
+        "C:/Github/REANIMATE/effect_library/families/typography/v1/runtime.mjs",
+        "C:/Github/REANIMATE/effect_library/core/v1/drawing.mjs"
+      ],
+      "sourceSha256": "41A611B97685C16B9603D3C80CCC1A5ED8C6781BA681800EE3FB8AEC60EF74EE"
+    },
+    {
+      "name": "Rule-to-Panel Inverted Text Reveal",
+      "classification": "REANIMATE_REUSED",
+      "actualSourcePath": "C:/Github/REANIMATE/effect_library/families/typography/v1/layout.mjs",
+      "sourceExport": "panelReveal",
+      "catalogEntry": "C:/Github/REANIMATE/effect_library/catalog/inverted-panel-reveal/1.0.0/index.mjs",
+      "originalFormat": "Canvas 2D ES module",
+      "reusedBehavior": "The original rectangle positions are sampled from source frames 33–62. The resulting live path opens the violet world region and clips the paper-colored glyph ink.",
+      "targetFrames": [
+        56,
+        172
+      ],
+      "adapter": "C:/Github/hyperframes/experiments/character-typography-03/source-tracks.ts",
+      "integration": "The unmodified, locally bundled drawing function issues Canvas commands to a recorder. The specific coordinate, rectangle, or angle becomes world-space SVG geometry. No source pixels enter the target.",
+      "dependencies": [
+        "C:/Github/REANIMATE/effect_library/families/typography/v1/runtime.mjs",
+        "C:/Github/REANIMATE/effect_library/core/v1/drawing.mjs"
+      ],
+      "sourceSha256": "41A611B97685C16B9603D3C80CCC1A5ED8C6781BA681800EE3FB8AEC60EF74EE"
+    },
+    {
+      "name": "Diagonal Type Stack and Split Exit",
+      "classification": "REANIMATE_REUSED",
+      "actualSourcePath": "C:/Github/REANIMATE/effect_library/families/typography/v1/layout.mjs",
+      "sourceExport": "diagonalStack",
+      "catalogEntry": "C:/Github/REANIMATE/effect_library/catalog/diagonal-type-stack/1.0.0/index.mjs",
+      "originalFormat": "Canvas 2D ES module",
+      "reusedBehavior": "The original source roll from frames 221–252 is sampled and applied to per-glyph platform motion. The W surface has an additional contact-driven tilt.",
+      "targetFrames": [
+        75,
+        109
+      ],
+      "adapter": "C:/Github/hyperframes/experiments/character-typography-03/source-tracks.ts",
+      "integration": "The unmodified, locally bundled drawing function issues Canvas commands to a recorder. The specific coordinate, rectangle, or angle becomes world-space SVG geometry. No source pixels enter the target.",
+      "dependencies": [
+        "C:/Github/REANIMATE/effect_library/families/typography/v1/runtime.mjs",
+        "C:/Github/REANIMATE/effect_library/core/v1/drawing.mjs"
+      ],
+      "sourceSha256": "41A611B97685C16B9603D3C80CCC1A5ED8C6781BA681800EE3FB8AEC60EF74EE"
+    },
+    {
+      "name": "Faceless two-link stickman rig",
+      "classification": "SERIES_2_RIG_REUSED",
+      "source": "C:/Github/MOTION_GRAPHIC_V3/pilot-01/src/stickman.js",
+      "localUnmodifiedCopy": "C:/Github/hyperframes/experiments/character-typography-03/vendor/stickman.mjs",
+      "sourceDesign": "C:/Github/hyperframes/skills/video-shotcraft-main/videocodex/public/assets/stickman.svg",
+      "originalFormat": "Articulated SVG with analytic two-link inverse kinematics",
+      "integration": "React ref and synchronous layout effect, with authored floor, wrist, hip, leg and lean trajectories",
+      "design": "34-unit circular head, unchanged solver geometry, 10-unit production stroke, no facial features."
+    },
+    {
+      "name": "Bent S and O counter morph",
+      "classification": "CUSTOM_REMOTION",
+      "source": "C:/Github/hyperframes/experiments/character-typography-03/geometry.ts",
+      "originalFormat": "Normalized Be Vietnam Pro 900 contours in SVG",
+      "fontSource": "C:/Github/MOTION_GRAPHIC_V3/pilot-01/assets/fonts/be-vietnam-pro-900.ttf",
+      "integration": "The S receives outline-coordinate displacement. The two O contours are flattened then resampled on 128 matched polar rays per boundary. A radii hierarchy check validates compatibility; the inside contour is the actual SVG clip for the live far world.",
+      "limitations": "Radial normalization assumes one intersection per ray. This applies to the verified O topology. A non-star-shaped glyph would require contour correspondence or another morph method."
+    },
+    {
+      "name": "World-space collision, camera and glyph assembly",
+      "classification": "CUSTOM_REMOTION",
+      "source": "C:/Github/hyperframes/experiments/character-typography-03/world.ts",
+      "originalFormat": "Deterministic TypeScript tracks and outline intersections",
+      "integration": "Shared frame clock binds hand endpoints to the S/C outlines and feet to the W/I support points. One world-space camera performs the contact responses, roll, counter passage and pullback.",
+      "limitations": "Authored kinematics model contact, impulse, ledge and gravity-like paths without force simulation."
+    },
+    {
+      "name": "Motion-synchronized foley and impacts",
+      "classification": "CUSTOM_AUDIO",
+      "source": "C:/Github/hyperframes/experiments/character-typography-03/sound.py",
+      "originalFormat": "Seeded Python wave synthesis",
+      "integration": "Stereo samples mixed at 48 kHz from explicit 30 fps cue indices, then separately mapped into the final AAC track. Frame-derived gain and moving pan distinguish jump, elastic pull, and impacts."
+    }
+  ]
+}

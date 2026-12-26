@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "baseline": "CinematicHormuzTest061",
+  "status": "approved R&D baseline",
+  "freeze_date_local": "2026-12-11",
+  "timezone": "Asia/Bangkok",
+  "repository_head_at_freeze": "fd81142eedd6525d9c683898ded693424388d795",
+  "revision_scope": "The snapshot inventories local benchmark files separately from the repository HEAD. The benchmark directories are local and were not created or changed by a commit in this audit.",
+  "archive": {
+    "file": "TEST06_1_APPROVED_BASELINE.zip",
+    "bytes": 86823807,
+    "sha256": "69b6824f9ec93d68abbbb9bf1aa5a7176e3e759f637afd3838bfff32b646ceb9",
+    "preserved_files": 6741,
+    "checksum_index_member": "baseline-deps/SHA256SUMS.txt",
+    "checksum_index_sha256": "341c3e0f92b6704c46959f83060fbe4d50c84180330a1598d16d4fc4521ef4e0"
+  },
+  "composition_path": "experiments/CinematicHormuzTest061",
+  "deliverables_path": "out/motion-rnd/test06-1-cinematic-hormuz",
+  "master": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "60/1",
+      "duration": "20.000000",
+      "nb_frames": "1200"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "20.000000",
+      "nb_frames": "939"
+    }
+  ],
+  "approved_master_crf": 18,
+  "audio_verification": {
+    "best_lag_samples": 0,
+    "source_decoded_stereo_correlation": [
+      0.999993,
+      0.999994
+    ]
+  },
+  "dependencies": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "captured_node_tree": {
+      "path": "experiments/character-cross-engine-05-3/.runtime",
+      "versions": {
+        "hyperframes": {
+          "version": "0.9.15",
+          "license": "Apache-2.0"
+        },
+        "puppeteer-core": {
+          "version": "25.19.0",
+          "license": "Apache-2.0"
+        },
+        "esbuild": {
+          "version": "0.28.2",
+          "license": "MIT"
+        }
+      },
+      "lockfile": "experiments/character-cross-engine-05-3/.runtime/package-lock.json"
+    },
+    "captured_python_site": {
+      "distribution": "numpy",
+      "version": "2.5.5",
+      "platform": "Windows x64 / CPython 3.15",
+      "path": "baseline-deps/python-site",
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+    },
+    "captured_typecheck": {
+      "path": ".agents/remotion-app/node_modules/typescript",
+      "version": "Version 5.9.3"
+    },
+    "external": {
+      "node": {
+        "path": "C:\\Program Files\\nodejs\\node.EXE",
+        "version": "v26.13.1",
+        "bytes": 100089160,
+        "sha256": "f5109dc868ec38703ad8f305e0aceece717cb60d4889873f434017af4e96cccb"
+      },
+      "python": {
+        "path": "C:\\Users\\khanh\\AppData\\Local\\Programs\\Python\\Python315\\python.EXE",
+        "version": "Python 3.15.2",
+        "bytes": 105696,
+        "sha256": "d4e19e9a33268fb0ce575a24ab2d4b85972524f1933df008a6befc14dce19fbd"
+      },
+      "ffmpeg": {
+        "path": "C:\\Users\\khanh\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.EXE",
+        "version": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+        "bytes": 227823104,
+        "sha256": "589e50b766d251afdf181dd664d40bd94407e200b019989fd7468c7d118a28d0"
+      },
+      "ffprobe": {
+        "path": "C:\\Users\\khanh\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffprobe.EXE",
+        "version": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+        "bytes": 227621376,
+        "sha256": "02264dfa4f56baaa31e443ece8aa16d397f6b008200e7fd184d22b9009e75fd3"
+      },
+      "chrome": {
+        "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "version": "158.0.8127.109",
+        "bytes": 4264600,
+        "sha256": "9b1a5462b2790f296943034921fdf781138272823dcd135bd7e36d85daaed202"
+      },
+      "fonts": {
+        "georgia.ttf": {
+          "bytes": 219712,
+          "sha256": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f"
+        },
+        "segoeui.ttf": {
+          "bytes": 960076,
+          "sha256": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+        },
+        "seguisb.ttf": {
+          "bytes": 974760,
+          "sha256": "6c3fd894b19950b10c34bf64069ef821eaf2f58f959146306fee5b367472e501"
+        }
+      },
+      "graphics_at_original_render": "ANGLE / Intel Iris Xe Graphics / Direct3D 11",
+      "note": "System applications, fonts and GPU drivers are recorded as host requirements. The preserved master is the byte-exact reference; image encoding and rasterization can vary across host versions."
+    }
+  },
+  "restore": {
+    "instructions": "Extract into an empty root to preserve relative paths. The approved media is already present. Use the commands only to reproduce a copy.",
+    "working_directory": "experiments/CinematicHormuzTest061",
+    "powershell": [
+      "$env:PYTHONPATH=(Resolve-Path ../../baseline-deps/python-site).Path",
+      "python audio.py ../../out/motion-rnd/test06-1-cinematic-hormuz",
+      "node audit.mjs",
+      "node render.mjs full",
+      "python review.py final"
+    ],
+    "original_command_reference": "experiments/CinematicHormuzTest061/README.md",
+    "offline_geographic_rebuild": "python geodata.py"
+  },
+  "verification": {
+    "archive_entries_checked_by_sha256": 6741,
+    "original_files_rechecked": 6741,
+    "node_runtime_smoke": "archived Puppeteer imports and esbuild binary executes",
+    "numpy_smoke": "2.5.5",
+    "typescript_smoke": "Version 5.9.3",
+    "restored_math_audit": "Both regenerated camera and transition JSON files matched the approved hashes.",
+    "ffprobe_reread": true,
+    "rerendered": false,
+    "offline_asset_regeneration": "Packed atlas, procedural score WAV and cue JSON regenerated from the restored archive and matched SHA-256."
+  },
+  "source_and_artifact_sha256": {
+    "experiments/CinematicHormuzTest061/.gitignore": {
+      "bytes": 39,
+      "sha256": "3cfebec7c7c66fde806d7812bcab17fa66d058d3169c6859e5800eb9f491d92a"
+    },
+    "experiments/CinematicHormuzTest061/audio.py": {
+      "bytes": 3641,
+      "sha256": "915cdc19ba639352782e27b3d1e3db03a9b99125dc82178c32cd23b21d811af0"
+    },
+    "experiments/CinematicHormuzTest061/audit.mjs": {
+      "bytes": 5914,
+      "sha256": "fae994c45dc8accb303ce0cd16d8c0c11689daea254c32df65c22ff184177bbc"
+    },
+    "experiments/CinematicHormuzTest061/composition.mjs": {
+      "bytes": 2776,
+      "sha256": "0c8f74e433293f728620641abacc322ef0da1cfcba4894b0b6299ef9e1fd731c"
+    },
+    "experiments/CinematicHormuzTest061/contracts.d.ts": {
+      "bytes": 322,
+      "sha256": "642d75e55dd340dad1c6e134343ae5f2129b1d4c9f906e8ef6adb78de636bf2b"
+    },
+    "experiments/CinematicHormuzTest061/editorial.mjs": {
+      "bytes": 6061,
+      "sha256": "dd27de040fc44374f03bba9615d3efcb5c236f9cfb5df42cb841ca2bce030b56"
+    },
+    "experiments/CinematicHormuzTest061/geodata.py": {
+      "bytes": 4744,
+      "sha256": "2b6eac16c54f8cfe6d7288945ab244b6e73a0a854e07e8ef863237c6ae50c7de"
+    },
+    "experiments/CinematicHormuzTest061/geographic_sources.md": {
+      "bytes": 2287,
+      "sha256": "c76093c163e839ade5b286f7db50135087603d8e32225f693e95b90e2dcb45c8"
+    },
+    "experiments/CinematicHormuzTest061/geography.mjs": {
+      "bytes": 1565,
+      "sha256": "87e231e4c1a66b3febc395e7b97e995237749c7c1198e6e838d376d918c4d579"
+    },
+    "experiments/CinematicHormuzTest061/graphics.mjs": {
+      "bytes": 14188,
+      "sha256": "f1b811c62c8638ef5f921fe98d577b759ffda5e781d952e3590e41cd1bc19061"
+    },
+    "experiments/CinematicHormuzTest061/implementation.md": {
+      "bytes": 7330,
+      "sha256": "d21d1aa4d8022551b0abc226e55a171c2404de018cd4430d2e7e1c7d0e2ee60c"
+    },
+    "experiments/CinematicHormuzTest061/index.html": {
+      "bytes": 1420,
+      "sha256": "69919c3506359e5b9e5a6e71c6df7993cff80806c4022a8202eaac557c43f0fa"
+    },
+    "experiments/CinematicHormuzTest061/meshes.mjs": {
+      "bytes": 2724,
+      "sha256": "047848dcd1fda3e6e409faa644fe9f976e75f03df93da22e3cabc8db2a950fde"
+    },
+    "experiments/CinematicHormuzTest061/motion.mjs": {
+      "bytes": 5958,
+      "sha256": "d2589b3dc63c4d784424c4662f18bbfef653dadcf9bb7b80d51ab30c2a63a8bb"
+    },
+    "experiments/CinematicHormuzTest061/PLAN.md": {
+      "bytes": 1674,
+      "sha256": "a0219c7f15462d2edc747d8d4f668208c20c82784a32fca7b303d06a32977ef1"
+    },
+    "experiments/CinematicHormuzTest061/README.md": {
+      "bytes": 2777,
+      "sha256": "6016244419dbb8cd636184def6d321d325473eb2d3a71b401b2077b4158f3f3f"
+    },
+    "experiments/CinematicHormuzTest061/render.mjs": {
+      "bytes": 5205,
+      "sha256": "c63df4585e0bda6f2a10ed14f034029fdd731a150b122ee7d38cc83ad5cb7b78"
+    },
+    "experiments/CinematicHormuzTest061/review.py": {
+      "bytes": 5931,
+      "sha256": "7b4c8003e32a2dbb61a8cfb7548dc33a170d925047614115f98db59bbbe2215b"
+    },
+    "experiments/CinematicHormuzTest061/scenes.md": {
+      "bytes": 1311,
+      "sha256": "92c2d4d88d472db3c67b68b343a84c881dbed00a3b890a9e5178e224ff71a392"
+    },
+    "experiments/CinematicHormuzTest061/terrain_fetch.py": {
+      "bytes": 884,
+      "sha256": "742345599c9b955cc9fe3e9fed29a6160c59b39b9bb89f7ec7c634de99e0786e"
+    },
+    "experiments/CinematicHormuzTest061/transform.mjs": {
+      "bytes": 3150,
+      "sha256": "07a03fd59c7ab9720092170874382ff4ccb2181db73d359b98b1abc00d092255"
+    },
+    "experiments/CinematicHormuzTest061/vessel.mjs": {
+      "bytes": 3047,
+      "sha256": "c5f4250bbaf365f027175e2c174c0fc5c974f714d253dab1546285ed4b3c99e3"
+    },
+    "experiments/CinematicHormuzTest061/assets/atlas.mjs": {
+      "bytes": 2712633,
+      "sha256": "399ef9fe646872018f51fedcba6a033da92094bf0c4b8c82c7eaecc2f3238be6"
+    },
+    "experiments/CinematicHormuzTest061/work/score.wav": {
+      "bytes": 3840044,
+      "sha256": "92e8d2ba81ae60bf43e1161ea743ab694af470531a54acfa2bafb90dfa6c4717"
+    },
+    "experiments/CinematicHormuzTest061/work/ne_110m_land.geojson": {
+      "bytes": 138160,
+      "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+    },
+    "experiments/CinematicHormuzTest061/work/ne_10m_land.geojson": {
+      "bytes": 10157965,
+      "sha256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-0-0.png": {
+      "bytes": 80494,
+      "sha256": "fd30cc25bfc59c9dc466685032bcb250b438f23f45a017991eee6e729788c99f"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-0-1.png": {
+      "bytes": 99785,
+      "sha256": "a1ebf41b05a8057630cfcc50af6b37ca885a3c95b8af4cbc86b0ffe16cd2d894"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-0-2.png": {
+      "bytes": 96878,
+      "sha256": "d7cf7d5ca9c1f755e8695f7d337a32908f60142535df96b35f54ef5cca268a98"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-0-3.png": {
+      "bytes": 75416,
+      "sha256": "65160606ef2a352988d7b4e05841d32f8286ccbb0ee76ee3b38b59b4cf9d230c"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-1-0.png": {
+      "bytes": 92043,
+      "sha256": "940569f27283af21dd5d7e8674dba389af524404cbdf7f42e2cf2d2886b08521"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-1-1.png": {
+      "bytes": 100190,
+      "sha256": "44311e0b7a7375c4ee081052b845193a75a267e86719b9ebc28437420fbd6738"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-1-2.png": {
+      "bytes": 99433,
+      "sha256": "fd1fc16d94109d4c359cf272d61204b6dcc5a968add049d18d7f73c209e6882f"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-1-3.png": {
+      "bytes": 77515,
+      "sha256": "8e53a42a4137d05caa2760de8858f07700e2d5127c8998e37100a9e55fa75427"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-2-0.png": {
+      "bytes": 76730,
+      "sha256": "e243c4658f5a8f631c0b140650904d7d7b552f4165f906dd40c27a15e0c7e455"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-2-1.png": {
+      "bytes": 96963,
+      "sha256": "1fb09e3db4228dcd3e07752c30bdca870245a63c4941d136dc815fabe7957224"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-2-2.png": {
+      "bytes": 100328,
+      "sha256": "e3c9502292cefde2e5c1ac27c3ac3d296af567f39d23100bfe467e004e41362e"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-2-3.png": {
+      "bytes": 67621,
+      "sha256": "90ee84660becef9101fbc76cf41b6a37088bea478bdc6e502f3c0fbf617c3e7a"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-3-0.png": {
+      "bytes": 75158,
+      "sha256": "c51d910af72c105230ac38ab57bae42e16e5497f5b6bb889f07965a782a2ac78"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-3-1.png": {
+      "bytes": 107585,
+      "sha256": "254aba02738c986c577996cfb3a5169723c76f6749e46418bec3a38b24800658"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-3-2.png": {
+      "bytes": 101066,
+      "sha256": "4bcbe10c0202e2c3ed4e63deb904e87482b4d52e8a76432368ad4cc796989f84"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/2-3-3.png": {
+      "bytes": 70104,
+      "sha256": "134a98c45a73e33138483f99422578a9f6016ab9209c6e3a26f7a62f3533e1d6"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-82-52.png": {
+      "bytes": 94721,
+      "sha256": "0d952826b229b9ab7500cc5a86a90070fe97459ca7f9c31a91a20eda7a5880c3"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-82-53.png": {
+      "bytes": 76950,
+      "sha256": "3095027364ef29cb6852a26c9a568b68a72c0275e3bf73e021d537856193fee3"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-82-54.png": {
+      "bytes": 36212,
+      "sha256": "79c18a6c32eede631344a234d261a7b991cc02fe711a26410b6b3d4cd010da91"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-82-55.png": {
+      "bytes": 54258,
+      "sha256": "b5efb02efb5eebaaf2b638a3a6ae4c460651197b07b3d70e283698ad64deab8a"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-82-56.png": {
+      "bytes": 64590,
+      "sha256": "3a02c28b586964f4b1bba20bd6c0a5f517d9aa9eb5e467daf4d703c28d1604bf"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-83-52.png": {
+      "bytes": 80588,
+      "sha256": "0d912a5ded7bda58c9228875b832942ade5e7942efa9df7007eb89daa489d15c"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-83-53.png": {
+      "bytes": 90280,
+      "sha256": "15abdd57d45996c0e54b6d2e35e2a2df97e3df43e94caf425d33e2220d6a1249"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-83-54.png": {
+      "bytes": 53240,
+      "sha256": "02a3c1076855106bf8559b1ff2b5e9257b662aed17d10bf199d7ca1733111285"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-83-55.png": {
+      "bytes": 65866,
+      "sha256": "c387e6f2a6293274a8928f4acc8d8cf414e783eb6aab6719de21546d66fb14d3"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-83-56.png": {
+      "bytes": 67929,
+      "sha256": "f81c75bc819c5dab55605a85daa1ffb3f4abd34095947c6f8581cd2c101c6141"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-84-52.png": {
+      "bytes": 80592,
+      "sha256": "712b69d907c52c9ba9f6be88baa3514d35ed0d56bd7dd5f8bee3ad8ba8f6fb4c"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-84-53.png": {
+      "bytes": 83122,
+      "sha256": "5b04b31bf68d13e2cde7a968688a0c5bb8f8bf8b1f53ab3359245fd07b0a39f0"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-84-54.png": {
+      "bytes": 73444,
+      "sha256": "7eb28adf9236bff206203da22f021618a928748ca18111e8ca3c945affa5f19d"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-84-55.png": {
+      "bytes": 79636,
+      "sha256": "5ca742490a8eebdff7f216119dab01f75b24f86812074014493ceea3b547b0ab"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-84-56.png": {
+      "bytes": 53340,
+      "sha256": "584bd93fdac550e9e7d01eeeaa1c480183e1a52c8bbc264f522f764cb4eebab0"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-85-52.png": {
+      "bytes": 75571,
+      "sha256": "20914d89d31de0a809d6f7b168396617495ac8fadb0225135badd81a8d7249db"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-85-53.png": {
+      "bytes": 80130,
+      "sha256": "99f4cb3171d5684f670b436bcb17adddc250ff954c8a732a9816e64dac229b27"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-85-54.png": {
+      "bytes": 77107,
+      "sha256": "a394758e78dc0887ca692435292fb543e3191dde9450765c0cab6904df9b6075"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-85-55.png": {
+      "bytes": 62743,
+      "sha256": "3d1ea6b3ed894708740aa3e4916c53b43f9dde1d2c13eb12a6b29dd34dea5f9f"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-85-56.png": {
+      "bytes": 61700,
+      "sha256": "2998f8b37ea5cdee3cc84727ac6d0d68aa2154e0c67b9ee5bb5595c72cbf1012"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-86-52.png": {
+      "bytes": 61721,
+      "sha256": "2f141d19de994b64be51e55b61c5ca095518c2aa14536406c600a3e6e51152c7"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-86-53.png": {
+      "bytes": 73951,
+      "sha256": "1cebbeb149c0df647e612eaf30a1cb2d3a7eec6957119d1b6c6f11fa9a79df62"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-86-54.png": {
+      "bytes": 76199,
+      "sha256": "3e3736cb73deb7398350aa2af8a71ceae5035e137ff6078b9744eed3b83d2763"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-86-55.png": {
+      "bytes": 74221,
+      "sha256": "bb950b8e97a632677a1ebf059e1347d480961eea3a37fb74a0b1d73e580bfafe"
+    },
+    "experiments/CinematicHormuzTest061/work/tiles/7-86-56.png": {
+      "bytes": 40933,
+      "sha256": "1ba9c468d32c5e579da04970289eecc32aec804fb39fca94d2cbaabcad39affa"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/qa/decoded_transition_01.png": {
+      "bytes": 390168,
+      "sha256": "d876e1b97bc6d1b2ba3d05c9d6b7ec098a6942a1c4d2822a3c7fbbd1e2ea042f"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/qa/decoded_transition_02.png": {
+      "bytes": 98919,
+      "sha256": "367ce56b3db03c3b6c779aa91d212d7e1fa2b427f0089a2feef9f278c0639a27"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/qa/decoded_transition_03.png": {
+      "bytes": 323278,
+      "sha256": "a5d814c6c53e5fa673907d9024c8c73f8242c6ea6e8697d93667909841e5d9ef"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/qa/decoded_transition_04.png": {
+      "bytes": 256733,
+      "sha256": "4fb5a141b2f15415df1e581289e4ec44580e862ceb8c5022482cdce72fb805c1"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/qa/decoded_transition_05.png": {
+      "bytes": 252630,
+      "sha256": "04e8a6155e690d63595d6c1efd8e978a69abb480220cd1311bfa87167301303c"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/qa/decoded_transition_06.png": {
+      "bytes": 209981,
+      "sha256": "f140309fde2481a2b4cfe2bcdb4feec48a6970b0fb9d6999e4926840d4a8db56"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/qa/decoded_transition_07.png": {
+      "bytes": 342631,
+      "sha256": "8273e9c5f268769c0987aa226ac553022cc8b051e8887de86747c33ea8e6b091"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/qa/decoded_transition_08.png": {
+      "bytes": 382603,
+      "sha256": "bd0768289a9fb93ff52cfaabf28c7b965d8d4d42f3b6defd29d70ba822c858e8"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/qa/ffprobe.json": {
+      "bytes": 5457,
+      "sha256": "a5b073e4cc2ee62d857614f197957f1956d415c6a301e9db15b54dd69ec0d0d5"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_acceptance_report.json": {
+      "bytes": 9359,
+      "sha256": "921eb269f146c31e0a6f1432d9d523b7b7352b2f885e28a75343303f47c42b66"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_audio_cues.json": {
+      "bytes": 2809,
+      "sha256": "ee402a82c50ea70d37379aec67404d75965eb4d085e71d2439ca481756d750ea"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_camera_trajectory.json": {
+      "bytes": 958071,
+      "sha256": "2025af5c05b4b4ea10fafd2a97f2f20b9a70e3a6e327117a64ac8175b23fdcb9"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_cinematic_hormuz.mp4": {
+      "bytes": 14676200,
+      "sha256": "0f31750de272efa1642234e868b3edfeb326763deddaf088aaf90a6947a70155"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_composition_source.zip": {
+      "bytes": 1986179,
+      "sha256": "052630794dae3e1110c692e627cfd32974cb22e4f7df7f4705cb07fc82dd435f"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_contact_sheet.png": {
+      "bytes": 1008629,
+      "sha256": "ac432b6a17c43b5c6e5daaaa4b574918e9dafb37582152dde40f3965722172b3"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_geographic_sources.md": {
+      "bytes": 2287,
+      "sha256": "c76093c163e839ade5b286f7db50135087603d8e32225f693e95b90e2dcb45c8"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_implementation_report.md": {
+      "bytes": 7330,
+      "sha256": "d21d1aa4d8022551b0abc226e55a171c2404de018cd4430d2e7e1c7d0e2ee60c"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_poster.png": {
+      "bytes": 825496,
+      "sha256": "92571c78e1d4df27316630ca83692e1a0a049dc74b22735b18c0654304fc2b6e"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_procedural_audio.py": {
+      "bytes": 3641,
+      "sha256": "915cdc19ba639352782e27b3d1e3db03a9b99125dc82178c32cd23b21d811af0"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_storyboard.md": {
+      "bytes": 1311,
+      "sha256": "92c2d4d88d472db3c67b68b343a84c881dbed00a3b890a9e5178e224ff71a392"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_transition_contact_sheet.png": {
+      "bytes": 2257795,
+      "sha256": "3002a348b7950a09a0c745bfd31f00ab44019230c915e94b739ad2c0ec9dfa1e"
+    },
+    "out/motion-rnd/test06-1-cinematic-hormuz/test06_1_transition_geometry.json": {
+      "bytes": 3526,
+      "sha256": "1d3db7d598ade580b636a76fa9be2d67706244e504d8f048ff85982a91a9a8a7"
+    },
+    "experiments/character-cross-engine-05-3/.runtime/package.json": {
+      "bytes": 57,
+      "sha256": "f16c4e27ba9dac3cbff7bdb93c7436595039e916a3bd68a9daa88e5bbea8082f"
+    },
+    "experiments/character-cross-engine-05-3/.runtime/package-lock.json": {
+      "bytes": 63807,
+      "sha256": "5fdb1b850417ff44780bef1cd0446af9a8f559555385958069dba26f7a1dc282"
+    }
+  }
+}

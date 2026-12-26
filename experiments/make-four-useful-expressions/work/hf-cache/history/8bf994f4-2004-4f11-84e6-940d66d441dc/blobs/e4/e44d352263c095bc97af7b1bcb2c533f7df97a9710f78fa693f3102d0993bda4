@@ -1,0 +1,25 @@
+from pathlib import Path
+p=Path("verify_master.py")
+s=p.read_text(encoding="utf-8-sig")
+s=s.replace("import subprocess","import subprocess\nimport wave")
+s=s.replace("    evidence=dict(video=video", """    authored = array("h")
+    with wave.open(str(WORK/"sfx.wav"),"rb") as foley:
+        authored.frombytes(foley.readframes(foley.getnframes()))
+    # Compare short windows on the real encoded stream and the input stems at six frame events.
+    alignment = []
+    for event in ("gold-touch","check","arrival-left-2","cake-land","unwrap","bookmark"):
+        cue = next(c for c in cues if c["event"]==event)
+        start = cue["startSample"]
+        count = min(3000,cue["lengthSamples"])
+        def similarity(offset):
+            a = authored[2*start:2*(start+count):8]
+            b = pcm[2*(start+offset):2*(start+offset+count):8]
+            denominator = math.sqrt(sum(x*x for x in a)*sum(y*y for y in b))
+            return sum(x*y for x,y in zip(a,b))/denominator if denominator else 0
+        zero = similarity(0)
+        alternate = max(similarity(-1600),similarity(1600))
+        alignment.append(dict(event=event,frame=cue["frame"],decodedCorrelationAtDeclaredTime=round(zero,4),
+                              bestOneFrameShiftCorrelation=round(alternate,4)))
+    evidence=dict(video=video""")
+s=s.replace("eventWindowPeaks=detected,","eventWindowPeaks=detected,sampleAlignment=alignment,")
+p.write_text(s,encoding="utf-8")

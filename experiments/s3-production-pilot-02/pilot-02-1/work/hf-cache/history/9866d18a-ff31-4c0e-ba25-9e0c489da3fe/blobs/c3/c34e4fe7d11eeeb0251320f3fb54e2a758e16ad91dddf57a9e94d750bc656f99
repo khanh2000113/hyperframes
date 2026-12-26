@@ -1,0 +1,84 @@
+◆  Capturing 10 frames at [0s, 1.433s, 3.4s, 3.867s, 5.3s, 8.467s, 9.067s, 18.233s, 19.433s, 20.633s] from pilot-02-1
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Intel)" renderer="ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+
+   Fonts: 1 loaded
+[hyperframes] snapshot: frame 1/10 at 0s
+[hyperframes] snapshot: frame 2/10 at 1.433333s
+[hyperframes] snapshot: frame 3/10 at 3.4s
+[hyperframes] snapshot: frame 4/10 at 3.866667s
+[hyperframes] snapshot: frame 5/10 at 5.3s
+[hyperframes] snapshot: frame 6/10 at 8.466667s
+[hyperframes] snapshot: frame 7/10 at 9.066667s
+[hyperframes] snapshot: frame 8/10 at 18.233333s
+[hyperframes] snapshot: frame 9/10 at 19.433333s
+[hyperframes] snapshot: frame 10/10 at 20.633333s
+   Revision: none (inputs-changed)
+   State: C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\.hyperframes\video-state.json
+
+◇  10 snapshots saved to C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-00-at-0s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-01-at-1.433s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-02-at-3.4s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-03-at-3.867s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-04-at-5.3s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-05-at-8.467s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-06-at-9.067s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-07-at-18.233s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-08-at-19.433s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\frame-09-at-20.633s.png
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\contact-sheet-1.jpg (grid view for AI review)
+   C:\Github\hyperframes\experiments\s3-production-pilot-02\pilot-02-1\work\pose-previews\contact-sheet-2.jpg (grid view for AI review)
+{
+  "ok": true,
+  "outputDir": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews",
+  "frames": [
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-00-at-0s.png",
+      "time": 0
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-01-at-1.433s.png",
+      "time": 1.433
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-02-at-3.4s.png",
+      "time": 3.4
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-03-at-3.867s.png",
+      "time": 3.867
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-04-at-5.3s.png",
+      "time": 5.3
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-05-at-8.467s.png",
+      "time": 8.467
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-06-at-9.067s.png",
+      "time": 9.067
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-07-at-18.233s.png",
+      "time": 18.233
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-08-at-19.433s.png",
+      "time": 19.433
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\frame-09-at-20.633s.png",
+      "time": 20.633
+    }
+  ],
+  "contactSheets": [
+    "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\contact-sheet-1.jpg",
+    "C:\\Github\\hyperframes\\experiments\\s3-production-pilot-02\\pilot-02-1\\work\\pose-previews\\contact-sheet-2.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.15",
+    "updateAvailable": false
+  }
+}

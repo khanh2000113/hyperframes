@@ -1,0 +1,981 @@
+{
+  "fps": 30,
+  "frames": 840,
+  "events": [
+    {
+      "id": "hook",
+      "frame": 0,
+      "kind": "action",
+      "after": []
+    },
+    {
+      "id": "touch-4",
+      "frame": 18,
+      "kind": "contact",
+      "after": [
+        "hook"
+      ],
+      "sfx": [
+        "click.wav",
+        0.1,
+        0.12,
+        0.1
+      ]
+    },
+    {
+      "id": "bed-fold",
+      "frame": 25,
+      "kind": "morph",
+      "after": [
+        "touch-4"
+      ],
+      "sfx": [
+        "rubber",
+        0.27,
+        0.115,
+        0.1
+      ]
+    },
+    {
+      "id": "bed-lock",
+      "frame": 63,
+      "kind": "assembly",
+      "after": [
+        "bed-fold"
+      ],
+      "sfx": [
+        "thud",
+        0.26,
+        0.16,
+        -0.12
+      ]
+    },
+    {
+      "id": "alarm",
+      "frame": 81,
+      "kind": "alarm",
+      "after": [
+        "bed-lock"
+      ],
+      "sfx": [
+        "ding.wav",
+        0.62,
+        0.17,
+        0.2
+      ]
+    },
+    {
+      "id": "alarm-repeat",
+      "frame": 99,
+      "kind": "alarm",
+      "after": [
+        "alarm"
+      ],
+      "sfx": [
+        "ding.wav",
+        0.38,
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "id": "stretch",
+      "frame": 110,
+      "kind": "stretch",
+      "after": [
+        "alarm"
+      ],
+      "sfx": [
+        "tension",
+        0.36,
+        0.09,
+        -0.08
+      ]
+    },
+    {
+      "id": "rise",
+      "frame": 128,
+      "kind": "action",
+      "after": [
+        "stretch"
+      ]
+    },
+    {
+      "id": "soles",
+      "frame": 156,
+      "kind": "plant",
+      "after": [
+        "rise"
+      ],
+      "sfx": [
+        "shoe",
+        0.15,
+        0.145,
+        -0.05
+      ]
+    },
+    {
+      "id": "up-pull",
+      "frame": 161,
+      "kind": "deformation",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "rubber",
+        0.24,
+        0.09,
+        -0.09
+      ]
+    },
+    {
+      "id": "step-0",
+      "frame": 179,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        -0.12
+      ]
+    },
+    {
+      "id": "step-1",
+      "frame": 191,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "step-2",
+      "frame": 203,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        0
+      ]
+    },
+    {
+      "id": "jacket-word",
+      "frame": 204,
+      "kind": "reveal",
+      "after": [
+        "rise"
+      ]
+    },
+    {
+      "id": "step-3",
+      "frame": 215,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        0.06
+      ]
+    },
+    {
+      "id": "step-4",
+      "frame": 229,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "jacket-fold",
+      "frame": 235,
+      "kind": "morph",
+      "after": [
+        "jacket-word"
+      ],
+      "sfx": [
+        "reverse_whoosh.wav",
+        0.34,
+        0.115,
+        0.15
+      ]
+    },
+    {
+      "id": "step-5",
+      "frame": 241,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        -0.12
+      ]
+    },
+    {
+      "id": "jacket-sleeves",
+      "frame": 247,
+      "kind": "morph",
+      "after": [
+        "jacket-fold"
+      ]
+    },
+    {
+      "id": "jacket-ready",
+      "frame": 272,
+      "kind": "assembly",
+      "after": [
+        "jacket-sleeves"
+      ],
+      "sfx": [
+        "snap",
+        0.15,
+        0.12,
+        0.12
+      ]
+    },
+    {
+      "id": "reach",
+      "frame": 273,
+      "kind": "action",
+      "after": [
+        "jacket-ready"
+      ]
+    },
+    {
+      "id": "grip",
+      "frame": 290,
+      "kind": "contact",
+      "after": [
+        "reach"
+      ],
+      "sfx": [
+        "click.wav",
+        0.125,
+        0.11,
+        0.13
+      ]
+    },
+    {
+      "id": "dress",
+      "frame": 293,
+      "kind": "action",
+      "after": [
+        "grip"
+      ],
+      "sfx": [
+        "scrape",
+        0.28,
+        0.1,
+        0.07
+      ]
+    },
+    {
+      "id": "jacket-on",
+      "frame": 326,
+      "kind": "attachment",
+      "after": [
+        "dress"
+      ],
+      "sfx": [
+        "snap.wav",
+        0.17,
+        0.145,
+        -0.03
+      ]
+    },
+    {
+      "id": "blink1",
+      "frame": 326,
+      "kind": "blink",
+      "after": [
+        "grip"
+      ]
+    },
+    {
+      "id": "release",
+      "frame": 331,
+      "kind": "release",
+      "after": [
+        "jacket-on"
+      ]
+    },
+    {
+      "id": "hands-free",
+      "frame": 346,
+      "kind": "action",
+      "after": [
+        "release"
+      ]
+    },
+    {
+      "id": "step-6",
+      "frame": 351,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        -0.06
+      ]
+    },
+    {
+      "id": "step-7",
+      "frame": 364,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "step-8",
+      "frame": 377,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        0.06
+      ]
+    },
+    {
+      "id": "head-out",
+      "frame": 390,
+      "kind": "action",
+      "after": [
+        "hands-free"
+      ]
+    },
+    {
+      "id": "step-9",
+      "frame": 390,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        0.12
+      ]
+    },
+    {
+      "id": "step-10",
+      "frame": 403,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "step-11",
+      "frame": 416,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        -0.06
+      ]
+    },
+    {
+      "id": "portal-growth",
+      "frame": 425,
+      "kind": "deformation",
+      "after": [
+        "head-out"
+      ],
+      "sfx": [
+        "rubber",
+        0.32,
+        0.115,
+        0.17
+      ]
+    },
+    {
+      "id": "step-12",
+      "frame": 429,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        0
+      ]
+    },
+    {
+      "id": "step-13",
+      "frame": 442,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "step-14",
+      "frame": 455,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        0.12
+      ]
+    },
+    {
+      "id": "portal-open",
+      "frame": 465,
+      "kind": "open",
+      "after": [
+        "portal-growth"
+      ],
+      "sfx": [
+        "chime.wav",
+        0.4,
+        0.11,
+        0.12
+      ]
+    },
+    {
+      "id": "step-15",
+      "frame": 468,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        -0.12
+      ]
+    },
+    {
+      "id": "traverse",
+      "frame": 475,
+      "kind": "portal-crossing",
+      "after": [
+        "portal-open"
+      ],
+      "sfx": [
+        "whoosh_soft.wav",
+        0.32,
+        0.11,
+        0.14
+      ]
+    },
+    {
+      "id": "step-16",
+      "frame": 481,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "step-17",
+      "frame": 494,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        0
+      ]
+    },
+    {
+      "id": "street",
+      "frame": 496,
+      "kind": "reveal",
+      "after": [
+        "traverse"
+      ]
+    },
+    {
+      "id": "step-18",
+      "frame": 507,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        0.06
+      ]
+    },
+    {
+      "id": "step-19",
+      "frame": 520,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "blink2",
+      "frame": 521,
+      "kind": "blink",
+      "after": [
+        "street"
+      ]
+    },
+    {
+      "id": "step-20",
+      "frame": 533,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        -0.12
+      ]
+    },
+    {
+      "id": "step-21",
+      "frame": 546,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        -0.06
+      ]
+    },
+    {
+      "id": "step-22",
+      "frame": 559,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "brake",
+      "frame": 567,
+      "kind": "brake",
+      "after": [
+        "street"
+      ],
+      "sfx": [
+        "scrape",
+        0.18,
+        0.105,
+        -0.1
+      ]
+    },
+    {
+      "id": "step-23",
+      "frame": 572,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        0.06
+      ]
+    },
+    {
+      "id": "turn",
+      "frame": 581,
+      "kind": "change-direction",
+      "after": [
+        "brake"
+      ],
+      "sfx": [
+        "shoe",
+        0.15,
+        0.12,
+        -0.1
+      ]
+    },
+    {
+      "id": "step-24",
+      "frame": 581,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "step-25",
+      "frame": 592,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "come-back",
+      "frame": 594,
+      "kind": "action",
+      "after": [
+        "turn"
+      ]
+    },
+    {
+      "id": "step-26",
+      "frame": 605,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        -0.06
+      ]
+    },
+    {
+      "id": "step-27",
+      "frame": 618,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        0
+      ]
+    },
+    {
+      "id": "step-28",
+      "frame": 631,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "home-word",
+      "frame": 638,
+      "kind": "reveal",
+      "after": [
+        "come-back"
+      ]
+    },
+    {
+      "id": "step-29",
+      "frame": 644,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        0.12
+      ]
+    },
+    {
+      "id": "step-30",
+      "frame": 657,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        -0.12
+      ]
+    },
+    {
+      "id": "home-fold",
+      "frame": 662,
+      "kind": "morph",
+      "after": [
+        "home-word"
+      ],
+      "sfx": [
+        "rubber",
+        0.27,
+        0.12,
+        0.14
+      ]
+    },
+    {
+      "id": "step-31",
+      "frame": 670,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "home-details",
+      "frame": 673,
+      "kind": "morph",
+      "after": [
+        "home-fold"
+      ]
+    },
+    {
+      "id": "step-32",
+      "frame": 683,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        0
+      ]
+    },
+    {
+      "id": "step-33",
+      "frame": 696,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        0.06
+      ]
+    },
+    {
+      "id": "home-lock",
+      "frame": 709,
+      "kind": "assembly",
+      "after": [
+        "home-details"
+      ],
+      "sfx": [
+        "snap",
+        0.19,
+        0.16,
+        0.02
+      ]
+    },
+    {
+      "id": "step-34",
+      "frame": 709,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "step-35",
+      "frame": 722,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        -0.12
+      ]
+    },
+    {
+      "id": "blink3",
+      "frame": 731,
+      "kind": "blink",
+      "after": [
+        "home-lock"
+      ]
+    },
+    {
+      "id": "step-36",
+      "frame": 735,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        -0.06
+      ]
+    },
+    {
+      "id": "step-37",
+      "frame": 748,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "recap",
+      "frame": 750,
+      "kind": "recap",
+      "after": [
+        "home-lock"
+      ]
+    },
+    {
+      "id": "step-38",
+      "frame": 761,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        0.06
+      ]
+    },
+    {
+      "id": "enter-home",
+      "frame": 768,
+      "kind": "traverse",
+      "after": [
+        "home-lock"
+      ],
+      "sfx": [
+        "click.wav",
+        0.12,
+        0.12,
+        -0.12
+      ]
+    },
+    {
+      "id": "step-39",
+      "frame": 774,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        0.12
+      ]
+    },
+    {
+      "id": "return-four",
+      "frame": 785,
+      "kind": "reverse",
+      "after": [
+        "recap",
+        "enter-home"
+      ],
+      "sfx": [
+        "reverse_whoosh.wav",
+        0.43,
+        0.09,
+        -0.08
+      ]
+    },
+    {
+      "id": "step-40",
+      "frame": 787,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ]
+    },
+    {
+      "id": "step-41",
+      "frame": 799,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        -0.06
+      ]
+    },
+    {
+      "id": "rest",
+      "frame": 811,
+      "kind": "action",
+      "after": [
+        "return-four"
+      ],
+      "sfx": [
+        "thud",
+        0.18,
+        0.1,
+        -0.07
+      ]
+    },
+    {
+      "id": "step-42",
+      "frame": 811,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        0
+      ]
+    },
+    {
+      "id": "loop",
+      "frame": 832,
+      "kind": "lock",
+      "after": [
+        "rest"
+      ],
+      "sfx": [
+        "resolve",
+        0.2,
+        0.09,
+        -0.11
+      ]
+    }
+  ]
+}

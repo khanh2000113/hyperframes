@@ -1,0 +1,20 @@
+{
+  "master": "C:\\Github\\hyperframes\\out\\test 08\\series3_pilot_01_4_everyday_phrasal_verbs.mp4",
+  "silentVisualMaster": "C:\\Github\\hyperframes\\out\\test 08\\series3_pilot_01_4_everyday_phrasal_verbs_visual_master.mp4",
+  "separateSfxTrack": "C:\\Github\\hyperframes\\out\\test 08\\series3_pilot_01_4_everyday_phrasal_verbs_sfx.wav",
+  "fileBytes": {
+    "series3_pilot_01_4_everyday_phrasal_verbs.mp4": 6367051,
+    "series3_pilot_01_4_everyday_phrasal_verbs_visual_master.mp4": 6100068,
+    "series3_pilot_01_4_everyday_phrasal_verbs_sfx.wav": 5376044
+  },
+  "videoPacketStreamHash": "0,v,SHA256=46aef7011fc292611585fd2a2189511c94c5e61df9c09b7d82d9d735abb44993",
+  "silentMasterPictureIdentical": true,
+  "seamMeanLumaDifferenceAt270x480": 0.06554783950617284,
+  "seamSharePixelsWithin8Luma": 0.9998611111111111,
+  "wav": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "sampleFrames": 1344000,
+    "bitDepth": 16
+  }
+}

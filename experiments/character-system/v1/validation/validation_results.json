@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0",
+  "scale": {
+    "test05": 0.59,
+    "ratio": 0.85,
+    "test051": 0.5015
+  },
+  "identityError": 4.050093593832571e-13,
+  "faceDelta": 8.881784197001252e-16,
+  "attachmentError": 0,
+  "footTargetDifference": 1.1368683772161603e-13,
+  "testedLocomotion": {
+    "sameFloorError": 0,
+    "independentIdle": true,
+    "platformError": 0,
+    "reconstructedStairContact": 0
+  },
+  "testedContacts": {
+    "doorDelta": 0,
+    "glyphError": 0,
+    "doorError": 0,
+    "cyclePoseDifference": 4.856703836433968e-13,
+    "cycleLockError": 0,
+    "cycleWheelError": 1.4210854715202004e-14
+  },
+  "handoffs": {
+    "runBrake": {
+      "frame": 20,
+      "positionDelta": 0,
+      "velocityDelta": 0.1177115186408803,
+      "lean": 0,
+      "headRotation": 0,
+      "tilt": 0,
+      "changed": [],
+      "lockError": 0,
+      "scaleMatches": true,
+      "ok": true
+    },
+    "grabPull": {
+      "frame": 74,
+      "positionDelta": 0,
+      "velocityDelta": 0.4880364369116633,
+      "lean": 0,
+      "headRotation": 0,
+      "tilt": 0,
+      "changed": [],
+      "lockError": 0,
+      "scaleMatches": true,
+      "ok": true
+    },
+    "pullRelease": {
+      "frame": 93,
+      "positionDelta": 0,
+      "velocityDelta": 1.566734412781004,
+      "lean": 0,
+      "headRotation": 0,
+      "tilt": 0,
+      "changed": [],
+      "lockError": 0,
+      "scaleMatches": true,
+      "ok": true
+    },
+    "stairDeck": {
+      "frame": 206,
+      "positionDelta": 0,
+      "velocityDelta": 3.1018240057523863,
+      "lean": 0,
+      "headRotation": 0,
+      "tilt": 0,
+      "changed": [],
+      "lockError": 0,
+      "scaleMatches": true,
+      "ok": true
+    },
+    "mountRide": {
+      "frame": 270,
+      "positionDelta": 0,
+      "velocityDelta": 0.10834971306036148,
+      "lean": 0,
+      "headRotation": 0,
+      "tilt": 0,
+      "changed": [],
+      "lockError": 0,
+      "scaleMatches": true,
+      "ok": true
+    }
+  },
+  "integration": {
+    "series2CueCount": 37,
+    "checkedCueStartSamples": true,
+    "offlineSeries2Mix": {
+      "channels": 2,
+      "sampleRate": 48000,
+      "frames": 576000,
+      "peakPcm16": 4453,
+      "maxPcm16DifferenceVsTest051": 0
+    },
+    "physicalTypography": "Actual DOOR outlines and deformation sampled at the wrist",
+    "typographyMorphing": "Shared projection and cycle anchors compared against TEST 05.1",
+    "nativeHyperFrames": "UNVERIFIED",
+    "effectLibrary": "UNVERIFIED",
+    "legacyFaceless": "Direct shared rig with face layer omitted"
+  },
+  "snapshots": 360
+}

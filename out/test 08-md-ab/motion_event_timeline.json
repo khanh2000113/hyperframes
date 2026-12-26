@@ -1,0 +1,168 @@
+{
+  "timing": {
+    "folds": [
+      235,
+      239,
+      247,
+      242,
+      247,
+      250
+    ],
+    "arrivals": [
+      264,
+      266,
+      272,
+      262,
+      266,
+      269
+    ],
+    "windUp": 264,
+    "reach": 273,
+    "grip": 290,
+    "lift": 293,
+    "pullAudible": 297,
+    "fit": 326,
+    "release": 331,
+    "free": 346,
+    "settled": 352
+  },
+  "sourceStart": 211,
+  "sourceEnd": 390,
+  "events": [
+    {
+      "id": "step-3",
+      "frame": 4,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        0.06
+      ],
+      "sourceFrame": 215
+    },
+    {
+      "id": "jacket-fold",
+      "frame": 24,
+      "kind": "morph",
+      "after": [
+        "jacket-word"
+      ],
+      "sfx": [
+        "reverse_whoosh.wav",
+        0.34,
+        0.115,
+        0.15
+      ],
+      "sourceFrame": 235
+    },
+    {
+      "id": "step-5",
+      "frame": 30,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        -0.12
+      ],
+      "sourceFrame": 241
+    },
+    {
+      "id": "jacket-ready",
+      "frame": 61,
+      "kind": "assembly",
+      "after": [
+        "jacket-sleeves"
+      ],
+      "sfx": [
+        "snap",
+        0.15,
+        0.065,
+        0.12
+      ],
+      "sourceFrame": 272
+    },
+    {
+      "id": "grip",
+      "frame": 79,
+      "kind": "contact",
+      "after": [
+        "reach"
+      ],
+      "sfx": [
+        "click.wav",
+        0.125,
+        0.11,
+        0.13
+      ],
+      "sourceFrame": 290
+    },
+    {
+      "id": "cloth-pickup",
+      "frame": 86,
+      "kind": "cloth",
+      "after": [
+        "dress"
+      ],
+      "sfx": [
+        "scrape",
+        0.28,
+        0.1,
+        0.07
+      ],
+      "sourceFrame": 297
+    },
+    {
+      "id": "jacket-on",
+      "frame": 115,
+      "kind": "attachment",
+      "after": [
+        "dress"
+      ],
+      "sfx": [
+        "snap.wav",
+        0.17,
+        0.096,
+        -0.03
+      ],
+      "sourceFrame": 326
+    },
+    {
+      "id": "step-6",
+      "frame": 140,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.085,
+        -0.06
+      ],
+      "sourceFrame": 351
+    },
+    {
+      "id": "step-8",
+      "frame": 166,
+      "kind": "plant",
+      "after": [
+        "soles"
+      ],
+      "sfx": [
+        "shoe",
+        0.095,
+        0.10500000000000001,
+        0.06
+      ],
+      "sourceFrame": 377
+    }
+  ]
+}

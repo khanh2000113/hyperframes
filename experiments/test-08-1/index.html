@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4 Everyday Phrasal Verbs — TEST 08.1</title>
+<style>html,body { margin:0; width:1080px; height:1920px; overflow:hidden; background:#F7F6F2 }
+#series3pilot08,#world { position:absolute; inset:0; width:1080px; height:1920px; overflow:hidden }
+@font-face { font-family:Series Lesson; src:url(be-vietnam-pro-600.ttf) format("truetype"); font-weight:600; font-display:block } #world svg { display:block }</style>
+</head>
+<body>
+<main id="series3pilot08" data-composition-id="series3pilot08" data-width="1080" data-height="1920" data-start="0" data-fps="30" data-duration="28">
+<div id="world" aria-label="Phrasal verbs in context"></div>
+<audio id="foley" class="clip" src="work/sfx.wav" data-start="0" data-duration="28" data-volume="1" data-track-index="1"></audio>
+</main>
+<script>
+window.__timelines=window.__timelines||{};
+let playhead=0;
+window.__timelines["series3pilot08"]={
+  duration:()=>28,totalDuration:()=>28,
+  seek(value){playhead=value;return this;},
+  time(value){return value===undefined?playhead:this.seek(value);},
+  totalTime(value){return this.time(value);},
+  pause(){return this;}
+};
+</script>
+<script src="composition.js"></script>
+</body>
+</html>
+
+

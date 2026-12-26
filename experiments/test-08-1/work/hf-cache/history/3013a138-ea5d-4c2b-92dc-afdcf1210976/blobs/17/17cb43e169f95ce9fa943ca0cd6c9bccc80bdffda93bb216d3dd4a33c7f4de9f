@@ -1,0 +1,55 @@
+◆  Capturing 22 frames at [0s, 1.2s, 2.85s, 4.3s, 5.2s, 5.75s, 6.82s, 7.03s, 13s, 13.85s, 14.65s, 15.5s, 15.87s, 17.45s, 19.37s, 20.3s, 21.66s, 22.7s, 23.93s, 25.45s, 27.1s, 27.93s] from test-08-1
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Intel)" renderer="ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+
+   Fonts: 1 loaded
+[hyperframes] snapshot: frame 1/22 at 0s
+[hyperframes] snapshot: frame 2/22 at 1.2s
+[hyperframes] snapshot: frame 3/22 at 2.85s
+[hyperframes] snapshot: frame 4/22 at 4.3s
+[hyperframes] snapshot: frame 5/22 at 5.2s
+[hyperframes] snapshot: frame 6/22 at 5.75s
+[hyperframes] snapshot: frame 7/22 at 6.82s
+[hyperframes] snapshot: frame 8/22 at 7.03s
+[hyperframes] snapshot: frame 9/22 at 13s
+[hyperframes] snapshot: frame 10/22 at 13.85s
+[hyperframes] snapshot: frame 11/22 at 14.65s
+[hyperframes] snapshot: frame 12/22 at 15.5s
+[hyperframes] snapshot: frame 13/22 at 15.87s
+[hyperframes] snapshot: frame 14/22 at 17.45s
+[hyperframes] snapshot: frame 15/22 at 19.37s
+[hyperframes] snapshot: frame 16/22 at 20.3s
+[hyperframes] snapshot: frame 17/22 at 21.66s
+[hyperframes] snapshot: frame 18/22 at 22.7s
+[hyperframes] snapshot: frame 19/22 at 23.93s
+[hyperframes] snapshot: frame 20/22 at 25.45s
+[hyperframes] snapshot: frame 21/22 at 27.1s
+[hyperframes] snapshot: frame 22/22 at 27.93s
+   Revision: none (inputs-changed)
+   State: C:\Github\hyperframes\experiments\test-08-1\.hyperframes\video-state.json
+
+◇  22 snapshots saved to C:\Github\hyperframes\experiments\test-08-1\work\preview
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-00-at-0s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-01-at-1.2s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-02-at-2.85s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-03-at-4.3s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-04-at-5.2s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-05-at-5.75s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-06-at-6.82s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-07-at-7.03s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-08-at-13s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-09-at-13.85s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-10-at-14.65s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-11-at-15.5s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-12-at-15.87s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-13-at-17.45s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-14-at-19.37s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-15-at-20.3s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-16-at-21.66s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-17-at-22.7s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-18-at-23.93s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-19-at-25.45s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-20-at-27.1s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\frame-21-at-27.93s.png
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\contact-sheet-1.jpg (grid view for AI review)
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\contact-sheet-2.jpg (grid view for AI review)
+   C:\Github\hyperframes\experiments\test-08-1\work\preview\contact-sheet-3.jpg (grid view for AI review)

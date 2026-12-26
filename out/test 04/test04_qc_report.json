@@ -1,0 +1,301 @@
+{
+  "status": "Rendered, repaired and independently rechecked from the final encoded MP4.",
+  "baseline": {
+    "path": "C:\\Github\\hyperframes\\out\\reanimate_character_typography_test_03.mp4",
+    "sha256": "8012B57CE48974AA904DCB3A925584AD0471E7EE3BEE3757F1F2CAE44CF85158",
+    "comparison": "Same-frame comparison at F38, F85, F150, F240 and F309, matching picture width and aspect. The separate identity sheet compares production anatomy and the exact neutral Test 03 rig normalized by body height."
+  },
+  "identity": {
+    "status": "Series 2 production geometry validated on the rendered sheet before full rollout.",
+    "finding": "Source A is the Core Verb GET production Person, traced to Survival English. Neutral adaptation preserves the 124-unit head, 8-unit main stroke, white head fill, torso, collar, and limb anchors. The animation uses a blank face and violet-tinted existing shirt. A distinct approved faceless master with the same production anatomy was not found."
+  },
+  "comparisons": [
+    {
+      "frame": 38,
+      "finding": "Firmer bracing and more spatially concentrated pressure against the S. Peak left contour displacement went from 25.22 in Test 03 to 56.18 world design units in Test 04, with zero detected proper contour crossings."
+    },
+    {
+      "frame": 85,
+      "finding": "The W contact moves with its tilted stroke. The new pose drops the pelvis while the shoe stays attached, then recovers as weight moves onto the ledge."
+    },
+    {
+      "frame": 150,
+      "finding": "The actor sits lower in the opening. The ring lip is one persistent occlusion layer. All four camera corners are inside the counter at F176 before the F177 mask release."
+    },
+    {
+      "frame": 240,
+      "finding": "The wrist holds C while C and H share an eased horizontal move. The rear arm balances the body and the alternate backward steps retain support. Both tests tracked the principal contact precisely; the visible change is in stance, resistance, and grouped response."
+    },
+    {
+      "frame": 309,
+      "finding": "A wider stance weights I with a separate N support. The final pressure seats I, sends a staggered recoil through the neighboring glyphs, and completes the underline. The last S is fully inside the revised composition."
+    }
+  ],
+  "renderReview": {
+    "firstPass": "Found a brief simultaneous foot lift during the pull, pinched knees at the final I, an abrupt portal draw-order change, and a mispositioned Test 03 figure on the identity sheet.",
+    "fixes": "Staggered the four backward steps, gave the side-facing pose forward knee bend with clearance, put the second foot on N, opened the final right margin, kept the same occlusion layer throughout the O beat, and restored the baseline's SVG transform on the sheet.",
+    "recheck": "Independent decoded recheck found the identity comparison in its intended cell, gradual O-rim occlusion around F143, at least one shoe supported through F231–242, and separated legs with the full text framed at F309 and F329."
+  },
+  "qcStills": [
+    {
+      "frame": 38,
+      "seconds": 1.2666666666666666,
+      "pose": "Local S pressure"
+    },
+    {
+      "frame": 90,
+      "seconds": 3,
+      "pose": "W landing recovery"
+    },
+    {
+      "frame": 150,
+      "seconds": 5,
+      "pose": "O portal"
+    },
+    {
+      "frame": 240,
+      "seconds": 8,
+      "pose": "Linked letter pull"
+    }
+  ],
+  "technical": {
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 330,
+      "seconds": 11,
+      "codec": "H.264",
+      "pixelFormat": "yuv420p",
+      "encoderOptions": "rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpste",
+      "audioCodec": "AAC",
+      "sampleRateHz": 48000,
+      "channels": 2,
+      "bytes": 1950271
+    },
+    "fullDecode": "passed",
+    "blankFrameIndices": [],
+    "portalUnmaskMean8BitLumaDelta": 5.466,
+    "audio": {
+      "integratedLufs": -29.9,
+      "truePeakDbtp": -13.4,
+      "clippedSamples": 0,
+      "checks": [
+        {
+          "frame": 6,
+          "kind": "shoe",
+          "decodedPeakDbfs": -18.94
+        },
+        {
+          "frame": 13,
+          "kind": "shoe",
+          "decodedPeakDbfs": -20.54
+        },
+        {
+          "frame": 19,
+          "kind": "shoe",
+          "decodedPeakDbfs": -20.2
+        },
+        {
+          "frame": 26,
+          "kind": "scrape",
+          "decodedPeakDbfs": -20.16
+        },
+        {
+          "frame": 30,
+          "kind": "thud",
+          "decodedPeakDbfs": -14
+        },
+        {
+          "frame": 34,
+          "kind": "rubber",
+          "decodedPeakDbfs": -17.84
+        },
+        {
+          "frame": 46,
+          "kind": "chit",
+          "decodedPeakDbfs": -19.02
+        },
+        {
+          "frame": 85,
+          "kind": "shoe",
+          "decodedPeakDbfs": -15.44
+        },
+        {
+          "frame": 109,
+          "kind": "scrape",
+          "decodedPeakDbfs": -18.94
+        },
+        {
+          "frame": 119,
+          "kind": "shoe",
+          "decodedPeakDbfs": -19.58
+        },
+        {
+          "frame": 128,
+          "kind": "rubber",
+          "decodedPeakDbfs": -20.98
+        },
+        {
+          "frame": 135,
+          "kind": "sweep",
+          "decodedPeakDbfs": -15.8
+        },
+        {
+          "frame": 192,
+          "kind": "thud",
+          "decodedPeakDbfs": -14.69
+        },
+        {
+          "frame": 204,
+          "kind": "shoe",
+          "decodedPeakDbfs": -22.53
+        },
+        {
+          "frame": 215,
+          "kind": "chit",
+          "decodedPeakDbfs": -20.27
+        },
+        {
+          "frame": 221,
+          "kind": "tension",
+          "decodedPeakDbfs": -17.13
+        },
+        {
+          "frame": 229,
+          "kind": "scrape",
+          "decodedPeakDbfs": -17.54
+        },
+        {
+          "frame": 246,
+          "kind": "snap",
+          "decodedPeakDbfs": -13.66
+        },
+        {
+          "frame": 254,
+          "kind": "chit",
+          "decodedPeakDbfs": -18.68
+        },
+        {
+          "frame": 263,
+          "kind": "chit",
+          "decodedPeakDbfs": -18.63
+        },
+        {
+          "frame": 288,
+          "kind": "shoe",
+          "decodedPeakDbfs": -14.83
+        },
+        {
+          "frame": 304,
+          "kind": "scrape",
+          "decodedPeakDbfs": -21.8
+        },
+        {
+          "frame": 309,
+          "kind": "resolve",
+          "decodedPeakDbfs": -15.6
+        }
+      ]
+    }
+  },
+  "contactAudit": {
+    "principalWristStop": {
+      "frame": 30,
+      "error": 0
+    },
+    "principalWristPull": {
+      "frame": 215,
+      "error": 0
+    },
+    "platformWPlant": {
+      "frame": 85,
+      "error": 0
+    },
+    "finalCapsIFootAndNFoot": {
+      "frame": 288,
+      "error": 0
+    },
+    "allAnkleTargets": {
+      "frame": 0,
+      "error": 0
+    },
+    "priorPullAnkleTargetError": {
+      "frame": 226,
+      "error": 0.004695392092521256
+    },
+    "updatedPullAnkleTargetError": {
+      "frame": 215,
+      "error": 0
+    },
+    "lastMaskedFrame": 176,
+    "screenCornersInsideCounter": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "unsupportedPullFrames": [],
+    "minimumGroundKneeClearanceIncludingStroke": 1.1740736659726418,
+    "projectedCameraCenterStep": {
+      "frame": 184,
+      "error": 13.097737287446664
+    }
+  },
+  "audioReview": "23 locally synthesized cue layers verified around their expected peaks in decoded AAC. Brake, compliant S texture, W contact, spatial portal sweep, pull friction, magnetic catch and final controlled tone use separate materials. Voice, music and source audio are absent. QC used cue windows and meter readings rather than a human listening pass.",
+  "scopeLimits": [
+    "Identity verification covers local production geometry and documented lineage. The blank face and accent tint are the requested visual treatment.",
+    "Contacts are deterministic 2D constraints. The O uses a planar mask and camera motion to convey depth.",
+    "The diagnostic endpoint values reflect solver output before encoding. Visual judgment comes from actual decoded frame sequences."
+  ],
+  "outputFiles": [
+    {
+      "path": "C:\\Github\\hyperframes\\out\\reanimate_character_typography_test_04.mp4",
+      "bytes": 1950271
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_character_identity_sheet.png",
+      "bytes": 230871
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_character_source_manifest.json",
+      "bytes": 3645
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_contact_events.json",
+      "bytes": 6945
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_glyph_deformation.json",
+      "bytes": 1640
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_qc_01.png",
+      "bytes": 120726
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_qc_02.png",
+      "bytes": 182077
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_qc_03.png",
+      "bytes": 223930
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_qc_04.png",
+      "bytes": 173888
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_reanimate_effect_manifest.json",
+      "bytes": 4690
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_sfx_cues.json",
+      "bytes": 6816
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\out\\test04_vs_test03_comparison.png",
+      "bytes": 383014
+    }
+  ]
+}

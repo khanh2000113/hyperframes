@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TEST 06 — Semantic Motion System Validation</title>
+<style>html,body{margin:0;width:1320px;height:1010px;overflow:hidden;background:#F7F6F2}</style>
+</head>
+<body>
+<main id="semantic06" data-composition-id="semantic06" data-start="0" data-duration="0.2"
+ data-fps="30" data-width="1320" data-height="1010" aria-label="Semantic motion validation"></main>
+<script>
+window.__timelines=window.__timelines||{};
+let position=0;
+window.__timelines["semantic06"]={
+  duration:()=>.2,totalDuration:()=>.2,
+  seek(t){position=t;return this;},time(t){return t===undefined?position:this.seek(t);},
+  totalTime(t){return this.time(t);},pause(){return this;}
+};
+</script>
+<script src="sheet.bundle.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{
+  "skill": "hyperframes:motion-design",
+  "version": "1.0.0",
+  "upstreamCommit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+  "directReuse": [
+    "Canonical Character V1 renderer and ground/arm IK",
+    "Semantic V1 contour morphing and bindHand adapter",
+    "Original six JACKET source and destination contours",
+    "Composer V1 action chain and state sampler",
+    "TEST 08 SVG base, direction, captions, camera trajectory and events",
+    "TEST 05.1 Sound Design V2+ offline mixer and existing cue materials",
+    "Native HyperFrames 0.9.15 frame-source registration"
+  ],
+  "adaptedReuse": [
+    "Character V1 spine preference, expression track, arm targets and camera focus",
+    "Original garment destination pose into TEST 08 worn overlay"
+  ],
+  "newProjectSpecific": [
+    "Curve, local contour warp, seam-fitting bridge and material cue placement"
+  ],
+  "effectRegistry": {
+    "standaloneEffectUsed": false,
+    "note": "No individually approved standalone effect available in the inspected local registry",
+    "pending": 18
+  },
+  "sourceHashes": [
+    {
+      "path": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design\\SKILL.md",
+      "sha256": "c639050706d07e62501db06c90c644d24d4815d5c05908b64771e1bf775778d7"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design\\director\\disney-principles.md",
+      "sha256": "39024711890c2684a3434659a4d95a52ca8231facea74e87e79503054aaca671"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design\\director\\emotion-mapping.md",
+      "sha256": "a279e55a3f52a9f5830d38dc54679c652d9a5c26f0dd360700c16e23766d468b"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design\\director\\choreography.md",
+      "sha256": "c81257b56160b9b2f3d99f78d4b8172b425c22d9ca73be06d3ffaa7305a34deb"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design\\director\\narrative-structure.md",
+      "sha256": "d49db19db40425dec027c3012d553b50fd74ed79e27ace9dec1226796469061b"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design\\reference\\timing-easing-tables.md",
+      "sha256": "e478f3b99c4cac3f96eca008e20f8808d4cfae165f5799f260092baf9b6ebcff"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design\\reference\\troubleshooting.md",
+      "sha256": "69e5aaeee108231d51187143ae3fce4db7a42936f10682908ca9462a008a047a"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\.agents\\skills\\motion-design\\patterns\\multi-element.md",
+      "sha256": "46c8da91843c593deb763a4a7fa32849bdaeb7a7ecd4d559e3b21bcc976f2c46"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\MOTION_DIRECTION_PROFILE_V1.md",
+      "sha256": "6b16809dbb46ac27285447876621043e4b91a49db5cce8c879596366cc3a519a"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\MOTION_DIRECTION_TEST_08_DRY_RUN.md",
+      "sha256": "62386f1c47cf5b578563396b1dad0d044264056db313bdb8a7e980200feb88e4"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\ART_DIRECTION_S2.md",
+      "sha256": "144a9cf85e2868dee77593bbbd068bc27b77a8e57f2f665fae1a38cdd00fa1aa"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\series3-pilot-08\\objects.ts",
+      "sha256": "e5c8c20f1802d17adf255748a9f7aa2f1f80e18002f6eaa09ba382f852348290"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\series3-pilot-08\\scene.ts",
+      "sha256": "d29ab92b806a6b5276e4c21017d4573f97f4714d85495f74547abd685cffc362"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\series3-pilot-08\\character.ts",
+      "sha256": "9b6c790160210d8034b231885a51022e14c34fa5572bab3ae363d1a22baef51a"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\series3-pilot-08\\direction.ts",
+      "sha256": "1789085017c3dfb9ece75f077d495692be4f4c66ca88050d369c7b025011fe45"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\series3-pilot-08\\events.ts",
+      "sha256": "2ac6ca86e018ade37a2ef6a4e900d8b1980c2f1aeb405c000a9cacae10a921e0"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\character-system\\v1\\index.ts",
+      "sha256": "fa3dacb82947e89386e6b1ad81a7d22949cba6b5c3d597be86072b155e77b9f5"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\semantic-motion-system\\v1\\index.ts",
+      "sha256": "34d7ba21c9d8eb37444a9a99cf95d97f0430c804bf990918d791e274ba580835"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\continuous-motion-composer\\v1\\composer.ts",
+      "sha256": "07e84e817b550ae5d7fc7228033697a12e02f05ba8af1451d64aaa92448fb915"
+    },
+    {
+      "path": "C:\\Github\\hyperframes\\experiments\\typography-object-morphing-05-1\\sound.py",
+      "sha256": "de8e737e0c12cfcf4a20f6c43dcdb83a4b7981e5b00ce001d8c194efd0db5597"
+    },
+    {
+      "path": "C:\\Github\\REANIMATE\\effect_library\\registry.json",
+      "sha256": "d644eb335585bbcba509e93f604ea3c5be5d326c3d871d5e726b8fb54a480151"
+    }
+  ]
+}

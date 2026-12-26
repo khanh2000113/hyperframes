@@ -1,0 +1,97 @@
+{
+  "armLengthRatio": 0.88,
+  "maxArmRatioDeviation": 7.882583474838611e-15,
+  "restingLean": 0.8700614279480379,
+  "carryTorso": 4,
+  "walkStats": [
+    {
+      "frames": [
+        76,
+        123
+      ],
+      "torso": 4,
+      "head": 5.601453946548466,
+      "pelvisTravel": 2
+    },
+    {
+      "frames": [
+        264,
+        296
+      ],
+      "torso": 3,
+      "head": 2.279458212670833,
+      "pelvisTravel": 2
+    },
+    {
+      "frames": [
+        574,
+        636
+      ],
+      "torso": 4,
+      "head": 0.7034568929612665,
+      "pelvisTravel": 2
+    }
+  ],
+  "contactMaxima": {
+    "left-open": {
+      "samples": 77,
+      "error": 0,
+      "frame": 76
+    },
+    "right-open": {
+      "samples": 99,
+      "error": 0,
+      "frame": 98
+    },
+    "left-gather": {
+      "samples": 167,
+      "error": 0,
+      "frame": 264
+    },
+    "sweep-word": {
+      "samples": 15,
+      "error": 0,
+      "frame": 116
+    },
+    "right-gather": {
+      "samples": 155,
+      "error": 0,
+      "frame": 277
+    },
+    "slide-cup": {
+      "samples": 14,
+      "error": 0,
+      "frame": 260
+    },
+    "press-lid": {
+      "samples": 3,
+      "error": 0,
+      "frame": 274
+    },
+    "left-bar": {
+      "samples": 298,
+      "error": 0,
+      "frame": 574
+    },
+    "right-bar": {
+      "samples": 308,
+      "error": 0,
+      "frame": 603
+    },
+    "take-bag": {
+      "samples": 203,
+      "error": 5.684341886080802e-14,
+      "frame": 585
+    },
+    "left-out": {
+      "samples": 147,
+      "error": 0,
+      "frame": 749
+    },
+    "right-out": {
+      "samples": 120,
+      "error": 0,
+      "frame": 749
+    }
+  }
+}

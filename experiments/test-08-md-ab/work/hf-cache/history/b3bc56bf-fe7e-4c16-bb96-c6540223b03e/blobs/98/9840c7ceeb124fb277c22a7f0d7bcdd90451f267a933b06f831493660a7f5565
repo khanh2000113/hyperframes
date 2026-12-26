@@ -1,0 +1,153 @@
+{
+  maxFoot: 0,
+  maxHand: 0,
+  maxAnchorMismatch: 0,
+  worst: {
+    id: 'jacket-grip-0',
+    endpoint: 'leftHand',
+    target: [ 375, 529 ],
+    error: 0,
+    frame: 290
+  },
+  seam: [
+    { frame: 210, svg: true, state: true, camera: true, objects: true },
+    { frame: 211, svg: true, state: true, camera: true, objects: true },
+    { frame: 212, svg: true, state: true, camera: true, objects: true },
+    { frame: 388, svg: true, state: true, camera: true, objects: true },
+    { frame: 389, svg: true, state: true, camera: true, objects: true },
+    { frame: 390, svg: true, state: true, camera: true, objects: true },
+    { frame: 391, svg: true, state: true, camera: true, objects: true }
+  ],
+  trace: [
+    {
+      frame: 239,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 249,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 259,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 269,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 280,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 290,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 299,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 309,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 319,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 326,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 334,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 344,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: [Array]
+    },
+    {
+      frame: 357,
+      baseJacket: [Array],
+      revisedJacket: [Array],
+      grips: [Array],
+      lean: [Array],
+      head: [Array],
+      scale: [Array],
+      partProgress: []
+    }
+  ]
+}
